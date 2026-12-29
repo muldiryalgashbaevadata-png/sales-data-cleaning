@@ -51,3 +51,10 @@ SQL uchun: CSV faylni SQLite’ga `raw_sales` jadvali qilib import qiling va `cl
 | city | 56 |
 | quantity | 41 |
 | price_usd | 28 |
+
+## Tahlil
+- Umumiy tushum: ~1,11 mln USD
+- Eng ko'p tushum keltirgan mahsulot: Noutbuk (39%)
+- Yetakchi shahar: Samarqand
+
+![Grafiklar](charts.png)
