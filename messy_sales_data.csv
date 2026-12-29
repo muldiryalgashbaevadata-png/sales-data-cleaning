@@ -1,0 +1,1501 @@
+﻿order_id,order_date,customer_name,email,phone,city,product,category,quantity,price_usd,payment
+ORD-10720,2025-09-09,Aziz Aliyev,aziz.aliyev90@mail.com,+998998452933,Samarkand,Klaviatura,Aksessuar,6,19.61,Naqd
+ORD-10081,2026-07-19,ZARINA YUSUPOVA,zarina.yusupova18@mail.com,+998944197911,Buxoro,Stol,Mebel,999,105.08,Payme
+ORD-11277,2025-05-02,bEKZOD tOSHMATOV,bekzod.toshmatov68@mail.com,+998997873288,Buxoro,Stul,Mebel,8,62.4,click
+ORD-10070,2025-06-10,sARDOR aLIYEV,N/A,+998912259379,Bukhara,Smartfon,Elektronika,1,294.51,Payme
+ORD-10273,2026-05-24,Otabek Ismoilova,otabek.ismoilova58@mail.com,+998997041876,  Toshkent,Smartfon,Elektronika,8,321.56,Karta
+ORD-10364,2025-07-25,SHERZOD ERGASHEV,sherzod.ergashev26@mail.com,+998995875114,Farg'ona,Klaviatura,Aksessuar,3,21.93,Karta
+ORD-10504,2026-01-24,Gulnora Nazarova,gulnora.nazarova8@mail.com,+998942089275,Namangan,Printer,Ofis,8,139.04,Click
+ORD-10780,2026-11-14,Otabek Ergashev,otabek.ergashev8@mail.com,+998919279347,Nukus,Monitor,Elektronika,2,197.83,Naqd
+ORD-10488,2026-09-13,aZIZ iSMOILOVA,aziz.ismoilova72@mail.com,+998994874049, Andijon ,Monitor,Elektronika,4,186.75,Click
+ORD-11115,2026-12-03,Jasur Yusupova,jasur.yusupova71@mail.com,+998931082959,Qarshi,QULOQCHIN,Aksessuar,3,24.22,Payme
+ORD-11067,2025-05-13,Sardor Rahimova,sardor.rahimova77@mail.com,+998991334200,Toshkent,Printer,Ofis,7,$137.71,Click
+ORD-10046,2025-09-23,Nilufar Saidova,nilufar.saidova96@mail.com,+998915652512,Qarshi,Stol,Mebel  ,4,105.04,nAQD
+ORD-11090,2026-03-12,Bekzod Ergashev,bekzod.ergashev85@mail.com,+998946487648,Namangan,Stol,Mebel,2,104.3,Payme
+ORD-10800,2026-01-04,Otabek Saidova  ,otabek.saidova50@mail,+998943814647,Qarshi,Smartfon,Elektronika,8,295.36,Payme
+ORD-10904,27-Apr-2026,Zarina Toshmatov,-,+998938448641,-,Monitor,Elektronika,5 dona,166.01,Naqd
+ORD-10458,2026-07-19,Sardor Ergashev,sardor.ergashev19@mail.com,null,Farg'ona,Stol,Mebel,7,113.1,Naqd
+ORD-11386,2025-06-20,Madina Qodirov,madina.qodirov66@mail.com,998904889220,Samarqand,monitor,Elektronika,1,182.61,Karta
+ORD-10342,2026-03-31,Dilnoza Rahimova,dilnoza.rahimova48@mail.com,+998905240244,qARSHI,Stul,Mebel,3,56.47,Naqd
+ORD-11300,2025-08-22,Nilufar Aliyev,nilufar.aliyev24@mail.com,+998949374127,Nukus,Monitor,Elektronika,7,196.1,
+ORD-10466,2026-02-11,Kamola Saidova,kamola.saidova0@mail.com,+998905772818,Тошкент,Stol,Mebel,3,120.86,Click
+ORD-10626,2025-01-31,Zarina Yusupova,zarina.yusupova12@mail.com,+998902144687,Qarshi,Quloqchin,Aksessuar,1,27.36,Payme
+ORD-11321,2025-06-05,Nilufar Qodirov,nilufar.qodirov68@mail.com,905721396,nAMANGAN,Klaviatura,Aksessuar,6,20.04,Karta
+ORD-10736,24.06.2025,Malika Aliyev,malika.aliyev70@mail.com,+998913944885,Samarqand,Stol,Mebel,3,115.41,Karta
+ORD-11397,30-Oct-2025,Madina Toshmatov,madina.toshmatov47@mail.com,906881338,Qarshi,Smartfon,Elektronika  ,7,323.22,null
+ORD-11196,2025-09-21,GULNORA SAIDOVA,gulnora.saidova16@mail.com,+998937133460,Samarqand,Stol,Mebel,8,109.84,Karta
+ORD-10432,2026-11-21,Gulnora Nazarova,gulnora.nazarova65@mail.com,+998948498243,-,Printer,Ofis,7,153.41,Payme
+ORD-11231,23/12/2025,Sherzod Rahimova,sherzod.rahimova91@mail,998994757489,Qarshi,Klaviatura,Aksessuar,5,20.3,Naqd
+ORD-10676,02-Nov-2025,Gulnora Toshmatov,gulnora.toshmatov62@mail.com,+998946202636,Buxoro,Smartfon,Elektronika,6,309.93,Click
+ORD-10350,2025-05-16,Shahzoda Toshmatov,shahzoda.toshmatov89@mail.com,+998903674211,Samarqand,Smartfon,Elektronika,7,324.67,
+ORD-11055,2026-08-08,Kamola Yusupova,kamola.yusupova54@mail.com,+998949739149,Bukhara,Monitor,Elektronika,1000,172.62,Naqd
+ORD-10406,12.03.2026,Kamola Ismoilova,kamola.ismoilova17@mail.com,+998 93 900-5101,Andijon,Smartfon,Elektronika,2,287.0,Payme
+ORD-10260,08/04/2025,Madina Qodirov,madina.qodirov0mail.com,+998918999489,Samarqand,Smartfon, Elektronika ,3,305.62,PAYME
+ORD-10274,16-Apr-2025,Kamola Toshmatov,kamola.toshmatov73@mail.com,+998904831990,,Monitor,Elektronika,1,192.91,Naqd
+ORD-10269,2025-11-14,BEKZOD ALIYEV,bekzod.aliyev10@mail.com,+998994409088,Buxoro,Smartfon,Elektronika,6,293.44,Naqd
+ORD-10174,2025-05-21,Dilnoza Karimov,dilnoza.karimov91@mail.com,+998938948107,Qarshi,Noutbuk,Elektronika,3,663.81,Karta
+ORD-11065,2025-09-25,Shahzoda Karimov,shahzoda.karimov86@mail.com,+998937899279,Nukus,Printer,Ofis,8,147.76,Click
+ORD-10698,2026-03-29,Kamola Toshmatov,kamola.toshmatov97@mail.com,+998999361613,Samarqand,Monitor,Elektronika,3,185.3,Click
+ORD-10898,08.05.2026,Sherzod Saidova,sherzod.saidova88@mail.com,+998946594616,buxoro,Stul,Mebel,4,58.6,Payme
+ORD-10535,2026-10-26,Bekzod Karimov,bekzod.karimov2@mail.com,N/A,NUKUS,Smartfon,Elektronika,3,275.08,Payme
+ORD-11036,04.03.2025,Sherzod Karimov,sherzod.karimov91@mail.com,998935319211,Toshkent,Klaviatura,Aksessuar,,20.16,Naqd
+ORD-10653,2026-02-27,Jasur Saidova,jasur.saidova42@mail.com,+998942684358,Buxoro,Stol,Mebel,5,110.14,Click
+ORD-10952,2025-06-21,Kamola Rahimova,null,+998995245703,Nukus,Stol,Mebel,5,112.29,Click
+ORD-11284,06.11.2025,Aziz Ismoilova,aziz.ismoilova48@mail.com,+998918887321,Nukus,noutbuk,Elektronika,7,589.68,Click
+ORD-10401,2025-08-10,Aziz Aliyev,aziz.aliyev57@mail.com,+998998909005,Qarshi,sMARTFON,Elektronika,3,283.16,Payme
+ORD-10281,2026-12-19,DILNOZA YUSUPOVA,dilnoza.yusupova47@mail.com,+998942424426,Samarqand,stul,Mebel,3,61.65,Payme
+ORD-10686,2026-10-27,Aziz Yusupova,aziz.yusupova18@mail.com,+998918311317,Andijon,Stol,Mebel,2,105.62 USD,Payme
+ORD-10705,04/02/2026,Jasur Karimov,jasur.karimov92@mail.com,919732032,Namangan,Printer,Ofis,-4,137.78,Click
+ORD-11145,2026-08-15,  jASUR kARIMOV,jasur.karimov59@mail.com,+998945111205,Qarshi,Klaviatura,  Aksessuar,4,21.19,Payme
+ORD-11063,2025-09-11,shahzoda saidova,shahzoda.saidova84@mail.com,,buxoro,Printer,Ofis,8,163.69,Naqd
+ORD-10887,2025-11-14,Nilufar Aliyev,nilufar.aliyev20@mail.com,,Andijon,Noutbuk,Elektronika,2,603.66,Payme
+ORD-11038,17-Oct-2025,sHAHZODA rAHIMOVA,shahzoda.rahimova18@mail.com,+998906478441,Farg'ona,Stul,Mebel,6,65.7,Click
+ORD-10872,23-Feb-2025, Nilufar Karimov ,nilufar.karimov84@mail.com,998934556393,  Namangan,noutbuk,Elektronika,8,621.42,Naqd
+ORD-11272,2025-12-12,dilnoza yusupova,dilnoza.yusupova70@mail.com,+998917447324,Nukus,Klaviatura,Aksessuar,3,21.77,Naqd
+ORD-11382,2026-01-04,Ulugbek Ismoilova,ulugbek.ismoilova48@mail.com,+998909236899,Nukus,Printer,Ofis,8,162.28,Naqd
+ORD-10591,2026-02-26,Madina Ergashev,madina.ergashev74@mail.com,+998936474513,Qarshi,Printer,Ofis,8,148.74,Karta
+ORD-10420,2026-07-22,Ulugbek Nazarova,ulugbek.nazarova22@mail.com,+998946265911,Farg'ona,Smartfon,Elektronika,4,323.66,Click
+ORD-11066,2025-08-13,Dilnoza Aliyev,dilnoza.aliyev43@mail.com,+998906175949,,Stol,  Mebel,7,103.87,Karta
+ORD-10284,2026-02-21,rUSTAM sAIDOVA,rustam.saidova15@mail.com,+998997011065,ANDIJON,PRINTER,Ofis,8,144.25,Click
+ORD-10845,2026-04-13,Ulugbek Toshmatov,ulugbek.toshmatov10@mail.com,+998938136077,Bukhara,STUL,Mebel,4,54.85,Click
+ORD-10015,29.09.2025,Bekzod Saidova,N/A,+998998099076,Andijon,Quloqchin,Aksessuar,4,26.06,Payme
+ORD-10663,2026-03-10,Ulugbek Yusupova,ulugbek.yusupova94@mail.com,+998995298752,Samarqand,Stul,Mebel,2,60.68 USD,Naqd
+ORD-10550,26-Feb-2026, Aziz Rahimova ,aziz.rahimova12mail.com,+998992743274,Qarshi,Noutbuk,Elektronika,6,613.52,Click
+ORD-11364,12/11/2025,Sherzod Aliyev,sherzod.aliyev60@mail.com,+998999183716,Nukus,Printer,Ofis,3,149.08,Naqd
+ORD-10881,2025-06-25, Gulnora Aliyev ,gulnora.aliyev28@mail.com,998909951748,Andijon,Smartfon, Elektronika ,5,272.35,Karta
+ORD-10353,2025-12-21,Shahzoda Yusupova,shahzoda.yusupova84@mail.com,+998943494007, Toshkent ,sTOL,Mebel,1,113.15,Karta
+ORD-10994,2025-10-25,Malika Nazarova,malika.nazarova72@mail.com,+998946558419,Toshkent,Smartfon,Elektronika  ,2,314.43,Naqd
+ORD-10465,2026-10-11,Sherzod Nazarova,sherzod.nazarova55@mail.com,+998935038,Andijan,Stul,Mebel,7,63.19,Click
+ORD-10541,13.12.2026,Gulnora Toshmatov,gulnora.toshmatov76@mail.com,+998935369510,Toshkent,Noutbuk,Elektronika,8,660.16,Naqd
+ORD-10793,2026-05-31,Ulugbek Ergashev,ulugbek.ergashev75@mail.com,+998904902479,Toshkent,Klaviatura,Aksessuar,2,19.24,Payme
+ORD-11077,2026-02-17,Madina Rahimova,madina.rahimova78@mail.com,+998949781289,Andijon,Quloqchin,Aksessuar,1,26.34,Click
+ORD-10366,2025-02-24,Aziz Qodirov,aziz.qodirov85@mail.com,+998904353806,Namangan,Quloqchin,Aksessuar,3,27.42,Click
+ORD-10072,2026-10-26,Shahzoda Rahimova,shahzoda.rahimova19mail.com,+998933386,Samarqand,Klaviatura,Aksessuar,1,18.66,Click
+ORD-11207,27.07.2025,Madina Toshmatov,madina.toshmatov35@mail.com,+998907725530,Namangan,STUL,Mebel,7,64.81,Payme
+ORD-10848,20/08/2025,Sherzod Aliyev,sherzod.aliyev35@mail.com,+998902643275,Nukus,Quloqchin,Aksessuar,4,$24.39,Naqd
+ORD-11128,2025-10-09,Bekzod Saidova,bekzod.saidova44@mail.com,+998945095330,Qarshi,Stul,Mebel,1,$54.92,Click
+ORD-11203,2026-10-20,Jasur Nazarova,jasur.nazarova3@mail.com,+998993117757,Samarqand,Stul,Mebel,4,65.7,Naqd
+ORD-10069,2025-11-01,Ulugbek Saidova,ulugbek.saidova75@mail.com,+998946123430,Toshkent,Stol,Mebel,2,119.85,Karta
+ORD-10059,2026-08-30,Zarina Saidova,zarina.saidova34@mail.com,+998935118725,Samarqand,Stul,Mebel,5,64.58,Karta
+ORD-10830,2026-12-19,Bekzod Yusupova,bekzod.yusupova94@mail.com,+998904003461,Qarshi,Klaviatura,Aksessuar  ,7,19.2,Karta
+ORD-10355,2026-02-17, Madina Ergashev ,madina.ergashev30@mail.com,,qARSHI,Stul,Mebel,8,55.06,Payme
+ORD-10875,2026-10-07,Jasur Rahimova,jasur.rahimova95@mail.com,+998993019,,Quloqchin,Aksessuar,4,23.46,
+ORD-10602,28.05.2025,SHAHZODA TOSHMATOV,shahzoda.toshmatov26@mail.com,+998938962686,Farg'ona,Smartfon,Elektronika,2,325.99,Payme
+ORD-10942,2025-07-11,Bekzod Saidova,bekzod.saidova30@mail.com,+998915981533,Andijon,Printer,Ofis,4,156.79,Payme
+ORD-11004,2026-01-21,Ulugbek Rahimova,ulugbek.rahimova60@mail.com,+998994026182,Namangan,Stol,Mebel,3,114.35,Click
+ORD-10599,2025-01-24,Madina Aliyev,madina.aliyev10@mail.com,+998998473546,Samarqand,Klaviatura,Aksessuar,7,18.78,Click
+ORD-10652,2025-11-01,Gulnora Rahimova,gulnora.rahimova26@mail.com,+998 91 836-2611,Fergana,Klaviatura,Aksessuar,7,-,CLICK
+ORD-11166,2025-11-24,Gulnora Ergashev,null,+998998916759,sAMARQAND,Monitor,Elektronika,5,195.39,Karta
+ORD-11360,2026-08-03,Jasur Saidova,jasur.saidova21@mail.com,+998917937523,Fergana,Smartfon,Elektronika,4,319.68,Payme
+ORD-11208,2025-05-20,Zarina Saidova,zarina.saidova92@mail.com,+998931005932,Samarqand,pRINTER,Ofis,5,156.25,Click
+ORD-10143,02.09.2025,Gulnora Rahimova,gulnora.rahimova53@mail.com,+998998669093,Samarqand,Noutbuk,Elektronika,2,$693.77,Payme
+ORD-11337,23.10.2026,Bekzod Nazarova,bekzod.nazarova59@mail.com,+998943756096,Toshkent,Printer,Ofis,6,150.19,Karta
+ORD-10612,2026-05-07,mALIKA tOSHMATOV,malika.toshmatov44@mail.com,,Buxoro,Noutbuk,Elektronika,8,700.66,Click
+ORD-11016,2026-09-05,Kamola Rahimova,kamola.rahimova94@mail.com,992352134,Qarshi,Stul,Mebel,3,57.25,Naqd
+ORD-10659,2026-08-04,Jasur Nazarova,jasur.nazarova15@mail.com,+998909822092,Nukus,Quloqchin,Aksessuar,8,26.64,Payme
+ORD-10102,2025-03-04,Kamola Ergashev,,+998934184459,Samarqand,Printer,Ofis,8,137.75,Karta
+ORD-10569,18-Oct-2026,Bekzod Yusupova,bekzod.yusupova34@mail.com,+998998556779,Nukus,Quloqchin,Aksessuar,4,27.19,Naqd
+ORD-11133,2025-04-10,Otabek Saidova,otabek.saidova28@mail.com,+998911303213,Farg'ona,Printer,Ofis,4,136.91,click
+ORD-11221,2025-06-14,Sherzod Saidova,sherzod.saidova26@mail.com,+998996400269, nUKUS ,mONITOR,Elektronika,6,190.11 USD,Karta
+ORD-10319,2025-10-15,Sherzod Aliyev,sherzod.aliyev62@mail.com,+998904824490,Buxoro,Monitor,Elektronika,,197.07,Payme
+ORD-10802,2026-01-20,gULNORA sAIDOVA,gulnora.saidova71@mail.com,+998999067229,Samarqand,Monitor,Elektronika,6 dona,166.92,Payme
+ORD-10526,2025-11-06,Sherzod Ergashev,sherzod.ergashev68@mail.com,+998947724584,Nukus,Smartfon,Elektronika,4,307.25,Karta
+ORD-10412,16.08.2025,Jasur Rahimova,jasur.rahimova47@mail,+998901633429,,Monitor,Elektronika,7,184.1,Click
+ORD-10554,2025-03-03,Ulugbek Qodirov,ulugbek.qodirov33@mail.com,+998933985161,Qarshi,Printer,Ofis,2,149.75,Karta
+ORD-10730,2026-09-18,Otabek Qodirov,otabek.qodirov64@mail.com,null,Namangan,Klaviatura,Aksessuar,8,$19.09,Click
+ORD-11112,2026-08-15,Shahzoda Qodirov,shahzoda.qodirov51@mail.com,+998991479076,Buxoro,Monitor,Elektronika,3,195.2,null
+ORD-10733,01/02/2026,Ulugbek Ismoilova,ulugbek.ismoilova22@mail.com,+998903093190,Qarshi,Printer,Ofis,6,163.09,pAYME
+ORD-10581,04.09.2025,mALIKA sAIDOVA,malika.saidova10@mail.com,+998991208423,Nukus,Stol,Mebel,4,101.92,Click
+ORD-10922,2025-04-21,mALIKA rAHIMOVA,-,+998944346568,Nukus,Quloqchin,Aksessuar,6,22.82,Click
+ORD-11118,2025-08-29,Madina Ismoilova,madina.ismoilova47@mail.com,+998936701752,Тошкент,Quloqchin,Aksessuar,7,27.07,Karta
+ORD-10915,2025-02-10,Gulnora Nazarova,gulnora.nazarova91@mail.com,998945011610,Andijon,Stul,Mebel,2,65.5,Payme
+ORD-11182,2026-06-30,oTABEK yUSUPOVA,otabek.yusupova58@mail.com,+998916949960,Buxoro,Printer,Ofis,4,158.19,Karta
+ORD-11029,2026-03-14,AZIZ NAZAROVA,aziz.nazarova93@mail.com,+998902832243,  Nukus,Stul,Mebel,5,64.3,Payme
+ORD-10513,2025-11-12,Ulugbek Toshmatov,ulugbek.toshmatov90@mail.com,+998931530633,Namangan,Smartfon,Elektronika,7,275.21,Karta
+ORD-10138,2026-01-16, Otabek Karimov ,otabek.karimov70@mail.com,+998909655523, Samarqand ,Stol,Mebel,5,100.85,Karta
+ORD-11144,2026-01-13,Sardor Toshmatov,sardor.toshmatov92@mail.com,+998913939552,qarshi,Stol,Mebel,4,106.1,cLICK
+ORD-11187,2026-05-16,Nilufar Yusupova,nilufar.yusupova94@mail.com,+998997012792,fARG'ONA  ,Smartfon,Elektronika,7,281.46,Naqd
+ORD-10066,21-Jul-2026,Otabek Karimov,otabek.karimov37@mail.com,+998919235577,Samarqand,nOUTBUK,Elektronika,1,$659.63,Payme
+ORD-10843,2026-12-06,Kamola Ismoilova,kamola.ismoilova12@mail.com,+998904977883,Toshkent,Klaviatura,Aksessuar,4,18.57,Karta
+ORD-11370,2025-07-13,Ulugbek Karimov,ulugbek.karimov32mail.com,+998948629616,Namangan,Smartfon,Elektronika,7,281.95,Naqd
+ORD-10587,06/03/2025,Shahzoda Aliyev,shahzoda.aliyev47@mail.com,+998938590191,Qarshi,Noutbuk,Elektronika,2,646.12,Click
+ORD-10583,2026-01-15,Bekzod Qodirov,bekzod.qodirov80@mail.com,+998941022878,Samarqand,Quloqchin,Aksessuar,7,26.97,Click
+ORD-10264,2025-12-26,BEKZOD RAHIMOVA,bekzod.rahimova54@mail.com,+998933345961,Andijon,Stul,Mebel,5,61.74,Karta
+ORD-10357,2026-06-05,Jasur Ismoilova,jasur.ismoilova71@mail.com,998918653898,Farg'ona,Monitor,Elektronika,6,191.71,Karta
+ORD-10144,2025-05-28,Aziz Ergashev,aziz.ergashev37@mail.com,+998941026245,farg'ona,Klaviatura,Aksessuar,4,20.28,Karta
+ORD-10931,2025-08-03,Ulugbek Yusupova,ulugbek.yusupova24@mail.com,+998991241105,Farg'ona,Printer, Ofis ,6,null,Click
+ORD-11205,2025-05-26,uLUGBEK eRGASHEV,ulugbek.ergashev87@mail.com,+998911280502,Andijan,Klaviatura,Aksessuar,6,20.1,Karta
+ORD-11175,2026-08-10,Rustam Yusupova,rustam.yusupova69@mail.com,,null,Printer,Ofis,N/A,139.21,Naqd
+ORD-10200,24.01.2025,bekzod yusupova,bekzod.yusupova38@mail.com,+998948115687,Nukus,nOUTBUK,Elektronika,4,617.18,CLICK
+ORD-10288,18.03.2025,Kamola Rahimova,N/A,+998904317700,Qarshi,Monitor,Elektronika,3,165.31,Click
+ORD-10461,23-Mar-2025,Aziz Yusupova,aziz.yusupova59@mail,+998907055334,Nukus,Stol, Mebel ,-6,116.47,Naqd
+ORD-10601,2026-07-29,Kamola Aliyev,kamola.aliyev11@mail.com,+998918452780,Nukus,Stol,Mebel,8,105.35,Payme
+ORD-10910,2026-10-16,Sardor Ergashev  ,sardor.ergashev4@mail.com,+998915515889,Samarkand,Klaviatura,Aksessuar,1,$20.25,PAYME
+ORD-10146,17/01/2025,Ulugbek Nazarova,ulugbek.nazarova45@mail.com,+998906784825,Andijan,Monitor,Elektronika,2,189.77,Click
+ORD-11019,17.07.2026,Bekzod Qodirov,bekzod.qodirov17@mail.com,+998 90 834-7629,Samarqand,Stul,Mebel,6,58.22,Click
+ORD-10482,27.06.2026,aziz karimov,aziz.karimov39@mail.com,+998939219709,Nukus,Klaviatura,Aksessuar,3,18.07,Click
+ORD-10758,2026-10-14,Sherzod Ismoilova,sherzod.ismoilova31@mail,+998904172607,Namangan,Stul,Mebel,3,$57.93,Naqd
+ORD-10158,2025-03-08,Jasur Nazarova,jasur.nazarova70@mail.com,+998995871470,Namangan,Printer,Ofis,3,156.35,Karta
+ORD-10509,2025-11-04,Otabek Rahimova,otabek.rahimova64@mail.com,+998996434540,Toshkent,Monitor,Elektronika,2,186.69,cLICK
+ORD-10982,2025-07-18,Kamola Yusupova,kamola.yusupova48@mail.com,+998905595680,Qarshi  ,Smartfon,Elektronika,3,285.92,Click
+ORD-10771,2026-08-05,Bekzod Toshmatov,bekzod.toshmatov80@mail.com,+998997557976,Nukus,Printer,Ofis,4,163.46,NAQD
+ORD-10716,2026-05-02,Rustam Nazarova,rustam.nazarova92@mail.com,+998993228175,BUXORO,Stul,Mebel,8,63.14,-
+ORD-11015,15-Jul-2026,Dilnoza Toshmatov,dilnoza.toshmatov93@mail.com,+998932045698,Andijon,Klaviatura,Aksessuar,8,18.29,naqd
+ORD-10047,10/12/2025,Gulnora Yusupova,gulnora.yusupova40@mail.com,+998992351868,BUXORO,Monitor,Elektronika,3,170.33,Karta
+ORD-10620,25/07/2026,Zarina Nazarova,zarina.nazarova92@mail.com,+998902379891,Farg'ona,Monitor,Elektronika  ,-8,166.17,Click
+ORD-11414,14/11/2026,Gulnora Nazarova,gulnora.nazarova73@mail.com,+998901678300,Buxoro,Printer,Ofis,5,144.9,Naqd
+ORD-11309,2025-10-30,Sardor Yusupova,sardor.yusupova93@mail.com,+998904270602,Namangan,Smartfon,Elektronika,4,317.44,Payme
+ORD-10205,2026-12-15,Ulugbek Ergashev  ,ulugbek.ergashev53@mail.com,+998943503456,Namangan,Printer,Ofis,null,140.52,Payme
+ORD-10242,2026-02-03,Rustam Ismoilova,rustam.ismoilova0@mail.com,+998914452490,NAMANGAN,Stul,Mebel,2,60.93,karta
+ORD-10231,10-Sep-2026,Bekzod Aliyev,bekzod.aliyev88@mail.com,+998 91 903-6449,fARG'ONA  ,Printer,Ofis,3,163.94,cLICK
+ORD-10306,2025-12-13,Jasur Ergashev,jasur.ergashev76@mail.com,+998999098979,tOSHKENT,Smartfon,Elektronika,7,326.55,Karta
+ORD-11116,16/11/2026,Ulugbek Yusupova,N/A,+998945072535,Samarqand,Stol,Mebel,7,101.83,Karta
+ORD-10822,2025-06-24,  Madina Yusupova,N/A,+998902769487,,Klaviatura,Aksessuar,1,18.64,Click
+ORD-11403,2025-05-17,Dilnoza Aliyev,dilnoza.aliyev24@mail.com,+998944249147,Nukus,Noutbuk,Elektronika,uch,640.5,Click
+ORD-10756,2026-01-24,Malika Karimov,malika.karimov83@mail.com,+998906677129,Andijon,Quloqchin,Aksessuar,5,24.78,-
+ORD-11377,2026-04-02,Shahzoda Ismoilova,shahzoda.ismoilova27@mail.com,+998912683872,Samarqand,Stul,Mebel,7,62.55,Payme
+ORD-10351,03-Jan-2026,Rustam Toshmatov,rustam.toshmatov78@mail.com,+998903192032,Qarshi,Stul,Mebel,8,$55.36,Payme
+ORD-10542,2025-10-21,Gulnora Ismoilova,gulnora.ismoilova62@mail.com,+998903127708,Samarqand,Noutbuk,Elektronika,5,617.77,Click
+ORD-10240,2026-11-25,Aziz Nazarova,aziz.nazarova21@mail.com,+998919656941,Buxoro,Smartfon,Elektronika,3,289.86,null
+ORD-11083,2026-04-29,  Kamola Ergashev,kamola.ergashev59@mail.com,,Buxoro,Monitor,Elektronika,3,180.88,Payme
+ORD-11325,2025-11-14,Otabek Yusupova,otabek.yusupova1@mail.com,+998914035319,Farg'ona,Noutbuk,Elektronika,4,649.95,Payme
+ORD-11064,2026-05-11,Kamola Qodirov,kamola.qodirov62@mail.com,997912261,Andijon,Quloqchin,Aksessuar,1,23.95,Karta
+ORD-10892,2025-05-26,Malika Ergashev,,+998911402667,Andijan,stul,Mebel,7,58.62,Click
+ORD-10950,2025-07-22,Sardor Aliyev,sardor.aliyev87@mail.com,+998937590525,Samarkand,QULOQCHIN,Aksessuar,5,23.33,Karta
+ORD-10312,16-Nov-2026,Bekzod Rahimova  ,bekzod.rahimova44@mail.com,+998997945,Andijon,Smartfon,Elektronika,1,320.45,Payme
+ORD-11155,2025-06-29,Zarina Toshmatov,zarina.toshmatov61mail.com,+998941238783,Samarqand,Stol,Mebel,6,103.95,Karta
+ORD-10738,2025-11-27,Aziz Qodirov,aziz.qodirov55@mail.com,+998945597554,Samarkand,Noutbuk,Elektronika,8,649.42,nAQD
+ORD-10115,2026-10-11,Ulugbek Rahimova,ulugbek.rahimova3@mail.com,+998909900022,,Quloqchin,Aksessuar,7 dona,24.6,Click
+ORD-10810,2026-05-19,Gulnora Karimov,gulnora.karimov0@mail.com,+998902171745,Nukus,Quloqchin,Aksessuar,7,$25.77,PAYME
+ORD-10997,2026-02-05,Zarina Karimov,zarina.karimov7@mail.com,+998906031885,Nukus,Stol,Mebel,8,120.62,Karta
+ORD-11256,21/06/2025,  Jasur Toshmatov,jasur.toshmatov94@mail.com,+998937680763,Namangan,Printer,Ofis,5,143.54,Click
+ORD-10964,2026-06-19,Shahzoda Saidova,null,+998919018281,Qarshi,Smartfon,Elektronika,5,289.31,Payme
+ORD-10018,07-Jul-2026,Otabek Saidova,otabek.saidova16@mail.com,+998998930103,Andijon,Klaviatura,Aksessuar,-8,21.23 USD,Karta
+ORD-10863,2025-07-14,Kamola Yusupova,kamola.yusupova36@mail.com,+998903242783,Nukus,Smartfon,Elektronika,7,314.64,Naqd
+ORD-10644,2026-03-09,Rustam Saidova,rustam.saidova82@mail.com,+998904388838,Buxoro,Stul,Mebel,5,55.64,Click
+ORD-11092,2026-05-17,Bekzod Qodirov,bekzod.qodirov88@mail.com,+998933017289,Nukus,Stol,Mebel,6,102.92,Click
+ORD-11281,2025-12-30,Sherzod Aliyev,sherzod.aliyev77@mail.com,+998941267689,Nukus,Smartfon,Elektronika,3,291.91,Click
+ORD-11305,10.10.2026,Sardor Toshmatov,sardor.toshmatov73@mail.com,+998914976500,Andijon,Printer,Ofis,8,151.9 USD,Naqd
+ORD-10628,2026-07-10,zarina ergashev,N/A,+998991296459,Toshkent,Monitor,Elektronika,7 dona,193.68,Naqd
+ORD-11316,2026-02-15,Sherzod Rahimova,sherzod.rahimova69@mail.com,+998909802658,Nukus,Stol,Mebel,7,114.28,naqd
+ORD-11214,2025-08-19,Nilufar Saidova,nilufar.saidova66@mail.com,+998902486007,  Farg'ona,mONITOR,Elektronika,4,193.3,null
+ORD-10646,19.11.2026,Jasur Qodirov,jasur.qodirov84@mail.com,+998907658793,-,PRINTER,Ofis,4,138.36,Naqd
+ORD-10585,2026-01-28,Kamola Karimov,kamola.karimov46@mail.com,+998941685757,Farg'ona,Smartfon,Elektronika,6,280.52,Naqd
+ORD-10625,2026-05-12,Kamola Saidova,kamola.saidova65@mail.com,+998933472527,Qarshi,Stul,Mebel,2,55.47,Payme
+ORD-11027,2026-01-29,Zarina Karimov,zarina.karimov56@mail.com,+998904765620,Andijon,Stul,Mebel,7 dona,56.21,Payme
+ORD-10034,2025-12-07,Shahzoda Karimov,shahzoda.karimov52@mail.com,+998915476257,null,Quloqchin,Aksessuar,2,24.41,Naqd
+ORD-11024,2025-02-25,Sherzod Ergashev,sherzod.ergashev44@mail.com,+998949157211, namangan ,Smartfon,Elektronika,2,282.21,Karta
+ORD-10573,14/02/2025,sHERZOD iSMOILOVA,sherzod.ismoilova13@mail.com,+998 90 395-0904,Buxoro,Stol,Mebel,1,109.67,Naqd
+ORD-10227,30-Jan-2026,Jasur Ismoilova,jasur.ismoilova1@mail.com,+998937942580,Nukus,printer,Ofis,2,156.75,Karta
+ORD-11320,02.08.2025,Sardor Ismoilova,sardor.ismoilova29@mail.com,+998999245415,Toshkent,Noutbuk,Elektronika,6,676.24,Click
+ORD-10362,2026-06-05,Shahzoda Ismoilova,shahzoda.ismoilova99@mail.com,+998913913368,Buxoro,Stol,Mebel,2,107.52,Click
+ORD-10799,08.09.2025,Gulnora Toshmatov,gulnora.toshmatov54@mail.com,+998915177013,Namangan,Klaviatura,Aksessuar,5,20.31,Karta
+ORD-11192,2026-06-16,shahzoda toshmatov,shahzoda.toshmatov19@mail.com,+998917124824,Samarqand,Quloqchin,Aksessuar,3,22.65,
+ORD-11299,05-Feb-2026,Sardor Rahimova,sardor.rahimova60@mail.com,+998915544781,Fergana,Noutbuk,Elektronika,4,587.82,Payme
+ORD-10565,2026-09-02,Malika Rahimova,malika.rahimova78@mail.com,+998912058811,Andijon,STOL,Mebel,7,106.42,Payme
+ORD-10989,2026-12-01,Sherzod Ismoilova,sherzod.ismoilova98@mail.com,+998915194647,Buxoro,Quloqchin,Aksessuar,7,25.27,Click
+ORD-10783,2026-04-18,Sherzod Saidova,sherzod.saidova8@mail,+998905065012,Qarshi,Stol,Mebel,3,109.36,Click
+ORD-10324,19.12.2025,Zarina Ismoilova,zarina.ismoilova20@mail.com,+998932516524,Namangan,Printer,Ofis,1,146.6,Karta
+ORD-10965,2025-10-31,Madina Rahimova,madina.rahimova91@mail.com,+998906922519,Andijon,Monitor,Elektronika,4,187.02,Naqd
+ORD-11365,2025-09-15,Zarina Nazarova,zarina.nazarova80@mail.com,+998935550839,Namangan,Smartfon,Elektronika,4,288.78,Click
+ORD-10709,18.04.2025, Ulugbek Ergashev ,ulugbek.ergashev41@mail.com,+998 99 423-0541,Farg'ona,Klaviatura,Aksessuar,8,18.39,Payme
+ORD-11049,23/03/2026,Rustam Qodirov,rustam.qodirov37@mail.com,+998943258306,Buxoro,Stol,Mebel,ikki,102.35,Naqd
+ORD-10308,2026-02-07,Madina Rahimova,madina.rahimova73@mail.com,+998999236745,Buxoro,Noutbuk,Elektronika,1,631.91,Payme
+ORD-10978,16.02.2025,Madina Saidova,madina.saidova2@mail.com,+998995876441,Andijon,Smartfon,Elektronika,3,315.3,nAQD
+ORD-10463,07.08.2026,Sardor Yusupova,sardor.yusupova80@mail.com,+998917965641,Samarqand,Klaviatura,Aksessuar,6,20.7 USD,Payme
+ORD-10094,05-Oct-2026,OTABEK TOSHMATOV,,+998906183,Qarshi,Smartfon,Elektronika,1,304.77,Karta
+ORD-10992,22-Sep-2026,SHAHZODA RAHIMOVA,shahzoda.rahimova38@mail.com,+998919593404,Farg'ona,Quloqchin,Aksessuar,3,25.6,cLICK
+ORD-10533,2026-12-21,Aziz Yusupova,aziz.yusupova75@mail.com,+998946337290,Nukus,Stul,Mebel,7,58.58,Karta
+ORD-10722,2025-10-20,Malika Ergashev,malika.ergashev18@mail.com,998915287493,Samarkand,Quloqchin,Aksessuar,3,24.03,Payme
+ORD-11241,13.03.2025,Gulnora Karimov,gulnora.karimov22@mail.com,+998919358431,buxoro,Printer,Ofis,4,164.27,Naqd
+ORD-10744,2026-07-27,Jasur Rahimova,jasur.rahimova6@mail.com,+998937399761,Nukus,Noutbuk,  Elektronika,2,665.25,Payme
+ORD-10749,2025-01-09,Sherzod Aliyev,sherzod.aliyev66@@mail.com,+998993425991,Toshkent,Printer,Ofis,4,150.21,Naqd
+ORD-11022,2026-09-13,Madina Aliyev,madina.aliyev50@mail.com,+998943053134,Samarqand,Quloqchin,Aksessuar,2,23.75,Karta
+ORD-10969,2025-04-23,bEKZOD sAIDOVA,bekzod.saidova30@mail.com,+998908731726,Buxoro,Smartfon,Elektronika,5,271.72,Payme
+ORD-10961,2025-01-11,Aziz Yusupova,aziz.yusupova17@mail.com,+998906416675,Nukus,Noutbuk,Elektronika,4,607.12,Karta
+ORD-11294,23-Mar-2025,Kamola Karimov,kamola.karimov86@mail.com,+998941201308,Samarqand,Stul,Mebel,6,61.06,Click
+ORD-10388,2025-08-15,Aziz Nazarova,aziz.nazarova91@mail.com,null,Farg'ona,Klaviatura,Aksessuar,3,20.72 USD,Click
+ORD-10113,2025-04-21,Bekzod Saidova,bekzod.saidova44@mail.com,+998997166651,Samarqand,Klaviatura,Aksessuar,5,20.3,Payme
+ORD-11200,2025-09-01,Aziz Toshmatov,aziz.toshmatov20@mail.com,,Toshkent,NOUTBUK,Elektronika,8,647.9,Click
+ORD-10110,02.03.2026, Sherzod Saidova ,sherzod.saidova93@mail.com,+998906243691,  nukus,Stul,Mebel,6,61.98,Click
+ORD-11366,23-Dec-2025,Madina Ismoilova,madina.ismoilova39mail.com,+998916620341,nUKUS,KLAVIATURA,Aksessuar,5,19.06,Payme
+ORD-10552,2026-01-20,JASUR ISMOILOVA,jasur.ismoilova84@mail.com,+998994099902,Samarqand,Quloqchin,Aksessuar,3,23.77,Payme
+ORD-10189,2026-08-05,Aziz Nazarova,aziz.nazarova86@mail.com,+998913944316,Nukus,Monitor,Elektronika  ,7,180.55,Naqd
+ORD-10247,2026-05-12,Dilnoza Nazarova,dilnoza.nazarova17@mail.com,+998917441,Qarshi,NOUTBUK,Elektronika,7,674.01,Payme
+ORD-10279,2025-01-25,bEKZOD kARIMOV,bekzod.karimov29@mail.com,+998996812025,Tosh.,Stul,Mebel,6,$54.02,Payme
+ORD-10092,2025-04-20,Sardor Qodirov,sardor.qodirov30@mail.com,+998947022335,NAMANGAN,Stol,Mebel,5,99.48,Payme
+ORD-10505,2026-06-22,Sherzod Ergashev,sherzod.ergashev26@mail.com,998911976175,samarqand,STUL,Mebel,2,59.8,Click
+ORD-11252,2026-11-07,Gulnora Karimov,gulnora.karimov42@mail.com,-,andijon,Klaviatura,Aksessuar,6,21.67,Payme
+ORD-10454,2025-01-22,Kamola Saidova,kamola.saidova88@mail.com,+998947009053,Buxoro,Klaviatura,Aksessuar,5,$21.59,Payme
+ORD-10386,2026-11-19,Sherzod Nazarova,sherzod.nazarova83@mail.com,+998912678,nAMANGAN,Quloqchin,Aksessuar,2,27.0,Click
+ORD-10437,23/08/2025,Jasur Qodirov,jasur.qodirov31@mail.com,+998 93 843-4998,Bukhara,Monitor,Elektronika,3,180.96,karta
+ORD-10769,26/07/2026,Sardor Saidova,sardor.saidova3@mail.com,+998933331197,Buxoro,Stol,Mebel,5,119.75,Naqd
+ORD-11248,2026-12-02,Gulnora Saidova,gulnora.saidova89@mail.com,+998909850822,Toshkent,Monitor,Elektronika,4,196.08,Click
+ORD-10654,10.04.2026,Shahzoda Ismoilova,shahzoda.ismoilova88@mail.com,+998901874073,Buxoro,Printer,Ofis,8,158.73,
+ORD-10524,2025-07-07,Otabek Nazarova,otabek.nazarova89@mail.com,+998936448586,Qarshi  ,stul,Mebel,-8,$54.36,Payme
+ORD-10019,29.12.2025,Malika Rahimova,malika.rahimova54@mail.com,+998948835373,Toshkent,Stul,Mebel,2,54.73,Click
+ORD-10404,2026-06-29,Zarina Ismoilova,zarina.ismoilova64@mail.com,+998902563468,Qarshi,Noutbuk,Elektronika,3,702.26,Naqd
+ORD-10184,16.10.2026,Madina Karimov,madina.karimov29@mail.com,+998902681042, Nukus ,Klaviatura,Aksessuar,6,20.87,Naqd
+ORD-10955,2026-01-30,Madina Ergashev,-,+998994559708,Andijon,Smartfon,Elektronika,2,303.66,Naqd
+ORD-10867,2026-06-08,Shahzoda Yusupova,shahzoda.yusupova23@mail.com,915716726,Samarqand,Quloqchin,Aksessuar,5,27.47,Karta
+ORD-10668,24.07.2026,sherzod saidova,sherzod.saidova84@mail.com,+998941892920,Andijon,Quloqchin,Aksessuar,3,22.77,Karta
+ORD-10739,2026-03-07,Madina Karimov,madina.karimov68@mail,,Toshkent,Monitor,Elektronika,7,null,Naqd
+ORD-10182,2026-02-09,Gulnora Rahimova,gulnora.rahimova44@mail.com,+998915872986,Toshkent,Stul,Mebel,-5,$65.46,naqd
+ORD-11131,09.08.2025,Kamola Ismoilova,kamola.ismoilova97@mail.com,+998945610156,Buxoro,STOL,Mebel,5,110.03,nAQD
+ORD-10721,2026-03-24,Zarina Karimov,,+998941403608,Fargona,Printer,Ofis,7,142.72,Naqd
+ORD-10198,2025-10-21,Jasur Saidova,jasur.saidova52@mail.com,+998913272119,Nukus,Noutbuk,Elektronika,6,714.07,Payme
+ORD-10312,16-Nov-2026,Bekzod Rahimova  ,bekzod.rahimova44@mail.com,+998997945,Andijon,Smartfon,Elektronika,1,320.45,Payme
+ORD-11000,21-Apr-2026,Ulugbek Qodirov,ulugbek.qodirov53@mail.com,+998943485821,Toshkent,Smartfon,Elektronika,5,297.42,Payme
+ORD-11026,04.02.2025,Malika Karimov,malika.karimov34@mail.com,+998937445414,Namangan,Stol,Mebel,2,100.31,Payme
+ORD-10287,24/05/2025,Malika Saidova,malika.saidova15@mail.com,+998902034637,Andijon,Smartfon,Elektronika,3,281.89,Payme
+ORD-10449,2026-06-18,Sardor Saidova,sardor.saidova85@mail.com,+998918932696,nukus,Smartfon,Elektronika,5,326.17 USD,Karta
+ORD-11292,22.08.2025,Sardor Toshmatov,sardor.toshmatov20@mail.com,+998945978127,Nukus,Printer,Ofis,5,141.55,cLICK
+ORD-10249,2026-07-17,Nilufar Saidova,nilufar.saidova65@mail.com,+998902916069,Namangan,Stol,Mebel,6,110.92,Naqd
+ORD-10257,2026-08-03,Sherzod Ergashev,sherzod.ergashev62@mail.com,+998931812172,Toshkent,Quloqchin,Aksessuar,2,25.63,pAYME
+ORD-10370,2026-12-01,Gulnora Saidova,gulnora.saidova9@mail.com,+998913915798,sAMARQAND,Quloqchin,  Aksessuar,7,22.7,Click
+ORD-10882,2025-02-22,Otabek Toshmatov,otabek.toshmatov82@mail.com,,Samarkand,Monitor,Elektronika,1,185.35,Click
+ORD-10513,2025-11-12,Ulugbek Toshmatov,ulugbek.toshmatov90@mail.com,+998931530633,Namangan,Smartfon,Elektronika,7,275.21,Karta
+ORD-10213,2025-06-23, Rustam Toshmatov ,rustam.toshmatov17@mail.com,+998999192588,Buxoro,Printer,Ofis,1,150.72,Naqd
+ORD-10926,2026-04-08,Ulugbek Rahimova  ,ulugbek.rahimova53@mail.com,+998994592084,Namangan,Monitor,Elektronika,3,191.9,Naqd
+ORD-11307,17-Jul-2025,Jasur Saidova,jasur.saidova98@mail.com,+998933400540,Farg'ona,Stul,Mebel,1,59.68,Karta
+ORD-10673,2025-03-25,Sherzod Toshmatov,sherzod.toshmatov58@mail.com,+998948617787,Namangan,Noutbuk,Elektronika,1,627.83,Naqd
+ORD-10236,2026-07-31,Nilufar Ismoilova,nilufar.ismoilova82@mail.com,,NUKUS,Noutbuk,Elektronika,2,586.37,Click
+ORD-10334,2025-06-04,gulnora qodirov,gulnora.qodirov17@mail.com,+998916749046,nukus  ,Noutbuk,Elektronika,8,603.62,Karta
+ORD-11326,2026-09-09,SHERZOD SAIDOVA,sherzod.saidova96@mail.com,+998919249059,Qarshi,Stul,Mebel  ,-5,$63.54,Karta
+ORD-10981,2026-11-07, Bekzod Qodirov ,bekzod.qodirov18@mail.com,,Toshkent,Klaviatura,Aksessuar,4,20.31,Payme
+ORD-10766,2025-07-15,Otabek Aliyev,otabek.aliyev90@mail,+998993312992,Namangan,Monitor,Elektronika,1,189.72,Click
+ORD-10022,02/03/2025,Zarina Yusupova,zarina.yusupova21@mail.com,+998941036161,N/A,Stul,Mebel,5,65.12,
+ORD-10774,2026-01-13,Jasur Saidova,jasur.saidova66@mail.com,+998903882757,Farg'ona,Noutbuk,  Elektronika,7,635.84,N/A
+ORD-10520,18/10/2025,Sherzod Aliyev,sherzod.aliyev73@mail.com,+998913873517,N/A,qULOQCHIN,Aksessuar,5,25.57,Click
+ORD-10493,2025-02-10,Madina Ergashev,madina.ergashev71@mail.com,+998949659168,Тошкент,STUL,Mebel,4,$57.49,Payme
+ORD-10665,2025-05-16,gULNORA qODIROV  ,gulnora.qodirov71@mail.com,+998904009366,Namangan,Printer,Ofis,3,150.11,Click
+ORD-10791,25/02/2026, Dilnoza Rahimova ,,+998999381494,Samarqand  ,Klaviatura,Aksessuar,3,19.01,nAQD
+ORD-10071,23/10/2025,Gulnora Karimov,gulnora.karimov90@mail.com,+998938617381,Samarqand,Klaviatura,Aksessuar,4,21.7,Karta
+ORD-11345,2026-01-28,  Aziz Aliyev,aziz.aliyev96@mail.com,+998992644281,Nukus,Stol,Mebel,6,119.88,Payme
+ORD-11281,2025-12-30,Sherzod Aliyev,sherzod.aliyev77@mail.com,+998941267689,Nukus,Smartfon,Elektronika,3,291.91,Click
+ORD-10689,2025-02-07,Shahzoda Saidova,shahzoda.saidova62@mail.com,+998949155420,Qarshi,Monitor,Elektronika,4,187.71,Naqd
+ORD-11024,2025-02-25,Sherzod Ergashev,sherzod.ergashev44@mail.com,+998949157211, namangan ,Smartfon,Elektronika,2,282.21,Karta
+ORD-10021,2025-02-21,Jasur Saidova,jasur.saidova83@mail.com,,,Smartfon,Elektronika,4,279.98,Payme
+ORD-11164,2026-06-06,Zarina Karimov,zarina.karimov60@mail.com,+998943736881,  Buxoro,Printer,Ofis,2,157.81,Click
+ORD-11290,2026-05-03,Ulugbek Nazarova,ulugbek.nazarova25@mail.com,+998944121650,Qarshi,Klaviatura,Aksessuar,5,20.93,Naqd
+ORD-11276,21.08.2026,Jasur Nazarova,jasur.nazarova57@mail.com,+998946681113,Buxoro,Printer,Ofis,5,144.1,Karta
+ORD-11308,2026-09-28,Aziz Nazarova  ,aziz.nazarova61@mail.com,+998993451490,Namangan,Printer,Ofis,6,149.54,Click
+ORD-10422,2025-05-03,Kamola Toshmatov,,+998941111126,Tashkent,Smartfon,Elektronika,8,292.27,Click
+ORD-10129,2025-02-10,Jasur Ergashev,jasur.ergashev31@mail.com,948372274,Buxoro,Quloqchin,Aksessuar,6,24.36,Click
+ORD-10495,2025-07-04,Jasur Ergashev,jasur.ergashev99@mail.com,+998993270069,Nukus,Smartfon,Elektronika,7,289.41,Naqd
+ORD-10085,2026-06-23,Malika Saidova,malika.saidova58@mail.com,+998903418526,Nukus,Smartfon,Elektronika,3,274.49,click
+ORD-11190,25/10/2026,Zarina Karimov,zarina.karimov41@mail.com,+998903361155,Andijon,Monitor,Elektronika,3,182.32,kARTA
+ORD-10609,2026-09-06,Sardor Toshmatov,sardor.toshmatov96@mail.com,+998916412444,Farg'ona,Smartfon,Elektronika,5,286.29,Click
+ORD-10309,24/07/2025,Jasur Aliyev,jasur.aliyev12@mail.com,+998904472,Buxoro,Stol,Mebel,5 dona,120.5,payme
+ORD-10667,2026-01-05,bEKZOD sAIDOVA,bekzod.saidova55@mail.com,998935416038,Namangan,Monitor,Elektronika,6,177.69,Karta
+ORD-10995,2026-07-30,Sardor Ergashev,sardor.ergashev94@mail.com,+998943288458,Andijan,qULOQCHIN,Aksessuar,N/A,24.0,Click
+ORD-11407,2025-12-03,Shahzoda Saidova,shahzoda.saidova65@mail.com,+998939369723,nUKUS,Monitor,Elektronika,1,196.28,Click
+ORD-10740,18-Mar-2025,aziz yusupova,aziz.yusupova31@mail.com,+998913759542,Farg'ona,STUL,Mebel,5,54.75,Naqd
+ORD-10368,2026-12-11,Ulugbek Yusupova,,+998907401894,Nukus,Monitor,Elektronika,7,196.44,Click
+ORD-10573,14/02/2025,sHERZOD iSMOILOVA,sherzod.ismoilova13@mail.com,+998 90 395-0904,Buxoro,Stol,Mebel,1,109.67,Naqd
+ORD-10008,09.03.2025,Sherzod Qodirov,sherzod.qodirov27@mail.com,+998996279418,Andijon,Monitor,Elektronika,8,176.24,Payme
+ORD-11402,2025-05-28,Sherzod Saidova,sherzod.saidova18@mail.com,+998912563462,Nukus,Monitor,Elektronika,5,176.2,
+ORD-10817,2025-01-04,Kamola Nazarova,kamola.nazarova58@mail.com,+998943329735,Toshkent,smartfon,Elektronika  ,2,322.14,Click
+ORD-11404,2025-06-17,Sardor Karimov,sardor.karimov4@mail.com,+998939097767,Samarqand,Smartfon,Elektronika,4,298.1,Karta
+ORD-11098,2025-11-18,Dilnoza Saidova,dilnoza.saidova12@mail.com,+998995655311,Andijon,Noutbuk,Elektronika,1,628.25,Click
+ORD-11392,2026-06-22,Ulugbek Ergashev,ulugbek.ergashev59@mail.com,+998996938052,Nukus,Stul,Mebel,5,60.28,Payme
+ORD-10103,2025-09-07,Aziz Karimov,null,+998994442778,Samarkand,Printer,Ofis,4,152.59,karta
+ORD-11239,2026-10-25,Sardor Yusupova,sardor.yusupova81@mail.com,+998906699558,Qarshi,Printer,Ofis,ikki,150.72,null
+ORD-10932,2026-02-28,Malika Saidova,malika.saidova52@mail.com,+998936909123,Nukus,Stol,Mebel,6,101.49,Karta
+ORD-10418,2026-11-29,  mADINA nAZAROVA,madina.nazarova58@mail.com,,  Qarshi,Stol,Mebel,2,104.67,Payme
+ORD-10048,22.02.2026,Sardor Rahimova,,+998998816912,Nukus,Stul,  Mebel,1,56.48,Payme
+ORD-10916,2025-11-13,Malika Karimov,malika.karimov70@mail.com,+998909370358,samarqand,qULOQCHIN, Aksessuar ,8,24.07,Click
+ORD-10186,02-Jul-2026,Jasur Ismoilova,jasur.ismoilova94@mail.com,+998903937099,Nukus,Klaviatura,Aksessuar,3,21.74,Naqd
+ORD-10172,07/01/2026,Dilnoza Ismoilova,dilnoza.ismoilova70@mail.com,+998932233658,Nukus,Klaviatura,Aksessuar,8,21.06,
+ORD-11419,2025-06-01,Jasur Karimov,jasur.karimov13@mail.com,+998943115770,Buxoro,Smartfon,Elektronika,2,286.95,Click
+ORD-10815,2026-06-19,Dilnoza Rahimova,dilnoza.rahimova0@mail.com,+998949725395,nAMANGAN,Klaviatura,Aksessuar,8,19.89,Click
+ORD-10824,22-Oct-2026,MADINA ISMOILOVA,madina.ismoilova43@mail.com,+998947403032,Nukus,Smartfon,Elektronika,4,283.41,
+ORD-11181,2025-01-07,Aziz Qodirov,aziz.qodirov79@mail.com,+998941316613,TOSHKENT,Monitor,Elektronika,4,173.61,Karta
+ORD-10062,2026-04-04,Madina Saidova,madina.saidova2@mail.com,+998905936453,  Andijon,Stol,Mebel,7,114.22,Click
+ORD-11384,19.02.2025,dILNOZA qODIROV,dilnoza.qodirov97@mail.com,+998912509488,Buxoro,Printer,Ofis,2,153.46,Naqd
+ORD-10477,2025-03-29,  Sardor Nazarova,sardor.nazarova14@mail.com,+998905077673,Buxoro  ,Quloqchin,Aksessuar,5,22.57,-
+ORD-10333,2025-02-24,Rustam Rahimova,rustam.rahimova81@mail.com,+998992194801,Qarshi,Stol,Mebel,4,110.01,Payme
+ORD-11140,2026-11-12,Sherzod Nazarova,sherzod.nazarova87@mail.com,+998939427273,Nukus,Smartfon,Elektronika,4,$321.54,payme
+ORD-10286,2026-11-25,Kamola Qodirov,kamola.qodirov38@mail.com,+998933917016,tOSHKENT,Noutbuk, Elektronika ,7,696.1,Karta
+ORD-10195,2026-06-17,Bekzod Toshmatov,bekzod.toshmatov56@mail.com,+998904446065,Qarshi,Printer,Ofis,2,161.97,Payme
+ORD-11368,2025-07-30,Malika Aliyev,malika.aliyev76@mail.com,+998934071536,Qarshi,kLAVIATURA,Aksessuar,6,18.98,Payme
+ORD-10371,2026-08-22, Otabek Toshmatov ,otabek.toshmatov32@mail.com,+998906545923,qARSHI,Quloqchin,Aksessuar,3,22.7 USD,Click
+ORD-11251,23/05/2026,Sherzod Rahimova,sherzod.rahimova26@mail.com,+998991261602,Tosh.,KLAVIATURA,Aksessuar,7,18.82,Naqd
+ORD-11137,02.10.2026,Rustam Karimov,rustam.karimov74@mail.com,+998916899311,Nukus,qULOQCHIN,Aksessuar,1000,27.48,Naqd
+ORD-10530,2026-08-18,Jasur Yusupova,jasur.yusupova96@mail.com,+998903461642,Buxoro,Quloqchin,Aksessuar,8,25.16,pAYME
+ORD-11148,2026-01-08,Gulnora Qodirov,gulnora.qodirov51@mail.com,+998998382743,Nukus,Noutbuk,Elektronika,2,598.47,Click
+ORD-10999,2026-05-03,nILUFAR eRGASHEV,nilufar.ergashev61@mail.com,+998935856148,Samarqand,Klaviatura,Aksessuar,8,19.47,cLICK
+ORD-10757,2025-03-08,kAMOLA tOSHMATOV,kamola.toshmatov15@mail.com,+998913194370,Andijon,Stul,Mebel,4,60.39,Click
+ORD-11156,16-Sep-2026,Madina Toshmatov,madina.toshmatov99@@mail.com,+998904304141,Farg'ona,Monitor,Elektronika,8,178.54,Naqd
+ORD-11335,2026-01-18,Zarina Ergashev,zarina.ergashev84@mail.com,+998933444368,Farg'ona,Quloqchin,Aksessuar,6,24.54,Payme
+ORD-10471,2025-11-23,dILNOZA aLIYEV,dilnoza.aliyev69@mail.com,+998993509536,,noutbuk,Elektronika,4,604.92,Payme
+ORD-11265,2026-08-09,Jasur Karimov,jasur.karimov82@mail.com,+998945739034,Nukus,Stol,Mebel,8,119.03,Karta
+ORD-11275,2025-12-06,Aziz Karimov,aziz.karimov11@mail.com,+998936984,Andijon  ,Noutbuk,Elektronika,3,709.53,Click
+ORD-11405,2026-11-17,Zarina Rahimova,zarina.rahimova58@mail.com,+998937243076,qARSHI,Smartfon,Elektronika,5,304.62,Click
+ORD-10499,2025-05-15,Gulnora Toshmatov,gulnora.toshmatov25@mail.com,+998905246497,Toshkent,Smartfon,Elektronika,8,299.86,Payme
+ORD-10128,26.11.2025,Rustam Ismoilova,rustam.ismoilova77@mail.com,+998949411547,Buxoro,Klaviatura,Aksessuar,1,19.8,Click
+ORD-10772,2025-04-22,Ulugbek Yusupova,ulugbek.yusupova42@mail.com,+998998575505,Namangan  ,Stol,Mebel,-2,102.77,Karta
+ORD-10712,2026-06-10,Zarina Saidova,null,+998904567549,,Quloqchin,Aksessuar,8,22.66,Karta
+ORD-10170,2026-06-02,AZIZ RAHIMOVA,aziz.rahimova58@mail.com,+998914609524,Fargona,Stul,Mebel,1,54.61,Payme
+ORD-10120,25.01.2026,sHAHZODA tOSHMATOV,shahzoda.toshmatov68@mail.com,+998919393009,Fergana,Quloqchin,Aksessuar,2,24.49,Naqd
+ORD-10956,2025-11-24,Shahzoda Qodirov,shahzoda.qodirov25@mail.com,+998911833152,QARSHI,Printer,Ofis,8,136.4,Click
+ORD-10545,2026-10-15,ulugbek yusupova,ulugbek.yusupova21@mail.com,+998916789409,Toshkent,sTOL,Mebel,5,115.62,nAQD
+ORD-10692,15-May-2025,sherzod ismoilova,sherzod.ismoilova37@mail.com,+998947993768,Farg'ona,Stol,Mebel,8,116.59,Karta
+ORD-11301,2025-04-19,Zarina Karimov,-,+998938997703,Namangan,Printer,Ofis,3,142.05,Payme
+ORD-10844,2026-08-29,Bekzod Ismoilova,bekzod.ismoilova45@mail.com,+998933155739,Nukus,Klaviatura,Aksessuar,2,20.2,Click
+ORD-10797,07.10.2026,Sherzod Toshmatov,sherzod.toshmatov0@mail.com,+998 90 924-8388,Samarkand,Stol,Mebel,4,100.15,Karta
+ORD-10399,2025-08-04,Zarina Saidova,zarina.saidova75@mail.com,+998917893744,Toshkent,Stol,  Mebel,4,99.95,Karta
+ORD-10201,2025-04-26,Bekzod Aliyev,bekzod.aliyev4@mail.com,+998941262492,Andijon,Klaviatura,Aksessuar,4,18.27,Naqd
+ORD-10702,16/02/2026,Jasur Nazarova,jasur.nazarova98@mail.com,+998918282524,Toshkent,pRINTER,Ofis,7,157.78,Karta
+ORD-10250,2026-03-12,rUSTAM eRGASHEV,rustam.ergashev13@mail.com,915994727,Toshkent,Klaviatura,Aksessuar,8,19.05,Naqd
+ORD-10316,2025-06-03,Shahzoda Rahimova,shahzoda.rahimova18@mail.com,992681144,Samarqand,Stul,Mebel,2,63.43,Click
+ORD-10147,2026-07-14,Bekzod Karimov,bekzod.karimov43@mail.com,+998918795078,Qarshi,Printer,Ofis,3,159.34,-
+ORD-10469,2026-05-10,Sardor Rahimova  ,sardor.rahimova22@mail.com,+998942599943,Namangan,Printer,Ofis,1,156.92,Payme
+ORD-11102,22/11/2025,Nilufar Rahimova,nilufar.rahimova75@mail.com,+998903840983,Toshkent,Quloqchin,Aksessuar,4,25.69,Payme
+ORD-10403,2025-05-16,Madina Qodirov,madina.qodirov13@mail.com,+998904394845,nukus,STUL,Mebel,uch,61.27,Karta
+ORD-10342,2026-03-31,Dilnoza Rahimova,dilnoza.rahimova48@mail.com,+998905240244,qARSHI,Stul,Mebel,3,56.47,Naqd
+ORD-10142,2026-07-16,oTABEK yUSUPOVA,-,+998999854536,Nukus,Quloqchin,Aksessuar,2,26.38,Karta
+ORD-11183,2025-01-27,Gulnora Toshmatov,gulnora.toshmatov68@mail.com,+998991661,bUXORO,Smartfon,Elektronika  ,6,327.28,Click
+ORD-10453,2025-12-31,Sherzod Karimov,sherzod.karimov82@mail.com,+998919998515,Samarqand,Noutbuk,Elektronika,3,648.42,Click
+ORD-11398,30-Dec-2025,Jasur Ismoilova,jasur.ismoilova65@mail.com,+998999004,Tosh.,Monitor,Elektronika,8,164.44,Click
+ORD-10356,25/05/2026,RUSTAM NAZAROVA,rustam.nazarova95@mail.com,+998902722069,,Smartfon,Elektronika,7,272.15,Naqd
+ORD-11162,01-Jan-2025,Sardor Ismoilova,sardor.ismoilova32@mail.com,+998945542317,Qarshi,Stol,Mebel,3,106.23,
+ORD-10336,2025-05-13,Nilufar Saidova,nilufar.saidova78@mail.com,998948204299,Nukus,Smartfon,Elektronika,7,327.92,Payme
+ORD-10068,31/07/2026,Dilnoza Toshmatov,N/A,+998905163953,Samarkand,Quloqchin,Aksessuar,7,25.53,Karta
+ORD-11352,23-Aug-2025,Sherzod Ismoilova,sherzod.ismoilova91@mail.com,+998942947659,Samarqand,Stol,Mebel,3,102.06,Naqd
+ORD-10942,2025-07-11,Bekzod Saidova,bekzod.saidova30@mail.com,+998915981533,Andijon,Printer,Ofis,4,156.79,Payme
+ORD-11040,09/08/2025,Sherzod Ergashev,sherzod.ergashev48@mail.com,+998991546929,Bukhara,Printer,Ofis,7,157.88,
+ORD-10083,2026-04-12,Sherzod Ergashev,sherzod.ergashev41@mail.com,+998915006492,nukus,Stul,Mebel,null,64.27,Payme
+ORD-11007,2026-01-19,Dilnoza Rahimova,dilnoza.rahimova77@mail.com,+998903920363,Farg'ona,Stol,Mebel,2,114.37,Payme
+ORD-11229,05/10/2026,Shahzoda Toshmatov,shahzoda.toshmatov73@mail.com,+998945387112,Fergana,Stul,Mebel,5,59.18,cLICK
+ORD-10984,2025-01-09,Kamola Aliyev,kamola.aliyev63@mail.com,+998918823508,Buxoro,Smartfon,Elektronika,5,307.43,Karta
+ORD-10016,04.05.2025,kAMOLA sAIDOVA,kamola.saidova31@mail.com,+998912074176,Farg'ona,Stol,Mebel,1,111.94,Karta
+ORD-10159,05/05/2025,Kamola Ergashev,kamola.ergashev25@mail,+998914971774,Qarshi,Klaviatura,Aksessuar  ,1,19.44,Click
+ORD-10281,2026-12-19,DILNOZA YUSUPOVA,dilnoza.yusupova47@mail.com,+998942424426,Samarqand,stul,Mebel,3,61.65,Payme
+ORD-10718,2026-10-24,Dilnoza Saidova  ,dilnoza.saidova11@mail.com,+998911416143,Namangan,Monitor,Elektronika,2,185.18,Naqd
+ORD-11323,2025-07-29,AZIZ SAIDOVA,aziz.saidova23@mail.com,+998 90 169-8940,Nukus,Stul,Mebel,2,62.91,Karta
+ORD-10480,2026-11-10,Jasur Qodirov,jasur.qodirov84@mail.com,+998932810117,Toshkent,Monitor,Elektronika  ,5,193.23,Payme
+ORD-10536,01.10.2026,RUSTAM ISMOILOVA,rustam.ismoilova23@mail.com,+998949546564,  Nukus,Stul,Mebel,8,58.62,Karta
+ORD-10558,2025-01-04,Jasur Ergashev,N/A,+998943033459,Farg'ona,Klaviatura,Aksessuar,6,20.73,Payme
+ORD-11139,2025-07-02,Sardor Rahimova,sardor.rahimova20@mail.com,+998947853764,fARG'ONA,Monitor,Elektronika,4,$177.05,Click
+ORD-10788,2025-06-21,Madina Rahimova,madina.rahimova5@mail.com,+998949598324,Samarqand,Quloqchin,Aksessuar,6,24.11,Karta
+ORD-10905,31-May-2026,Dilnoza Ismoilova,dilnoza.ismoilova20@mail.com,+998907650332,Nukus,Quloqchin,Aksessuar,8,25.27,Click
+ORD-10678,2025-02-11,sHAHZODA qODIROV,-,-,Andijan,Smartfon,Elektronika,3,325.84 USD,Naqd
+ORD-11319,07-Jun-2026,Ulugbek Qodirov,ulugbek.qodirov97@mail.com,+998939258203, Toshkent ,Noutbuk,Elektronika,7,656.5,Naqd
+ORD-11059,2026-04-27,Madina Yusupova  ,madina.yusupova19@mail.com,+998944139098,Qarshi,mONITOR,Elektronika,5,166.74,Naqd
+ORD-10580,2026-03-04,Bekzod Ismoilova,null,+998908896240,Toshkent,Noutbuk,Elektronika,7,654.05,pAYME
+ORD-10100,18.11.2026,Ulugbek Saidova,ulugbek.saidova95@mail.com,998031780,bUXORO,Printer,Ofis,7,154.65,Payme
+ORD-10329,28-Feb-2025,Sardor Toshmatov  ,sardor.toshmatov76@mail.com,+998946361758,Buxoro,Klaviatura,Aksessuar,1,20.62,Click
+ORD-11388,2026-04-19,Otabek Toshmatov,otabek.toshmatov70@mail.com,N/A,Buxoro,Smartfon,Elektronika,3,284.74,Naqd
+ORD-11378,2025-01-24,Bekzod Qodirov,bekzod.qodirov69@mail.com,+998934441489,Qarshi,Stul,Mebel,7,63.48,Click
+ORD-10084,2026-01-26,Dilnoza Nazarova,dilnoza.nazarova49@mail.com,+998919310235,Toshkent,Stol,Mebel,uch,110.05,Click
+ORD-10003,2025-10-12,Nilufar Qodirov,-,+998916647,Samarkand,Printer,Ofis,2,146.4 USD,Click
+ORD-10504,2026-01-24,Gulnora Nazarova,gulnora.nazarova8@mail.com,+998942089275,Namangan,Printer,Ofis,8,139.04,Click
+ORD-11246,2025-10-17,Ulugbek Ergashev,ulugbek.ergashev41@mail.com,918514591,Andijon,Klaviatura,Aksessuar,5,$21.78,Payme
+ORD-10038,2025-09-18,Ulugbek Ismoilova,ulugbek.ismoilova5@mail.com,+998941028374,Andijon,Klaviatura,Aksessuar,6,19.73,Click
+ORD-11222,2025-12-27,Zarina Rahimova,zarina.rahimova78@mail.com,+998994818006,Farg'ona,Printer,Ofis,5,138.04,Naqd
+ORD-10557,2025-06-05,dilnoza qodirov,dilnoza.qodirov89@mail.com,+998937565434,Toshkent,Monitor,Elektronika,8,179.21,Payme
+ORD-10216,2025-07-03,Gulnora Karimov,gulnora.karimov13@mail.com,+998909797727,Buxoro,Stul,Mebel,4,56.3,Click
+ORD-11243,21.04.2025,Malika Aliyev,malika.aliyev44@mail.com,+998919698799,bUXORO,Monitor,  Elektronika,2,179.92,Karta
+ORD-10456,2025-03-12,Otabek Ismoilova,otabek.ismoilova67@mail.com,998918539415,Namangan,Quloqchin,Aksessuar,5,25.21,Payme
+ORD-10543,2025-04-25,  Otabek Aliyev,otabek.aliyev77@mail.com,+998913535634,Qarshi,Noutbuk,Elektronika,6,690.02,click
+ORD-10081,2026-07-19,ZARINA YUSUPOVA,zarina.yusupova18@mail.com,+998944197911,Buxoro,Stol,Mebel,999,105.08,Payme
+ORD-10038,2025-09-18,Ulugbek Ismoilova,ulugbek.ismoilova5@mail.com,+998941028374,Andijon,Klaviatura,Aksessuar,6,19.73,Click
+ORD-11409,2026-08-04,Shahzoda Qodirov,shahzoda.qodirov42@mail.com,+998932361122,Andijon,Stul,Mebel,3,61.48,Naqd
+ORD-10790,03-Feb-2026,Ulugbek Nazarova,,+998944692601,Samarqand,Noutbuk,Elektronika,null,669.49,Click
+ORD-10574,2026-08-30,Jasur Yusupova,jasur.yusupova74@mail.com,+998938030765,Andijan,Stol,Mebel,6,104.06,Naqd
+ORD-10594,2026-03-28,Sherzod Ismoilova,sherzod.ismoilova33@mail.com,+998934095339,andijon,Quloqchin,Aksessuar,1,25.83,Click
+ORD-10835,31.08.2026,Malika Ergashev,malika.ergashev55@mail.com,+998917777894,Andijon,Printer,Ofis,1,138.56,payme
+ORD-10183,06-May-2026,Kamola Saidova,null,+998915548852,nAMANGAN,Monitor,Elektronika,3,165.93,KARTA
+ORD-10375,2025-02-10,Rustam Yusupova,rustam.yusupova87@mail.com,+998937398370,Samarkand,Klaviatura,Aksessuar,7,19.03,Click
+ORD-10838,2026-01-29,Otabek Rahimova,otabek.rahimova61@mail.com,+998946005706,Buxoro,Quloqchin,Aksessuar,2,24.13,Karta
+ORD-10962,06.12.2026,Kamola Ergashev,kamola.ergashev6@mail.com,+998 93 172-2698,Samarqand,Noutbuk,  Elektronika,1,708.13,Naqd
+ORD-10067,2025-07-08,Zarina Saidova,zarina.saidova6@mail.com,+998939014965,Samarqand,Printer,Ofis,2,147.02,Naqd
+ORD-10326,2025-08-18,Nilufar Ismoilova,nilufar.ismoilova32@mail.com,+998996124763,Namangan,Noutbuk,Elektronika,7,701.41,Click
+ORD-10419,2026-02-27,Madina Yusupova,madina.yusupova45@mail.com,+998999986747,-,printer,Ofis,5,142.45,naqd
+ORD-11184,2025-07-26,  Sherzod Yusupova,sherzod.yusupova38@mail.com,+998918118298,Namangan,Klaviatura,Aksessuar,4,21.75,Karta
+ORD-10408,2025-06-08,sHAHZODA nAZAROVA,null,+998995255251,-,SMARTFON,Elektronika,7,303.88,Click
+ORD-10697,2026-09-18,rustam rahimova,rustam.rahimova78@mail.com,+998901704130,Samarqand,Smartfon,Elektronika,3,307.8,Karta
+ORD-10846,2026-03-06,Sardor Nazarova,sardor.nazarova19@mail.com,-,Nukus,Quloqchin,Aksessuar,1,27.32,Karta
+ORD-10173,08.02.2026,Malika Toshmatov,malika.toshmatov47@mail.com,+998937133857,Buxoro,SMARTFON,Elektronika,4 dona,306.15,Payme
+ORD-10912,21.12.2026,Ulugbek Nazarova,ulugbek.nazarova86@mail.com,+998906558596,Nukus,Quloqchin,Aksessuar,2,25.01 USD,kARTA
+ORD-11258,25.04.2025,Zarina Saidova,zarina.saidova29@mail.com,+998907510631,Buxoro,Smartfon, Elektronika ,2,315.75,
+ORD-10331,24.06.2025,Kamola Ergashev,kamola.ergashev84@mail.com,+998994038955,nAMANGAN,Monitor,Elektronika,2,178.95,Click
+ORD-10285,2026-12-04,Malika Rahimova,malika.rahimova38@mail.com,+998991676621,Andijon,Quloqchin,Aksessuar,6,23.24,Karta
+ORD-10941,2026-03-24,Jasur Rahimova,jasur.rahimova1@mail.com,993567729,Toshkent,Noutbuk,Elektronika  ,2,659.33,Naqd
+ORD-10958,2026-04-18,Aziz Ismoilova,aziz.ismoilova36@mail.com,+998917758043,Toshkent,noutbuk,Elektronika,1,628.86,Naqd
+ORD-11176,2025-08-08,Sherzod Nazarova,sherzod.nazarova23@mail.com,+998938857213,Andijan,sTOL,Mebel,8,106.97,kARTA
+ORD-10485,2026-04-05,SHAHZODA ALIYEV,shahzoda.aliyev69@mail.com,+998914468811,BUXORO,Printer,  Ofis,4,160.88,Click
+ORD-11237,2026-08-11,Jasur Rahimova,jasur.rahimova89@mail.com,+998947837960,nUKUS,Stul,Mebel,8,55.66,Click
+ORD-10233,2026-04-18,Nilufar Ergashev,nilufar.ergashev90@mail.com,+998918356053,Namangan,Noutbuk,Elektronika,2,691.47,Payme
+ORD-10527,2025-12-15,Zarina Qodirov,null,+998998233471,Nukus,Smartfon,Elektronika,6,302.67,Karta
+ORD-10454,2025-01-22,Kamola Saidova,kamola.saidova88@mail.com,+998947009053,Buxoro,Klaviatura,Aksessuar,5,$21.59,Payme
+ORD-10049,2026-08-13,Ulugbek Ismoilova,-,+998941098919,Fergana,Noutbuk,Elektronika,5,682.95,Payme
+ORD-11073,2026-04-15,AZIZ ALIYEV,aziz.aliyev25@mail.com,+998905433714,Qarshi,Monitor,Elektronika,7,172.48,Naqd
+ORD-10836,2026-10-31,Zarina Aliyev,zarina.aliyev95@mail.com,+998942503425,Qarshi,Quloqchin,Aksessuar,7,23.88,Payme
+ORD-11255,10.11.2026,Dilnoza Saidova,dilnoza.saidova88@mail.com,+998912183202,Samarqand,Quloqchin,Aksessuar,2,23.29,Payme
+ORD-10762,2026-07-18,Nilufar Nazarova,nilufar.nazarova10@mail.com,+998912409758,Namangan,monitor,Elektronika,8,180.68,Karta
+ORD-10604,2025-02-13,Gulnora Ergashev,gulnora.ergashev38@mail.com,+998996098837,Qarshi,Stol,Mebel,8,103.94,Naqd
+ORD-10917,14-Aug-2026,NILUFAR RAHIMOVA,nilufar.rahimova46@mail.com,+998932497018,Samarqand,Monitor,Elektronika,3,187.58,Payme
+ORD-10489,30/05/2026,Jasur Saidova,jasur.saidova77@mail.com,+998947273997,Buxoro,Quloqchin,Aksessuar,7,24.96,Karta
+ORD-10840,06/01/2025,Malika Toshmatov,malika.toshmatov71@mail.com,+998946273013,SAMARQAND,Quloqchin,Aksessuar,1,23.14,Karta
+ORD-10641,02/10/2025,Zarina Yusupova,zarina.yusupova81@mail.com,+998998276689,Toshkent,Stol,Mebel,4,107.01,Karta
+ORD-10271,13.01.2025,Gulnora Toshmatov,gulnora.toshmatov90@mail.com,, Buxoro ,Smartfon,Elektronika,8,327.18,Click
+ORD-10811,2025-07-10,Nilufar Toshmatov,,+998914322233,Qarshi,Printer,Ofis,3,150.08,Naqd
+ORD-10548,19/03/2026,Malika Ergashev,malika.ergashev78@mail.com,+998936619820,Namangan,Printer,Ofis,5,159.07,cLICK
+ORD-10660,2025-07-15,Malika Yusupova,malika.yusupova34@mail.com,+998939290765,Nukus,Klaviatura,Aksessuar,3,19.73,Karta
+ORD-11349,2026-07-03,Otabek Ismoilova,otabek.ismoilova83@mail.com,+998 90 524-8063,Samarqand,Stul,Mebel,8,56.09,payme
+ORD-10061,24-Jul-2026,Sherzod Aliyev,sherzod.aliyev1@mail.com,+998994205394,Samarqand,mONITOR,Elektronika,4,187.92,Payme
+ORD-10202,2025-09-08,Rustam Ismoilova,rustam.ismoilova94@mail.com,+998907748892,qarshi,Noutbuk,Elektronika,4,655.17,Naqd
+ORD-10266,26-Apr-2025,mADINA sAIDOVA,madina.saidova30@mail.com,+998942191383,toshkent,Stul,Mebel,-6,65.21,Karta
+ORD-10473,2025-09-26,Dilnoza Ergashev,dilnoza.ergashev10@mail.com,+998949419194,Nukus,Stul,Mebel,3,63.14 USD,Payme
+ORD-11353,2026-12-17,Rustam Saidova,rustam.saidova55@mail.com,+998909810978,FARG'ONA,Printer,Ofis  ,2,$147.56,Naqd
+ORD-10400,10.08.2026,Bekzod Ergashev,bekzod.ergashev18@mail.com,+998903790,Namangan,Noutbuk,Elektronika,3,652.16,Payme
+ORD-11123,2026-04-30,Rustam Ergashev,rustam.ergashev91@mail.com,+998939976215,Fergana,Printer, Ofis ,2,158.56,Payme
+ORD-10280,2026-06-27,Gulnora Rahimova,gulnora.rahimova30@mail.com,N/A,,Klaviatura,Aksessuar,3,20.85,Naqd
+ORD-10302,21.06.2025,Madina Nazarova  ,madina.nazarova81@mail.com,+998906632941, Qarshi ,Printer,Ofis,,142.96,Karta
+ORD-10683,2025-07-09,Sherzod Toshmatov,sherzod.toshmatov10@mail.com,N/A,Samarkand,Klaviatura,Aksessuar,7,20.14,nAQD
+ORD-10551,25/01/2025,Otabek Yusupova,otabek.yusupova79@mail,+998901954320,Andijon,Noutbuk,Elektronika  ,2,677.05,Naqd
+ORD-10322,2025-03-01,Nilufar Yusupova,nilufar.yusupova31@mail.com,+998908657937,Toshkent  ,Klaviatura,Aksessuar,6,20.82,Click
+ORD-10029,2025-04-20,Bekzod Aliyev,bekzod.aliyev95@mail.com,+998993607983,Namangan,Smartfon,Elektronika,5 dona,$306.29,Click
+ORD-10130,27-Nov-2026,Ulugbek Qodirov,ulugbek.qodirov76@mail.com,+998906614484,Samarqand,Printer,Ofis,6,137.84,PAYME
+ORD-10241,2026-10-07,Rustam Yusupova,rustam.yusupova23@mail.com,+998918250013,Nukus,Stul,Mebel,-1,62.85,Karta
+ORD-11199,2026-11-09,Sherzod Qodirov,sherzod.qodirov18@mail.com,+998991574205,Nukus,printer,Ofis,1,158.83,Karta
+ORD-10808,2026-06-15,uLUGBEK qODIROV,ulugbek.qodirov24@mail.com,+998943782058,nukus,Smartfon,Elektronika,-,311.51,Payme
+ORD-11204,2025-05-10,Malika Ergashev,malika.ergashev44@mail.com,+998938592777,Nukus,Monitor,Elektronika,2,196.79,Karta
+ORD-10796,2025-12-17,  Aziz Yusupova,aziz.yusupova31@mail.com,+998911907210,Andijon,Printer, Ofis ,4,153.24,Payme
+ORD-10884,2025-06-30,Kamola Yusupova,kamola.yusupova32@mail.com,+998902785812,Nukus,Monitor,Elektronika  ,5 dona,193.32 USD,Karta
+ORD-10497,2026-06-08,Kamola Rahimova,kamola.rahimova78@mail.com,+998917353173,Nukus,Stul,Mebel,1,63.22,Click
+ORD-10996,2025-04-28,Aziz Saidova,,+998903567284,Samarqand,Klaviatura,Aksessuar,2,18.99,Naqd
+ORD-10452,2026-12-06,Dilnoza Ismoilova,,+998917231035,Samarqand,Stol,Mebel,4,,Naqd
+ORD-10478,24.01.2025,Gulnora Saidova,N/A,+998914554677,Andijon,Stol,Mebel,5,111.07,null
+ORD-11054,2025-01-29,mALIKA yUSUPOVA,malika.yusupova76@mail.com,+998904273782, toshkent ,QULOQCHIN,Aksessuar,8,26.66,Naqd
+ORD-10598,2026-09-25,Gulnora Karimov,gulnora.karimov28@mail.com,+998946996068,Samarqand,Stul,Mebel,6,54.66,Karta
+ORD-10127,2025-03-20,Dilnoza Nazarova,dilnoza.nazarova82@mail.com,+998909507,Nukus,Monitor,Elektronika,8,182.89,Naqd
+ORD-10924,2026-09-08,Sherzod Ismoilova,sherzod.ismoilova99@mail.com,+998942046902,Farg'ona,Noutbuk,Elektronika,7,$712.21,Karta
+ORD-10348,2025-02-16,Shahzoda Rahimova,shahzoda.rahimova1@mail.com,+998913860721,Farg'ona,Smartfon,Elektronika,6,323.67,Click
+ORD-11106,2025-06-09,Nilufar Karimov,nilufar.karimov68@mail.com,+998994534335,Nukus,Stul, Mebel ,6,61.75,Click
+ORD-10706,29/01/2025,Sherzod Toshmatov,sherzod.toshmatov69@mail.com,+998995340101,Andijan,Noutbuk,Elektronika,5,$679.45,Naqd
+ORD-10979,2026-04-09,malika aliyev,malika.aliyev62@mail.com,+998935317440,qARSHI,Printer,Ofis,5,145.93,Naqd
+ORD-11079,2025-11-26,zARINA nAZAROVA,zarina.nazarova59@mail.com,+998949630721,Samarqand,Klaviatura,Aksessuar,2,19.7,Naqd
+ORD-11227,2026-11-15,MADINA ERGASHEV,madina.ergashev35@mail.com,+998909296214, Andijon ,Quloqchin,Aksessuar,-,23.73,Karta
+ORD-10392,2026-02-11,Bekzod Saidova,bekzod.saidova46@mail.com,+998991177698,Andijon,Smartfon,Elektronika,3,315.43,Karta
+ORD-11289,2025-04-04,Sardor Rahimova,sardor.rahimova91@mail.com,+998 90 106-4443,Nukus,Quloqchin,Aksessuar,4,23.55,Naqd
+ORD-10117,2026-11-09,Jasur Aliyev,jasur.aliyev54@mail.com,+998948416270,null,Stol,Mebel,5,103.74,Naqd
+ORD-10105,2025-09-01,Bekzod Karimov,bekzod.karimov75@mail.com,+998931264762,Buxoro,Printer,Ofis,5,136.57,Payme
+ORD-11218,2026-02-08,Madina Nazarova,madina.nazarova91mail.com,+998906826801,Qarshi,Stul,  Mebel,8,60.88,naqd
+ORD-10795,03/12/2025,Dilnoza Yusupova,dilnoza.yusupova17@mail.com,-,Tashkent,Stol,Mebel,7,N/A,Click
+ORD-10380,2025-01-18,Ulugbek Qodirov,ulugbek.qodirov49@mail.com,+998909973031,Toshkent,Printer,Ofis,2,157.68,Naqd
+ORD-10503,2026-09-18,Nilufar Toshmatov,nilufar.toshmatov84@mail,+998993976601,Qarshi,Monitor,Elektronika,6,195.53,Naqd
+ORD-11394,18/01/2026,Ulugbek Qodirov,ulugbek.qodirov3@mail.com,998939174221,Andijan,Monitor,Elektronika,1,169.76,Karta
+ORD-11044,2026-08-07,Rustam Qodirov,rustam.qodirov16@mail.com,+998995109477,Nukus,Klaviatura,Aksessuar,3,20.42,Click
+ORD-10878,2026-12-15,Nilufar Ismoilova,nilufar.ismoilova16@mail.com,+998931762444,Toshkent,Monitor,Elektronika,4,188.67,Payme
+ORD-10352,2025-09-25,Rustam Karimov,rustam.karimov83@mail.com,+998931207369,Andijon,Smartfon,Elektronika,6,301.15,Naqd
+ORD-10294,13.06.2025,Kamola Ismoilova,kamola.ismoilova12@mail.com,+998915045872,Namangan,Klaviatura,Aksessuar,1,21.06,Karta
+ORD-11035,25/09/2026,Madina Toshmatov,madina.toshmatov83@mail.com,+998904903596,Samarqand,Quloqchin,Aksessuar,1,23.42,Payme
+ORD-10852,14/04/2026,Madina Ismoilova,madina.ismoilova23@mail.com,+998946939158,QARSHI,Stul,Mebel,5,57.31,Payme
+ORD-10742,2025-03-16,Dilnoza Nazarova  ,dilnoza.nazarova99@mail.com,+998998357303,Samarqand,Klaviatura,Aksessuar,8 dona,20.32,Naqd
+ORD-10966,2025-01-14,Zarina Karimov,zarina.karimov85@mail.com,,Nukus,Klaviatura,Aksessuar,4,19.95,Click
+ORD-10968,14-Feb-2026,Ulugbek Saidova,ulugbek.saidova24mail.com,,Nukus,Klaviatura, Aksessuar ,3,20.75,Naqd
+ORD-10092,2025-04-20,Sardor Qodirov,sardor.qodirov30@mail.com,+998947022335,NAMANGAN,Stol,Mebel,5,99.48,Payme
+ORD-10888,2025-04-13,Madina Saidova,madina.saidova92@mail.com,+998993303365,Toshkent,Stul, Mebel ,2,58.53,Naqd
+ORD-11206,2026-07-07, Dilnoza Ergashev ,,+998993797658,Farg'ona,printer,Ofis,3,138.0,karta
+ORD-10337,18-Jan-2026, Aziz Karimov ,aziz.karimov1@mail.com,939909268,Andijon,Klaviatura,Aksessuar,1,20.71,Karta
+ORD-10024,2026-05-30,Dilnoza Ismoilova,dilnoza.ismoilova67@mail.com,+998911954280,Samarqand,Stol,Mebel,3,100.51,naqd
+ORD-10745,10-Apr-2026,MADINA ISMOILOVA,madina.ismoilova49@mail.com,+998948182,samarqand,Noutbuk,Elektronika,6,669.62,Naqd
+ORD-11087,2025-04-16,Jasur Ismoilova,jasur.ismoilova93@mail.com,+998915697377,Buxoro,QULOQCHIN,Aksessuar,5,25.32,Karta
+ORD-10933,2025-07-01,Rustam Qodirov,rustam.qodirov70@mail.com,+998993728933,Nukus,Printer,Ofis,7,143.55,Payme
+ORD-11113,25.02.2025,Bekzod Toshmatov,bekzod.toshmatov11@mail.com,+998933373320,Farg'ona,Printer,Ofis,8,$146.88,Payme
+ORD-10091,17.03.2025,Gulnora Ergashev,gulnora.ergashev56@mail.com,+998936018975,Nukus,qULOQCHIN,Aksessuar,5,24.78,CLICK
+ORD-10860,2025-12-30,kAMOLA tOSHMATOV,null,+998908227688,Qarshi,Stul, Mebel ,4 dona,55.02,Karta
+ORD-10615,2025-02-14,Zarina Rahimova,zarina.rahimova8@mail.com,+998931172342,Samarqand,MONITOR,Elektronika,2,195.12,karta
+ORD-10506,2025-09-23,Shahzoda Ismoilova,shahzoda.ismoilova67@mail.com,+998996936673,Buxoro,Printer,Ofis,8,150.59,Payme
+ORD-11153,2026-01-29,Bekzod Ismoilova,bekzod.ismoilova32@mail.com,+998911469840,Andijon,mONITOR,Elektronika,5,$167.34,Naqd
+ORD-10202,2025-09-08,Rustam Ismoilova,rustam.ismoilova94@mail.com,+998907748892,qarshi,Noutbuk,Elektronika,4,655.17,Naqd
+ORD-11143,2026-09-17,shahzoda karimov,shahzoda.karimov31@mail.com,+998918917395,Samarqand,Printer,Ofis  ,6,135.68,Payme
+ORD-10849,2026-08-26,Malika Toshmatov,malika.toshmatov62@mail.com,+998909874478,Farg'ona,Monitor,Elektronika,5,181.86,null
+ORD-11095,04.02.2025,Aziz Ismoilova,aziz.ismoilova82@mail.com,+998939031838,Nukus,Monitor,  Elektronika,1,197.85,click
+ORD-11417,12.11.2026,Dilnoza Qodirov,dilnoza.qodirov20@mail.com,+998948591,Farg'ona,Printer,Ofis,5,143.81,Payme
+ORD-10967,16-Nov-2025,Sardor Ismoilova,sardor.ismoilova90@mail.com,+998943583673,Samarqand,Printer,Ofis,3,141.56,Click
+ORD-11135,2026-04-19,  Kamola Saidova,kamola.saidova95@mail.com,+998944533909,Buxoro,quloqchin,Aksessuar  ,7,23.78,Naqd
+ORD-10985,08-Mar-2025,GULNORA SAIDOVA,gulnora.saidova37@mail.com,+998908614476,Toshkent,Monitor,Elektronika,4,172.19,Naqd
+ORD-10746,2026-08-25,RUSTAM ERGASHEV,rustam.ergashev24@mail.com,+998902722846,Тошкент,Printer,  Ofis,2,152.79,Karta
+ORD-10607,2025-09-23,Malika Nazarova,malika.nazarova20@mail.com,+998991981641,Buxoro,Noutbuk,Elektronika,6,644.94,Karta
+ORD-10576,10-Aug-2025, Dilnoza Qodirov ,dilnoza.qodirov78@mail.com,+998943987,Nukus,Quloqchin,Aksessuar,6,23.18,Karta
+ORD-10619,2026-06-11,Ulugbek Qodirov,ulugbek.qodirov29@mail.com,-,FARG'ONA,Klaviatura,Aksessuar,2,19.86,karta
+ORD-10224,10-Sep-2025,JASUR ISMOILOVA,jasur.ismoilova91@mail.com,+998902376369,Namangan,Monitor,Elektronika,3,175.68,Karta
+ORD-11078,04.06.2025,Shahzoda Aliyev,shahzoda.aliyev4@mail.com,+998937820513,Toshkent,Printer,Ofis,5,155.71,Payme
+ORD-10214,21.05.2025,Dilnoza Karimov,dilnoza.karimov80@mail.com,+998912140312,Buxoro,Stul,Mebel,1,56.62,Payme
+ORD-10728,2026-05-09,Nilufar Karimov,nilufar.karimov34@mail.com,+998995209218,Nukus,nOUTBUK,Elektronika,6,694.52,Karta
+ORD-11414,14/11/2026,Gulnora Nazarova,gulnora.nazarova73@mail.com,+998901678300,Buxoro,Printer,Ofis,5,144.9,Naqd
+ORD-11121,2025-12-21,Malika Saidova,malika.saidova87@mail.com,+998907785940,Tosh.,Smartfon,Elektronika,3,289.14,Payme
+ORD-11250,2026-06-05,shahzoda ergashev,shahzoda.ergashev47@mail.com,+998904598598,N/A,Quloqchin,Aksessuar,8,27.25,Karta
+ORD-10078,03/10/2026,KAMOLA ISMOILOVA,,+998904415140,NAMANGAN,stol,Mebel,3,119.41,Payme
+ORD-10946,2025-07-04,Sherzod Saidova,sherzod.saidova38@mail.com,null,Toshkent,qULOQCHIN,Aksessuar,2,27.38,CLICK
+ORD-10001,2025-09-08,Malika Karimov,malika.karimov28@mail.com,+998912719583,Samarqand,Monitor,Elektronika,7,163.14,NAQD
+ORD-10389,2026-01-03,Zarina Saidova,zarina.saidova99@mail.com,+998939170024,Samarqand,Stol,Mebel,-3,113.2,N/A
+ORD-10572,2025-06-13,Zarina Saidova,zarina.saidova85@mail.com,+998901906432,Fargona,Quloqchin,Aksessuar,5,23.55,Click
+ORD-10440,2026-02-27,rustam aliyev,rustam.aliyev33@mail.com,+998916093108,Toshkent,Printer,Ofis,1,150.7,karta
+ORD-11215,16/10/2026,Shahzoda Qodirov,,+998935628257,Namangan,Noutbuk,Elektronika,6,639.55,Click
+ORD-10983,10.10.2025,Sherzod Qodirov,null,+998911689543,Farg'ona,stul,Mebel,2,59.2,pAYME
+ORD-10561,2025-07-17,Sardor Toshmatov,sardor.toshmatov3@mail.com,+998995001116,Qarshi,Noutbuk,Elektronika,7,593.19,click
+ORD-10787,2025-01-17,Madina Yusupova,madina.yusupova53@mail.com,+998901244275,Farg'ona,Smartfon,Elektronika,4,310.8 USD,Naqd
+ORD-11286,2025-03-27,Zarina Aliyev,zarina.aliyev57@mail.com,+998906345,Samarqand,Monitor,Elektronika,1,191.19,Naqd
+ORD-10918,2026-03-29,Otabek Saidova,null,+998913079808,Qarshi,mONITOR,Elektronika,1,175.08,null
+ORD-10682,03.03.2026,Ulugbek Karimov,ulugbek.karimov90@mail.com,+998936267145,qARSHI,Smartfon,Elektronika,8,307.43,Click
+ORD-10298,2026-08-24,Dilnoza Karimov,dilnoza.karimov90@mail.com,+998912860938,fARG'ONA,Quloqchin,Aksessuar,2,24.37,pAYME
+ORD-10546,13-Feb-2026,Dilnoza Toshmatov,dilnoza.toshmatov60@mail.com,+998938990421,Andijon,Stol,Mebel,500,114.04,Payme
+ORD-10544,2026-06-25,Madina Saidova,madina.saidova4@mail.com,+998932416021,bUXORO,Quloqchin,Aksessuar,3,26.69,Payme
+ORD-10278,30.09.2026,Gulnora Ismoilova,gulnora.ismoilova31@mail.com,+998947178606,Qarshi,Monitor,Elektronika,4,188.37,Karta
+ORD-10436,2026-07-16,Malika Rahimova,malika.rahimova6@mail.com,+998907660764,Samarqand,Stol,Mebel,2,104.77,Karta
+ORD-10323,2026-10-13,Kamola Saidova,kamola.saidova15@mail.com,+998905059047,FARG'ONA,Stul,Mebel,8,61.13,
+ORD-10491,2026-03-26,Sardor Rahimova,sardor.rahimova78@@mail.com,+998946450844,Qarshi,Quloqchin,Aksessuar,4,24.64,Naqd
+ORD-10972,27.06.2026, Ulugbek Toshmatov ,ulugbek.toshmatov77@mail.com,+998949700973,Nukus,Monitor,Elektronika,2,186.52,
+ORD-11391,2025-03-10,Madina Toshmatov,madina.toshmatov48@mail.com,998911009619,Namangan,Noutbuk,Elektronika,500,653.76,Payme
+ORD-11149,2026-02-27,Malika Toshmatov,malika.toshmatov84@mail.com,+998933381527,Andijon,Printer,Ofis,8,141.3,nAQD
+ORD-10271,13.01.2025,Gulnora Toshmatov,gulnora.toshmatov90@mail.com,, Buxoro ,Smartfon,Elektronika,8,327.18,Click
+ORD-10883,2025-05-17,Sherzod Rahimova,sherzod.rahimova52mail.com,+998995947522,Farg'ona,Monitor,Elektronika,1,184.53,Naqd
+ORD-11372,2025-10-12,Dilnoza Karimov,dilnoza.karimov13@mail.com,+998999979545, Namangan ,Smartfon,Elektronika,3,317.03,Payme
+ORD-11125,2026-05-17,Gulnora Karimov,gulnora.karimov58@mail.com,998931840094,Farg'ona,Smartfon,Elektronika,5,295.54,Click
+ORD-10828,31.05.2025,Madina Saidova,madina.saidova76@mail.com,+998933447304,Toshkent,Stol,Mebel,6,105.8,Naqd
+ORD-11247,26-Mar-2025,Ulugbek Qodirov,ulugbek.qodirov62@mail.com,+998909241629,samarqand,sTUL,Mebel,6,60.74,Payme
+ORD-11177,2025-05-24,Otabek Aliyev,otabek.aliyev15@mail.com,+998948169423,Nukus,Noutbuk,Elektronika,8,688.75,Naqd
+ORD-11191,2025-02-09,Bekzod Toshmatov,bekzod.toshmatov7@mail.com,+998994520289,Namangan,Stol,Mebel,6 dona,112.59,Karta
+ORD-11028,2026-07-09,Dilnoza Aliyev,dilnoza.aliyev97@mail.com,+998931436075,Farg'ona,nOUTBUK,Elektronika,5,690.33,kARTA
+ORD-11206,2026-07-07, Dilnoza Ergashev ,,+998993797658,Farg'ona,printer,Ofis,3,138.0,karta
+ORD-10803,2025-01-05,Sardor Toshmatov,sardor.toshmatov1@mail.com,,Qarshi  ,Klaviatura,Aksessuar,7,21.7,Payme
+ORD-11219,2025-08-10,Ulugbek Qodirov,ulugbek.qodirov72@mail.com,,Fargona,Noutbuk,Elektronika,2,623.0,Payme
+ORD-11228,13.01.2025,Rustam Yusupova,rustam.yusupova37@mail.com,+998911348529,Qarshi,Quloqchin,Aksessuar,8,24.57,Karta
+ORD-10007,2026-01-24,Madina Toshmatov,madina.toshmatov34@mail.com,994684531,Farg'ona,sTOL,Mebel,1,104.04,Naqd
+ORD-10310,2026-04-28,Malika Aliyev,malika.aliyev62@mail.com,+998932529023,NUKUS  ,Stul,Mebel,1000,58.45,
+ORD-11089,2025-05-27,Jasur Ismoilova,jasur.ismoilova21@@mail.com,+998941004141,  Farg'ona,QULOQCHIN,Aksessuar,2,26.98,Naqd
+ORD-11211,2026-08-23,Bekzod Qodirov,bekzod.qodirov86@mail.com,+998914453272,Qarshi,Smartfon,Elektronika,3,310.33,Click
+ORD-10282,22-Mar-2026,Jasur Ismoilova,null,+998914972370,  Namangan,Noutbuk,Elektronika,-5,695.62,PAYME
+ORD-11329,2026-11-01,Jasur Aliyev,jasur.aliyev2@mail.com,+998931587080,Samarqand  ,Stul,Mebel,5,55.7,Payme
+ORD-11130,30/04/2025,Otabek Rahimova,otabek.rahimova24@mail.com,+998995378446,Namangan,Stul,Mebel,4,62.33,Naqd
+ORD-10149,2025-10-20,otabek karimov,otabek.karimov45@mail.com,+998906568772,Namangan,Klaviatura, Aksessuar ,2,21.2,Payme
+ORD-10398,11-Jun-2025,SARDOR TOSHMATOV,sardor.toshmatov46@mail.com,998992985251,Andijon,Quloqchin,Aksessuar,7,26.56,Naqd
+ORD-10785,2026-01-02,OTABEK TOSHMATOV,otabek.toshmatov22@mail.com,+998911577888,Andijon,Stol,Mebel,8 dona,114.33,Naqd
+ORD-10328,2026-05-09,Gulnora Aliyev,gulnora.aliyev8@mail.com,+998935638619,Farg'ona,Smartfon,Elektronika,5,285.67,
+ORD-10487,2026-02-26,Aziz Nazarova,aziz.nazarova38@mail.com,+998945593537,Buxoro,Stul,Mebel,4,55.28,Karta
+ORD-10578,2025-12-18,Rustam Qodirov,rustam.qodirov28@mail.com,+998933630468,Buxoro,Quloqchin,  Aksessuar,,22.93,Payme
+ORD-10650,2025-11-12,kAMOLA sAIDOVA,kamola.saidova2@mail.com,+998991584005,Toshkent,Printer,Ofis,4,142.59,Payme
+ORD-10523,10/04/2025,Bekzod Rahimova,bekzod.rahimova58@mail.com,+998938808058,Qarshi,Stol,Mebel,4,119.84,Karta
+ORD-11317,2025-04-29,sARDOR sAIDOVA,sardor.saidova97@mail.com,+998 93 481-5074,aNDIJON,Quloqchin,Aksessuar,1,25.72,Naqd
+ORD-10725,2025-11-22,malika aliyev,malika.aliyev59@mail.com,+998997829609,Samarqand,Noutbuk,Elektronika,8,$588.76,Karta
+ORD-10272,2025-10-03,Nilufar Nazarova,nilufar.nazarova93@mail.com,+998901492516,Farg'ona,Quloqchin, Aksessuar ,7,23.86,Naqd
+ORD-11257,2025-07-26,MALIKA RAHIMOVA,malika.rahimova11@mail.com,+998999354503,Andijon,Stul,Mebel,3,60.22,Naqd
+ORD-10764,03.07.2025,Otabek Qodirov,otabek.qodirov56@mail.com,+998915456445,Samarqand,Noutbuk,Elektronika,6,702.19,Click
+ORD-10087,2025-08-29,Dilnoza Ismoilova,dilnoza.ismoilova80@mail.com,+998934816586,Samarqand,SMARTFON,Elektronika,7,328.7,null
+ORD-10165,2026-09-25,Sardor Ismoilova,sardor.ismoilova81@mail.com,+998909355692,Namangan,Stul,Mebel,5,59.8,
+ORD-11293,02/11/2026,Kamola Yusupova,kamola.yusupova87@mail.com,998935721932,Buxoro,noutbuk,Elektronika  ,2,593.01,Payme
+ORD-10613,2025-05-02,Nilufar Aliyev,nilufar.aliyev28@mail.com,+998913388393,Andijon,Noutbuk,Elektronika  ,5,601.29,Karta
+ORD-10556,14-Mar-2025,Malika Karimov,malika.karimov73@mail.com,+998938480659,Toshkent,Smartfon,Elektronika,8,278.93,Naqd
+ORD-10194,2026-06-23,Madina Ismoilova,madina.ismoilova57@mail.com,+998997069742,Samarqand,Smartfon,Elektronika,2,$273.71,karta
+ORD-10327,23.04.2026,Rustam Aliyev,rustam.aliyev38@mail.com,+998997663113,N/A,Klaviatura, Aksessuar ,1,20.05,Click
+ORD-10344,2026-05-25,GULNORA RAHIMOVA,gulnora.rahimova25@mail.com,+998994351238,Namangan,Smartfon,Elektronika,4,$291.48,Payme
+ORD-10109,2025-04-12,Rustam Ergashev,rustam.ergashev89@mail.com,+998904607488,Nukus,Stul,Mebel,8,64.66,Payme
+ORD-10156,2025-07-10,  Madina Rahimova,madina.rahimova63@mail.com,+998997492570,Samarqand,Noutbuk,Elektronika,5,685.75,Payme
+ORD-10531,2026-11-29,Rustam Yusupova,rustam.yusupova40@mail.com,+998936109503,Nukus,Klaviatura,Aksessuar,6,21.96,Naqd
+ORD-11195,09-Mar-2025,Madina Rahimova,madina.rahimova14@mail.com,+998948791898,Nukus,Stul,Mebel,8,55.61,Naqd
+ORD-10376,2026-06-11,Aziz Ergashev,aziz.ergashev65@mail.com,+998949167227,Tosh.,Printer,Ofis,5,161.95,Karta
+ORD-11362,2026-10-24,Bekzod Saidova,bekzod.saidova96@mail.com,+998915049023,Namangan,Stul,Mebel,8,63.28,
+ORD-10737,20/06/2026,Otabek Ismoilova,otabek.ismoilova93@mail.com,+998934218734,  Toshkent,Klaviatura,Aksessuar,5,20.72,Payme
+ORD-10481,2025-11-20,Madina Qodirov,madina.qodirov62@mail.com,999918107,Samarqand,Smartfon,Elektronika,3,281.93,Payme
+ORD-10889,16-May-2025,Malika Karimov,malika.karimov31@mail.com,+998905490530,Buxoro,Noutbuk,Elektronika,-1,$688.01,Naqd
+ORD-10599,2025-01-24,Madina Aliyev,madina.aliyev10@mail.com,+998998473546,Samarqand,Klaviatura,Aksessuar,7,18.78,Click
+ORD-10906,10/06/2025,gulnora yusupova,gulnora.yusupova34@mail.com,+998909749335,Nukus,Stul,Mebel,3,62.92,Payme
+ORD-11420,09-May-2026,sHERZOD iSMOILOVA,sherzod.ismoilova55@mail.com,+998943057,namangan,Klaviatura, Aksessuar ,4,21.58,Naqd
+ORD-11266,2025-12-20,Zarina Ismoilova,zarina.ismoilova81@mail.com,+998949038452,Buxoro,Monitor,Elektronika,8,181.31,Click
+ORD-10472,2025-08-16,Rustam Ismoilova,rustam.ismoilova55@mail.com,+998937615632,Buxoro,Smartfon,Elektronika,3,290.17,Payme
+ORD-11262,2025-09-09,Aziz Saidova,aziz.saidova77@mail.com,+998995828,Buxoro,Smartfon,Elektronika,3,302.83,Click
+ORD-10017,2026-10-09,Madina Karimov,,+998912130789,Toshkent,Smartfon,Elektronika,6,274.25,Karta
+ORD-10732,2026-02-07,Nilufar Qodirov,nilufar.qodirov68@mail.com,902300622,TOSHKENT,Stol,Mebel,8,113.79,Click
+ORD-10666,2025-11-21,Rustam Toshmatov,rustam.toshmatov90@mail.com,+998998263354,bUXORO,Smartfon,Elektronika,5,277.01,Naqd
+ORD-10076,2025-06-14,Sherzod Nazarova,sherzod.nazarova42@mail.com,+998949312590,Namangan,Smartfon,Elektronika,7,318.81,Naqd
+ORD-10135,2025-07-05,Ulugbek Toshmatov,ulugbek.toshmatov88@mail.com,+998 99 377-7286,Qarshi,quloqchin,Aksessuar,1,24.55,Karta
+ORD-10002,2026-07-29,Sardor Yusupova,sardor.yusupova25@mail.com,+998998038374,Andijan,Noutbuk,Elektronika,8,661.6,Naqd
+ORD-10438,2025-11-30,Aziz Karimov,aziz.karimov60@mail.com,+998945570355,Qarshi,Printer,Ofis,3,164.09,Karta
+ORD-11099,13.06.2026,Nilufar Ismoilova,nilufar.ismoilova1@mail.com,+998947985675,Toshkent,Printer,Ofis,2,140.79,Karta
+ORD-10320,2026-09-12,SHERZOD ALIYEV,sherzod.aliyev82@mail.com,+998904153037,Qarshi,Stul,Mebel,4,64.96,Payme
+ORD-10954,2025-05-06,Kamola Toshmatov,kamola.toshmatov1@mail.com,+998931182888,farg'ona,Printer,Ofis,4,148.96,Click
+ORD-11223,2026-10-17,Ulugbek Nazarova,ulugbek.nazarova23@mail.com,+998944391499,Namangan,Stol,Mebel,8,106.71,Payme
+ORD-11119,2025-02-15,Bekzod Saidova,bekzod.saidova27@mail.com,+998938304810,Samarqand,Klaviatura,Aksessuar,6,19.54,Karta
+ORD-10804,12/11/2025,Kamola Qodirov,kamola.qodirov82@mail.com,+998992195114,Nukus,Stol,Mebel,1,120.83,naqd
+ORD-10322,2025-03-01,Nilufar Yusupova,nilufar.yusupova31@mail.com,+998908657937,Toshkent  ,Klaviatura,Aksessuar,6,20.82,Click
+ORD-10568,2025-03-24,Nilufar Karimov,nilufar.karimov0@mail.com,+998904010048,sAMARQAND,Stol,Mebel,5,108.16,Payme
+ORD-10862,22/04/2025,Shahzoda Toshmatov,N/A,+998943715129,Bukhara,Monitor,Elektronika,6,188.9,Naqd
+ORD-10252,2026-06-30,Sardor Karimov,sardor.karimov35@mail.com,+998993824903,-,printer,Ofis,5,143.68,Click
+ORD-10858,10/05/2026,Malika Aliyev,malika.aliyev37@mail.com,+998934574653,Toshkent,Monitor,Elektronika,7,169.83,Click
+ORD-11080,2025-06-15,Ulugbek Toshmatov,ulugbek.toshmatov66@mail.com,+998903788322,andijon,Noutbuk,Elektronika,8,698.07,nAQD
+ORD-11339,2025-09-18,Malika Ismoilova,malika.ismoilova70@mail.com,+998914804776,Fargona,Noutbuk,Elektronika,8,600.2,Click
+ORD-10063,2026-03-12,Kamola Saidova,kamola.saidova95@mail.com,+998996549757,Farg'ona,pRINTER,  Ofis,8,143.13,Click
+ORD-10791,25/02/2026, Dilnoza Rahimova ,,+998999381494,Samarqand  ,Klaviatura,Aksessuar,3,19.01,nAQD
+ORD-10090,2025-08-26,Madina Saidova,madina.saidova59@mail.com,+998938710313,Namangan,Quloqchin,Aksessuar,1,26.99,PAYME
+ORD-11009,30-Mar-2025,Shahzoda Ergashev,shahzoda.ergashev74@mail.com,+998902614070,Andijon,Klaviatura,Aksessuar,1,N/A,Naqd
+ORD-11161,2026-09-05,Sardor Rahimova,sardor.rahimova62@mail.com,, Nukus ,Klaviatura,Aksessuar,2,20.88,Payme
+ORD-10157,2026-12-12,Sardor Ismoilova,sardor.ismoilova62@mail.com,+998913057514,Buxoro,Monitor,Elektronika,,178.27,Payme
+ORD-10442,2025-07-13,Madina Karimov,madina.karimov52@mail.com,+998998333427,,Printer,Ofis,4,139.9,Payme
+ORD-11253,06/09/2026,Dilnoza Toshmatov,dilnoza.toshmatov31@mail.com,+998995331630,Nukus,Quloqchin,Aksessuar,5,23.52,CLICK
+ORD-10700,01.03.2026,Jasur Aliyev,jasur.aliyev46@mail.com,998913543614,Nukus,Printer,Ofis,4,139.14,payme
+ORD-10415,2026-06-15,uLUGBEK qODIROV,ulugbek.qodirov1mail.com,+998902512732,Namangan,Klaviatura,Aksessuar  ,6,19.39,Click
+ORD-10825,2025-04-02,Gulnora Rahimova,gulnora.rahimova43@mail.com,+998994156740,samarqand,sMARTFON,Elektronika,6,277.65,Click
+ORD-10553,14-Mar-2026,Jasur Saidova,jasur.saidova88@mail.com,+998935317391,Buxoro,MONITOR,Elektronika,2,171.98,Naqd
+ORD-10512,2025-12-29,Aziz Yusupova,aziz.yusupova8@mail.com,+998915705338,Toshkent,Printer,Ofis,6,-,Karta
+ORD-10522,2026-09-24,Nilufar Ismoilova,nilufar.ismoilova45@mail.com,+998936575607,Andijon,Stol,Mebel,,N/A,payme
+ORD-10847,29.06.2026,Jasur Aliyev,jasur.aliyev14@mail.com,+998997824657,Samarkand,Smartfon,Elektronika,6,308.41,Click
+ORD-10691,2025-06-15,rUSTAM qODIROV,rustam.qodirov36@mail.com,,Fargona,Noutbuk,Elektronika,8,615.17,Karta
+ORD-11279,2026-03-28,Aziz Ismoilova,aziz.ismoilova74@mail.com,+998994050662,Qarshi,Printer,Ofis,1,164.11,Click
+ORD-10474,2026-10-30,Sardor Saidova,sardor.saidova73@mail.com,+998919795418,Andijon,Stul,Mebel,4,54.86,Payme
+ORD-10991,2026-04-25,Sherzod Ergashev,sherzod.ergashev45@mail.com,+998 94 882-7453,Nukus,Printer,Ofis,7,148.84,Naqd
+ORD-10729,2026-07-01,Gulnora Karimov,gulnora.karimov72@mail.com,,Samarqand,Quloqchin,Aksessuar,7,25.99,karta
+ORD-11273,2025-10-07,Sardor Qodirov,sardor.qodirov95@mail.com,+998993614824,Nukus,Quloqchin,Aksessuar,4,23.25,Click
+ORD-10181,2025-08-01,MADINA ALIYEV,madina.aliyev88@mail.com,+998946319061,Qarshi,Monitor,Elektronika,6,182.18,Click
+ORD-10696,17/02/2025,OTABEK NAZAROVA,otabek.nazarova98@mail.com,+998995487758,Buxoro,Printer,Ofis,2,156.19,Payme
+ORD-10957,2026-04-09,Shahzoda Rahimova,shahzoda.rahimova21mail.com,+998996484048,Nukus,Smartfon,Elektronika,4,304.58,Click
+ORD-11355,2025-06-15,Bekzod Rahimova,bekzod.rahimova11@mail.com,+998994133828,Andijon,Noutbuk,Elektronika,8,$670.78,cLICK
+ORD-10402,2026-10-01, Bekzod Ismoilova ,bekzod.ismoilova84@mail.com,+998995437920,Buxoro,Quloqchin,Aksessuar,6,27.11,Naqd
+ORD-11336,2025-10-27,Kamola Saidova,kamola.saidova18@mail.com,+998947842181,Fargona,Printer,Ofis,7,137.59,Click
+ORD-10346,2025-06-02,Malika Ismoilova  ,malika.ismoilova11@mail.com,+998992259100,Samarqand,Stol,Mebel,-5,113.18,Payme
+ORD-10664,29/12/2025,sHERZOD yUSUPOVA,sherzod.yusupova77@mail.com,991763562,Toshkent,Stol,Mebel  ,5,110.1,Payme
+ORD-10251,2025-08-03,Rustam Rahimova,rustam.rahimova94@mail.com,+998996882609,nUKUS,Klaviatura,Aksessuar,3,20.46,Karta
+ORD-10296,2026-05-20,Bekzod Ismoilova,bekzod.ismoilova69@mail.com,+998933945353,Qarshi,Klaviatura,Aksessuar,1,,Karta
+ORD-11151,2026-09-01,Rustam Aliyev,rustam.aliyev4@mail.com,+998913483430,Namangan,Monitor,Elektronika  ,1,169.96,Click
+ORD-10944,2025-09-26,Malika Toshmatov,malika.toshmatov23mail.com,998902298244,Qarshi,Monitor,Elektronika,6 dona,194.86,Karta
+ORD-11224,27/11/2025,Kamola Toshmatov,kamola.toshmatov2@mail.com,+998904184143,Namangan,Quloqchin,Aksessuar,5,26.28,Karta
+ORD-10263,2025-08-07,Nilufar Saidova,nilufar.saidova80@mail.com,+998 91 790-7345,Qarshi,Printer,Ofis,4,137.6,Naqd
+ORD-10121,2025-03-21,Shahzoda Karimov,shahzoda.karimov40@mail.com,+998998202195,Nukus,Stol,Mebel,7,105.37,Payme
+ORD-11101,01-May-2025,Gulnora Aliyev,gulnora.aliyev43@mail.com,+998942444438,Qarshi,Printer,Ofis,2,138.49,Naqd
+ORD-10679,2025-03-23,Gulnora Saidova,gulnora.saidova61@mail.com,+998933493203,bUXORO,Stul,Mebel,5,64.1,Payme
+ORD-10220,2026-12-02,OTABEK KARIMOV,otabek.karimov35@mail.com,+998991552000,Bukhara,sMARTFON,Elektronika,6,270.94,karta
+ORD-10268,03/03/2025,Otabek Yusupova,otabek.yusupova50@mail.com,+998995806467,NUKUS,Noutbuk,Elektronika,7,676.24,Naqd
+ORD-10369,27/07/2025,Dilnoza Karimov,dilnoza.karimov79@mail.com,+998944784075,Farg'ona,Monitor,Elektronika,,189.94,Karta
+ORD-10193,2025-06-06,Madina Toshmatov,madina.toshmatov58@mail.com,+998997268384,Nukus,Stol,Mebel,8,115.66,Karta
+ORD-10291,2026-07-18,Gulnora Saidova,gulnora.saidova61@mail.com,998902471723,null,Stul,Mebel,7,55.65,-
+ORD-10695,07-Mar-2025,Nilufar Toshmatov,nilufar.toshmatov43@mail.com,+998942912087,Andijon,Noutbuk,Elektronika,2,658.06,Payme
+ORD-11367,2026-12-06,Sardor Ismoilova,sardor.ismoilova37@mail.com,+998917064744,FARG'ONA,Quloqchin,Aksessuar,4,26.49,Karta
+ORD-11062,2026-09-05,Zarina Saidova,zarina.saidova45@mail.com,+998999069,Namangan,Stul,Mebel,2,56.63,Click
+ORD-11369,2026-07-05,Otabek Ismoilova,otabek.ismoilova43@mail.com,+998915273588,Samarqand,Stol,Mebel,5,101.74,Payme
+ORD-10547,28-Jun-2026,Zarina Aliyev,zarina.aliyev55mail.com,998905845129,QARSHI,Quloqchin,Aksessuar,7,25.89,Naqd
+ORD-10075,2025-10-12,Zarina Ergashev,zarina.ergashev23@mail.com,998998312936,Qarshi  ,Stol,Mebel,ikki,109.34,Payme
+ORD-11210,2026-02-05,Ulugbek Toshmatov,ulugbek.toshmatov75@mail.com,+998915170367,Farg'ona,Stul,Mebel,2,56.72,Click
+ORD-11389,2026-06-10,Sherzod Toshmatov,sherzod.toshmatov2@mail.com,+998999464268,Toshkent,Monitor,Elektronika,7,166.86,Naqd
+ORD-10253,2025-03-02, Malika Toshmatov ,malika.toshmatov35@mail.com,913226183,Andijon  ,Stul,Mebel,3,62.54,Karta
+ORD-10433,2026-03-08,Bekzod Toshmatov,bekzod.toshmatov80@mail.com,+998997790959,Samarqand,Printer,Ofis,2,139.86,Karta
+ORD-10854,2025-03-28,Nilufar Ismoilova,nilufar.ismoilova95@mail.com,+998939268659,Toshkent,Noutbuk,Elektronika,-7,673.01,Karta
+ORD-10597,2025-12-13,Bekzod Ismoilova,bekzod.ismoilova88@mail.com,+998909035971,Toshkent,Stol,Mebel,3,113.92,Naqd
+ORD-11401,2026-06-11,Rustam Saidova,rustam.saidova4@mail.com,+998999488394,SAMARQAND,Stul,Mebel,3,65.2,Payme
+ORD-10012,28/05/2026,RUSTAM KARIMOV,rustam.karimov97@mail.com,+998919517485,Samarqand,MONITOR, Elektronika ,5,192.3 USD,Karta
+ORD-10735,2025-02-07,Madina Saidova,madina.saidova35@mail.com,+998944507886,Toshkent,Printer,Ofis  ,4,164.53,
+ORD-10655,2026-10-06,Aziz Qodirov,aziz.qodirov39@mail.com,+998 93 237-9624,Samarqand,Klaviatura,Aksessuar,3,19.0,Karta
+ORD-11216,2025-04-14,Kamola Rahimova,null,+998945072572,QARSHI,Noutbuk,Elektronika,4,$661.84,Click
+ORD-10970,2026-07-18,Kamola Aliyev,kamola.aliyev10@mail.com,+998938238926,Andijon,Smartfon,Elektronika,3,293.82,Payme
+ORD-10210,2026-06-10,Gulnora Aliyev,gulnora.aliyev63@mail.com,+998942654371,Qarshi,Printer,Ofis,6,162.43,CLICK
+ORD-10753,08.07.2025,Ulugbek Yusupova,ulugbek.yusupova0@mail.com,+998931165,Samarqand,Stul,  Mebel,6,54.36,Naqd
+ORD-10574,2026-08-30,Jasur Yusupova,jasur.yusupova74@mail.com,+998938030765,Andijan,Stol,Mebel,6,104.06,Naqd
+ORD-11267,2026-10-15,Madina Toshmatov,madina.toshmatov93@mail.com,+998917517139,Namangan,Monitor,  Elektronika,3,175.25,Naqd
+ORD-10180,2026-11-24,Sherzod Ergashev,sherzod.ergashev98@mail.com,+998939123194,Andijon,Printer,Ofis,4,$143.37,Click
+ORD-11043,2026-02-24,Malika Yusupova,malika.yusupova46@mail.com,+998906905321,Samarqand,Stol,Mebel,6,113.37,Karta
+ORD-10514,2025-08-10,Kamola Saidova,kamola.saidova67@mail.com,+998933936226,Samarqand,Monitor,Elektronika,6,190.26,Karta
+ORD-10313,2026-05-03,Zarina Ismoilova,zarina.ismoilova38@mail.com,+998 90 762-3718,Toshkent,Klaviatura,Aksessuar,3,18.48,Payme
+ORD-10441,2026-07-02,Kamola Aliyev,kamola.aliyev1@mail.com,+998949003857,Namangan,Stol,Mebel,1,115.85,Click
+ORD-10622,2025-01-14,Zarina Nazarova,zarina.nazarova86@mail.com,+998942764491,Nukus,Quloqchin,Aksessuar,8,25.11,Naqd
+ORD-10161,20.10.2026,Jasur Toshmatov,jasur.toshmatov9@mail.com,+998948815384,N/A,Printer,Ofis,3,161.34,Karta
+ORD-10777,2026-09-12,Rustam Rahimova,rustam.rahimova31@mail.com,+998996517883,Qarshi,Stul,Mebel,8,59.55,Naqd
+ORD-10377,2025-04-09,Sherzod Ergashev,sherzod.ergashev21@mail.com,+998999945709,Toshkent,Smartfon,Elektronika,2,282.65,Karta
+ORD-10206,2025-05-28,Madina Yusupova,madina.yusupova59@mail.com,+998907923579,Nukus,MONITOR,Elektronika  ,3,175.98,Click
+ORD-10289,2025-02-21,Malika Karimov,malika.karimov21@mail.com,+998998267158,Nukus,Stol,Mebel  ,8,99.65,Payme
+ORD-10057,2025-12-22,Malika Ismoilova  ,malika.ismoilova68@mail.com,null,Samarkand,Noutbuk,Elektronika,6,586.64,null
+ORD-10685,2025-05-09,Ulugbek Aliyev,ulugbek.aliyev17@mail.com,+998904201127,Samarkand,Smartfon,Elektronika,1,311.76 USD,Karta
+ORD-10385,2025-10-25,Rustam Ergashev,rustam.ergashev85@mail.com,+998905205840,Samarqand,Smartfon,Elektronika,null,313.54,Payme
+ORD-10501,2026-09-27,Madina Ergashev,N/A,N/A,TOSHKENT,Monitor,Elektronika,3,167.34 USD,null
+ORD-11008,2025-07-20,Bekzod Ismoilova,bekzod.ismoilova32@mail.com,+998948340281,Namangan,klaviatura,Aksessuar,4,18.8,Karta
+ORD-10826,15-Nov-2025,Ulugbek Ismoilova,ulugbek.ismoilova7@mail.com,+998999985927,Andijan,NOUTBUK,Elektronika,7,712.38,Click
+ORD-10232,2025-11-30,GULNORA SAIDOVA,gulnora.saidova48@mail.com,+998937592357,Farg'ona,Klaviatura,Aksessuar,2,N/A,kARTA
+ORD-11254,2026-02-28,Shahzoda Karimov,shahzoda.karimov48@mail.com,+998934179223,QARSHI,Stul,Mebel,5,61.2,
+ORD-10426,2025-07-11,Kamola Ismoilova,kamola.ismoilova70@mail.com,+998934978534,Namangan,Monitor,Elektronika,8,196.51,Click
+ORD-11197,2025-05-27,Bekzod Yusupova,bekzod.yusupova28@mail.com,+998902590298,Nukus,Quloqchin,Aksessuar,5,26.93,Naqd
+ORD-10311,2025-02-15,Kamola Toshmatov,kamola.toshmatov33@mail.com,+998948802377,nAMANGAN,Stol,Mebel,4,$117.42,
+ORD-10590,01/05/2026,gulnora qodirov,gulnora.qodirov44@mail.com,+998948446735,Toshkent,qULOQCHIN,Aksessuar,5,23.45,Naqd
+ORD-10238,2025-03-29,malika aliyev,malika.aliyev14@mail.com,+998916843985,nAMANGAN,Stul,Mebel,6,59.46,Karta
+ORD-10237,2026-04-02,Madina Ergashev,madina.ergashev47@mail.com,+998948768911,Bukhara,Klaviatura,Aksessuar,6,21.99,Payme
+ORD-10427,2026-03-11,kAMOLA tOSHMATOV,kamola.toshmatov26@mail.com,+998947246319,Farg'ona,Stol,Mebel,7,105.15,Karta
+ORD-10930,17.10.2026,RUSTAM TOSHMATOV,rustam.toshmatov74@mail.com,+998901612133,Andijon,Stol,Mebel,-4,108.24,Karta
+ORD-11334,2025-08-26,Shahzoda Ergashev,shahzoda.ergashev91@mail.com,+998905806959, Farg'ona ,Stol,Mebel,2,112.16,Payme
+ORD-10582,2026-05-07,Madina Rahimova,null,+998933714601,Qarshi,Noutbuk,Elektronika,1,711.93,payme
+ORD-11117,22-Nov-2026,Ulugbek Nazarova,ulugbek.nazarova93@mail.com,+998947607712,Samarqand,Monitor,Elektronika,6,179.58,Naqd
+ORD-10176,06.12.2025,Zarina Karimov,zarina.karimov86@mail.com,+998907988386,Namangan,Printer,Ofis,1,152.91,Click
+ORD-11122,2026-11-01,Rustam Karimov,rustam.karimov85@mail.com,+998948087653,Toshkent,Stol,Mebel,5,108.35,Naqd
+ORD-11105,2025-09-28,Gulnora Aliyev,gulnora.aliyev11@mail.com,+998946958480,Farg'ona,Stol,Mebel,6,115.99,Payme
+ORD-11331,2025-03-06,Otabek Karimov,otabek.karimov93@mail.com,+998914615080,Samarqand,Stol,Mebel,7,113.92,Naqd
+ORD-10457,2025-07-09,Aziz Ergashev,,+998997108168,Andijon,Stul,Mebel,6,62.65,Payme
+ORD-10782,2026-02-13,Rustam Qodirov,rustam.qodirov24@mail.com,,Toshkent,Printer,Ofis,5,138.44,Karta
+ORD-11304,06.12.2026,Madina Yusupova,madina.yusupova29@mail.com,+998938989103,Namangan,Printer,Ofis,1000,152.32,Click
+ORD-10789,2026-03-15,Sardor Ergashev,sardor.ergashev15@mail.com,+998914586633,Samarqand,Stul,Mebel,6,57.88,Naqd
+ORD-10102,2025-03-04,Kamola Ergashev,,+998934184459,Samarqand,Printer,Ofis,8,137.75,Karta
+ORD-10318,06.12.2025,Ulugbek Karimov,ulugbek.karimov88@mail.com,+998911826965,Qarshi  ,Stul,Mebel,5,64.76,Naqd
+ORD-10061,24-Jul-2026,Sherzod Aliyev,sherzod.aliyev1@mail.com,+998994205394,Samarqand,mONITOR,Elektronika,4,187.92,Payme
+ORD-10945,2025-01-23, Ulugbek Rahimova ,ulugbek.rahimova52@mail.com,+998909162405,Samarqand,Stol,Mebel,4,114.12,Payme
+ORD-10672,2025-12-03,MADINA SAIDOVA,madina.saidova3@mail.com,+998933046668,Nukus,Smartfon,Elektronika,6,305.42,Naqd
+ORD-10998,2026-11-05,Otabek Ismoilova,otabek.ismoilova78@mail.com,+998908253691,Buxoro,Stol,Mebel,bir,103.07,Karta
+ORD-10153,2025-03-18,shahzoda aliyev,shahzoda.aliyev85@mail.com,+998947095349,Buxoro,Noutbuk,Elektronika,1,603.56,Payme
+ORD-10559,02.07.2026,Dilnoza Rahimova,dilnoza.rahimova43@mail.com,+998908711468,Namangan,Printer,Ofis,4,140.3,Naqd
+ORD-10949,2025-07-24,Otabek Aliyev,otabek.aliyev11@mail.com,+998 93 593-7884,QARSHI,Stol,Mebel,8,$108.59,PAYME
+ORD-11359,2026-07-21,Malika Toshmatov,malika.toshmatov81@mail.com,+998992189815,Buxoro,Stul,Mebel,3,64.29,Karta
+ORD-10886,06.04.2025,Kamola Toshmatov,kamola.toshmatov63@mail.com,+998918707287,Buxoro,Stol,Mebel,3,103.15,Payme
+ORD-11180,2025-06-05,Otabek Saidova,otabek.saidova83@mail.com,+998932225169,Buxoro,Stol,Mebel,6,108.99,PAYME
+ORD-11264,2026-01-26,Malika Yusupova,malika.yusupova0@mail.com,+998991980083,Nukus,Noutbuk,Elektronika,2,696.41,Naqd
+ORD-11357,2025-01-12,Gulnora Toshmatov,gulnora.toshmatov47@mail.com,+998 90 955-9668,Toshkent,Stul,Mebel,2,60.29,Click
+ORD-11056,21.05.2026,Malika Saidova,malika.saidova33@mail.com,+998903295425,Namangan,Stul,Mebel,2,65.62,Naqd
+ORD-10195,2026-06-17,Bekzod Toshmatov,bekzod.toshmatov56@mail.com,+998904446065,Qarshi,Printer,Ofis,2,161.97,Payme
+ORD-10575,31.08.2025,Sherzod Yusupova,sherzod.yusupova94mail.com,+998944354702,Nukus,Smartfon,Elektronika,4,274.41,Payme
+ORD-11298,14.02.2026,Sherzod Qodirov,sherzod.qodirov46@mail.com,+998908287708,Buxoro,Quloqchin,Aksessuar,3,25.46,Karta
+ORD-10265,2025-07-30,Gulnora Karimov,gulnora.karimov66@mail.com,+998999548,Andijon,Monitor,Elektronika,7,172.64,Naqd
+ORD-10292,27.01.2026,Madina Ergashev,madina.ergashev91@mail.com,+998939047769,Qarshi,Noutbuk,Elektronika,6,,cLICK
+ORD-11283,12-Dec-2025,Otabek Saidova,otabek.saidova5@mail.com,+998938685433,Samarqand,Stul,Mebel,6,60.62,Karta
+ORD-10600,01/06/2025,Dilnoza Nazarova,dilnoza.nazarova91@mail.com,+998947201361,Nukus,Stul,Mebel,6,54.15,CLICK
+ORD-10742,2025-03-16,Dilnoza Nazarova  ,dilnoza.nazarova99@mail.com,+998998357303,Samarqand,Klaviatura,Aksessuar,8 dona,20.32,Naqd
+ORD-10155,20.03.2025,Kamola Nazarova,kamola.nazarova73@mail.com,+998919882862,Farg'ona,Stol,Mebel,7,105.92,Click
+ORD-10929,2025-06-01,Aziz Toshmatov,aziz.toshmatov63@@mail.com,+998932906007,Nukus,Stol,Mebel  ,5,110.46,Naqd
+ORD-10023,2025-06-08,Gulnora Qodirov,gulnora.qodirov24@mail.com,+998934652414,Toshkent,Stol,Mebel,1,115.46,Naqd
+ORD-10827,20/04/2025,Kamola Toshmatov,kamola.toshmatov50@mail.com,+998908727632,Farg'ona,Klaviatura,Aksessuar,3,21.26,Click
+ORD-11406,15-Nov-2026,Sherzod Ergashev,sherzod.ergashev87@mail.com,+998999724,  Namangan,Quloqchin,Aksessuar,4,$23.63,Naqd
+ORD-10831,2025-12-12,Aziz Ergashev,aziz.ergashev54@@mail.com,+998946843624,Nukus,Stul,Mebel,7,54.86,Click
+ORD-10850,03-Feb-2026,Dilnoza Toshmatov,dilnoza.toshmatov23@mail.com,+998939920146,Nukus,pRINTER,Ofis,8,152.77,Click
+ORD-11041,06-Jul-2026,Jasur Yusupova,jasur.yusupova93@mail.com,+998909854283,Toshkent,Stul,Mebel,8,61.91,Payme
+ORD-11396,23-Apr-2026,Otabek Saidova,otabek.saidova91@mail.com,+998947233861,Andijon,Stul,Mebel,8,55.56,Naqd
+ORD-11285,09-Jun-2026,Ulugbek Nazarova,ulugbek.nazarova54@mail.com,+998946739966,Buxoro,Printer,Ofis,,156.57,Karta
+ORD-10259,02-Nov-2026,Nilufar Aliyev,nilufar.aliyev46@mail.com,+998932382787,Farg'ona,Smartfon,Elektronika,3,$273.11,Click
+ORD-10228,2025-05-23,Nilufar Qodirov  ,nilufar.qodirov34@mail.com,+998935503118,Qarshi,Quloqchin,Aksessuar,3,22.82,Payme
+ORD-10317,02/11/2026,Shahzoda Aliyev,shahzoda.aliyev62@mail.com,+998998936405,Toshkent,Stul,Mebel,3,57.3,Karta
+ORD-11212,2026-06-21,aZIZ rAHIMOVA,aziz.rahimova13@mail.com,+998998903903,Andijon,Monitor,  Elektronika,8,172.76,-
+ORD-10108,15-Sep-2026,Jasur Rahimova,jasur.rahimova18@mail.com,+998903117143,Namangan,Printer,Ofis,6,146.43,Click
+ORD-11371,2026-05-03,SHAHZODA SAIDOVA,shahzoda.saidova55@mail.com,+998946253650,Samarqand,Smartfon,Elektronika,3,280.87,Click
+ORD-11147,04.03.2026,zarina qodirov,zarina.qodirov33@@mail.com,+998993029740,Toshkent,Smartfon,Elektronika,8,298.85,Naqd
+ORD-10428,2025-04-13,Bekzod Ismoilova,bekzod.ismoilova92@@mail.com,+998934956154,Nukus,Klaviatura,Aksessuar,7,18.78,Karta
+ORD-10086,28/10/2026,Sherzod Ismoilova,sherzod.ismoilova10@mail.com,+998939952696,Nukus,Stul, Mebel ,6,61.52,pAYME
+ORD-11083,2026-04-29,  Kamola Ergashev,kamola.ergashev59@mail.com,,Buxoro,Monitor,Elektronika,3,180.88,Payme
+ORD-11245,2025-02-12,Zarina Yusupova,zarina.yusupova45@mail.com,+998909060167,Samarqand,Stul,Mebel,2,61.96,Click
+ORD-11134,2026-10-13,Rustam Ismoilova,rustam.ismoilova76@mail.com,+998937526999,Qarshi,Stul,  Mebel,1,58.12,Click
+ORD-10593,2026-07-03,Nilufar Ismoilova,nilufar.ismoilova36@mail.com,+998913942041,Buxoro,Quloqchin,Aksessuar,3,null,naqd
+ORD-10611,2025-08-12,Sherzod Toshmatov,sherzod.toshmatov19@mail.com,+998994709668,Andijan,Smartfon,Elektronika,2,295.04,Naqd
+ORD-10895,15-Nov-2026,Nilufar Qodirov,nilufar.qodirov87@mail,+998935815154,Farg'ona,QULOQCHIN,Aksessuar,2,23.86 USD,Payme
+ORD-10525,2026-04-18,Malika Nazarova,malika.nazarova21@mail.com,+998936848796,Bukhara,Stol,Mebel,2,107.93,Naqd
+ORD-10031,2026-07-19, Otabek Toshmatov ,otabek.toshmatov90@mail.com,+998941162230,Samarkand,Stol, Mebel ,2,119.79,Karta
+ORD-10011,28.11.2026,Otabek Ergashev,otabek.ergashev92@mail.com,+998905476583,Fergana,Noutbuk,Elektronika,2,623.16,Karta
+ORD-10923,2025-04-28,Zarina Yusupova,zarina.yusupova35@mail.com,+998941642271,Buxoro  ,Stol,Mebel,8,102.2,Karta
+ORD-10439,2026-06-21,Rustam Ismoilova,rustam.ismoilova81@mail.com,+998996195254,fARG'ONA,Stul,Mebel,8,60.48,Naqd
+ORD-10343,2026-11-10,Gulnora Qodirov,gulnora.qodirov66@mail.com,933301222,nukus,Smartfon,Elektronika,-2,300.7,Naqd
+ORD-10711,2026-10-14,Ulugbek Aliyev,ulugbek.aliyev54@mail.com,+998949213136,NUKUS,Stol,Mebel,3,102.18,Karta
+ORD-10820,06.11.2026,Kamola Qodirov,kamola.qodirov89@mail.com,907456854,Namangan,Stol,Mebel,4,114.66,naqd
+ORD-10459,14.02.2025,Malika Ergashev,malika.ergashev16@mail.com,+998911524686,Andijon,Smartfon,Elektronika,2,299.12,Naqd
+ORD-11225,23.07.2025,Ulugbek Ismoilova,ulugbek.ismoilova11@mail.com,+998907788683,Namangan,Smartfon,Elektronika,3,312.95,
+ORD-10670,2025-04-26,ZARINA SAIDOVA,zarina.saidova92@mail.com,null,FARG'ONA,Stol,Mebel,2,103.48,Click
+ORD-11114,26/06/2025,Aziz Toshmatov,aziz.toshmatov38@mail.com,+998932348473,Buxoro,kLAVIATURA,Aksessuar,4,21.43,Payme
+ORD-10126,09.10.2025,Zarina Saidova,zarina.saidova75@mail.com,+998906904610,Samarqand,Monitor,Elektronika,5,178.62,Naqd
+ORD-10258,28.03.2026,Aziz Rahimova,aziz.rahimova58@mail.com,N/A,Andijon,Quloqchin,Aksessuar,3,26.91,Click
+ORD-11178,2025-02-02,Kamola Karimov,kamola.karimov64@mail.com,+998939254549,Namangan,Stul,Mebel,6,61.61,Naqd
+ORD-10874,27.08.2026,Sherzod Nazarova,,+998997234284,Andijon,Printer,Ofis,5,141.3,Payme
+ORD-10314,2025-07-17,Nilufar Toshmatov,nilufar.toshmatov16@mail.com,+998908103052,,Klaviatura,Aksessuar,7 dona,18.81,kARTA
+ORD-11138,29.08.2025,Gulnora Ergashev,gulnora.ergashev48@mail.com,N/A,Nukus,Stol,Mebel  ,2,101.13,Karta
+ORD-11047,2025-03-16,Shahzoda Karimov,shahzoda.karimov16@mail.com,+998999880342,Nukus,Quloqchin,Aksessuar,7,24.27,payme
+ORD-10005,13/03/2025,Kamola Ismoilova,kamola.ismoilova5@mail.com,,Samarqand,Klaviatura,Aksessuar,4,21.47,Payme
+ORD-11318,2025-02-13,DILNOZA YUSUPOVA,dilnoza.yusupova5@mail.com,+998914903481,Buxoro,Stol,Mebel,3,$110.01,Click
+ORD-10199,2025-03-24,Rustam Qodirov,rustam.qodirov87@mail.com,+998993231198,Farg'ona,Stul,Mebel,2,56.14,pAYME
+ORD-10629,21.01.2026,ULUGBEK SAIDOVA,ulugbek.saidova56@mail.com,+998941603663,Toshkent,Printer,Ofis,3,151.7,Click
+ORD-10410,2026-11-07,Kamola Qodirov,kamola.qodirov15@mail.com,998918492618,Buxoro,Quloqchin,Aksessuar,2,23.57,Payme
+ORD-11240,2026-12-01,DILNOZA ERGASHEV,dilnoza.ergashev47@mail.com,+998903827180,Toshkent,Noutbuk,Elektronika,1,585.61,Payme
+ORD-10717,02.10.2026,Bekzod Nazarova,bekzod.nazarova85@mail.com,+998997872,Nukus,Smartfon,Elektronika,4,324.01,Click
+ORD-10814,05-May-2026,Sherzod Karimov,sherzod.karimov62@mail.com,998901159493,Тошкент,Klaviatura,Aksessuar,5,21.01,
+ORD-10175,16.06.2025,Sherzod Ismoilova,sherzod.ismoilova50@mail.com,+998996020319,Farg'ona,Printer,Ofis,8,156.26,Click
+ORD-11260,2025-06-06,Dilnoza Ismoilova,dilnoza.ismoilova43@mail.com,+998933944888,Farg'ona,Noutbuk, Elektronika ,8,611.08,Naqd
+ORD-11068,2026-11-02,Kamola Ergashev,kamola.ergashev6@mail.com,+998994530989,Farg'ona  ,Smartfon,Elektronika,4,329.11,Payme
+ORD-10470,2025-12-23,Jasur Karimov,jasur.karimov55@mail.com,+998943022334,Andijon,printer,Ofis,1,154.02,payme
+ORD-10203,2025-08-28,Bekzod Ergashev,bekzod.ergashev93@mail.com,+998996350316,Farg'ona,Monitor,Elektronika,4,$172.86,Karta
+ORD-11171,2025-11-30,Sherzod Qodirov,sherzod.qodirov71@mail.com,+998994346251,Andijon,Stul,  Mebel,8,64.28 USD,Naqd
+ORD-10596,2025-06-09,Bekzod Saidova,bekzod.saidova0@mail.com,+998999512910,Farg'ona,Printer,Ofis,5,149.22,Click
+ORD-10632,2025-01-29,Gulnora Nazarova,gulnora.nazarova75@mail.com,+998903150806,Farg'ona,Noutbuk,Elektronika,6,690.24,Naqd
+ORD-10178,2025-11-18,Sardor Karimov,sardor.karimov53@mail.com,+998 91 792-8320,Andijan,Stol,Mebel  ,7,110.04,Payme
+ORD-10276,21/03/2025,  Shahzoda Nazarova,shahzoda.nazarova73@mail.com,+998933003215,N/A,Monitor,Elektronika,-3,170.03,Naqd
+ORD-10871,2025-10-03,  Dilnoza Aliyev,dilnoza.aliyev46@mail.com,+998936889214, Nukus ,SMARTFON,Elektronika,4,289.19,nAQD
+ORD-10413,26.03.2026,Dilnoza Toshmatov,null,+998919693169,Namangan,Stol,Mebel,4,99.74,Karta
+ORD-10014,04.09.2025,gulnora yusupova,gulnora.yusupova72@mail.com,+998902437026,Qarshi,Noutbuk,Elektronika,2,712.14 USD,Karta
+ORD-10484,2026-02-07,madina toshmatov,madina.toshmatov84@mail,+998912472955,NUKUS,printer,Ofis,4,147.52,Karta
+ORD-11048,2025-12-11,Madina Aliyev,madina.aliyev43@mail.com,992808110,toshkent,Smartfon,Elektronika,2,314.32,click
+ORD-10237,2026-04-02,Madina Ergashev,madina.ergashev47@mail.com,+998948768911,Bukhara,Klaviatura,Aksessuar,6,21.99,Payme
+ORD-10476,2025-12-25,aZIZ aLIYEV,aziz.aliyev78@mail.com,+998943446428,Qarshi,Quloqchin,Aksessuar,1,27.12,Karta
+ORD-10746,2026-08-25,RUSTAM ERGASHEV,rustam.ergashev24@mail.com,+998902722846,Тошкент,Printer,  Ofis,2,152.79,Karta
+ORD-10539,2026-06-20,  rustam ergashev,rustam.ergashev78@mail.com,+998905114298,Qarshi,Smartfon,Elektronika,2,311.04,Click
+ORD-10616,30.01.2025,Sardor Toshmatov,sardor.toshmatov11@mail.com,+998915653591,Farg'ona,Printer,Ofis,6 dona,139.82,Karta
+ORD-10947,2025-06-12,Zarina Ismoilova,zarina.ismoilova66@mail.com,+998933040002,Andijan,NOUTBUK,Elektronika,1,$654.67,Karta
+ORD-10118,2025-10-18,Kamola Qodirov,kamola.qodirov86@mail,+998999164342,Namangan,sMARTFON,Elektronika,1,283.23,Naqd
+ORD-10537,2026-08-15,Nilufar Qodirov,nilufar.qodirov63@mail.com,+998919417612,  Namangan,Noutbuk,Elektronika,7,705.45,CLICK
+ORD-11109,2026-03-08,kAMOLA kARIMOV,kamola.karimov60@mail.com,+998936648416,Samarqand,Quloqchin,Aksessuar,3,27.07,click
+ORD-11269,2026-03-04,sARDOR qODIROV,sardor.qodirov58@mail.com,+998948447286, Nukus ,Stul,Mebel,8,58.36,Click
+ORD-10642,2026-03-22,Madina Toshmatov,madina.toshmatov52@mail.com,+998932080914,Andijon,Monitor,Elektronika,7,171.61,N/A
+ORD-10603,2026-10-17,Jasur Karimov  ,jasur.karimov34@mail.com,+998943934217,Qarshi,Stul,  Mebel,3,56.39,Payme
+ORD-11189,14-Nov-2025,Malika Nazarova,malika.nazarova8@mail.com,+998946044815,Andijon,Printer,Ofis,2,154.51,Payme
+ORD-11168,27/09/2025,Shahzoda Aliyev,shahzoda.aliyev60@mail.com,+998937220842,Buxoro,Klaviatura,Aksessuar,5,19.33,Click
+ORD-10864,2026-11-13,Nilufar Yusupova,nilufar.yusupova34@mail.com,+998908064807,Qarshi,Stol,Mebel,8,116.6 USD,kARTA
+ORD-10164,2025-06-25,Nilufar Ismoilova,nilufar.ismoilova84@mail.com,+998996664316,Тошкент,qULOQCHIN,Aksessuar,1,22.91,Click
+ORD-10112,2025-12-29,Sherzod Rahimova,sherzod.rahimova85@mail.com,-,NAMANGAN,Stul,Mebel,5,58.22,Karta
+ORD-10345,2026-07-16,Gulnora Toshmatov,gulnora.toshmatov63@mail.com,+998919064202,Fargona,Noutbuk,Elektronika,4,585.36 USD,Naqd
+ORD-11169,2026-03-12,Sherzod Saidova,sherzod.saidova72@mail.com,+998947998173,TOSHKENT,Monitor,Elektronika,7 dona,163.99,Payme
+ORD-11057,2025-06-10,Madina Rahimova,madina.rahimova64@mail.com,+998935632324,Qarshi,Printer,Ofis,2,156.2,CLICK
+ORD-10483,2026-05-29,Kamola Aliyev,kamola.aliyev35@mail.com,+998905323142,Nukus  ,Klaviatura,Aksessuar,1,21.78,Click
+ORD-11310,2025-07-29,aZIZ aLIYEV  ,aziz.aliyev18@mail.com,+998931424190,Toshkent,Monitor,Elektronika,7,164.83,Payme
+ORD-11261,2025-10-26,ulugbek qodirov,ulugbek.qodirov64@mail.com,904778826,Buxoro,Quloqchin,Aksessuar,4,24.18,Payme
+ORD-10131,2025-12-08,Gulnora Aliyev,gulnora.aliyev10mail.com,+998993372774,Farg'ona,Quloqchin,Aksessuar,5,27.34,Payme
+ORD-11271,2026-02-07,Kamola Aliyev,kamola.aliyev18@mail.com,+998942822847,Qarshi,Klaviatura,Aksessuar,5,21.62,Payme
+ORD-11278,01.04.2026,Madina Rahimova,madina.rahimova12@mail.com,+998903274969,N/A,Quloqchin,Aksessuar,8,24.4,N/A
+ORD-10339,2026-06-17,Gulnora Aliyev,gulnora.aliyev76@mail.com,+998996667933,Nukus,Stol,Mebel,3,106.54,Payme
+ORD-11393,10/05/2025,nILUFAR eRGASHEV,nilufar.ergashev4@mail.com,+998912231734,Farg'ona,Stol,Mebel,5,101.54,Payme
+ORD-11400,2025-12-09,Aziz Saidova,aziz.saidova78@mail.com,+998946820448,Farg'ona,Stul,Mebel,5,58.42,null
+ORD-10073,25-Apr-2026,gulnora saidova,gulnora.saidova88@mail.com,+998937752972,Namangan,Smartfon,Elektronika,8,296.27,Naqd
+ORD-10515,2026-05-10,  Jasur Saidova,jasur.saidova64@mail.com,+998914191222,Fargona,NOUTBUK,Elektronika,8,680.22,Click
+ORD-10932,2026-02-28,Malika Saidova,malika.saidova52@mail.com,+998936909123,Nukus,Stol,Mebel,6,101.49,Karta
+ORD-10516,2026-06-13,Sherzod Toshmatov,sherzod.toshmatov86@mail.com,+998914442468,Toshkent,Smartfon,Elektronika,8,-,Naqd
+ORD-11201,2026-04-08,sARDOR iSMOILOVA,-,+998945409130, Qarshi ,Stul,Mebel,2,62.94,Click
+ORD-10379,25.02.2025,Dilnoza Rahimova,dilnoza.rahimova22@mail.com,+998932181822,andijon,Smartfon,Elektronika,5,294.46,
+ORD-10013,2026-07-07, BEKZOD NAZAROVA ,bekzod.nazarova99@mail.com,+998991009594,Fargona,Quloqchin,Aksessuar,8,22.6 USD,Click
+ORD-10448,2026-01-26,Nilufar Yusupova,nilufar.yusupova1@mail.com,,Nukus,Monitor,Elektronika,8,170.9,null
+ORD-11268,13/02/2025,Shahzoda Aliyev,shahzoda.aliyev58@mail.com,+998944808186,Nukus,Quloqchin,Aksessuar,3,26.7,Click
+ORD-10209,2026-02-11,Zarina Yusupova,zarina.yusupova30@mail.com,+998996395804,Namangan,KLAVIATURA,Aksessuar,7,,Click
+ORD-10304,2025-12-26,Shahzoda Saidova,shahzoda.saidova69@mail.com,null,Qarshi,stul,Mebel,4,55.95,Naqd
+ORD-10577,2025-12-10,Kamola Aliyev,kamola.aliyev16@mail,+998902000789,Namangan,Klaviatura,Aksessuar,3,$18.44,Payme
+ORD-10621,05.12.2026,Rustam Ismoilova,rustam.ismoilova56@mail.com,+998917833061,NAMANGAN,Monitor,Elektronika,7 dona,168.8,Naqd
+ORD-11096,2026-04-28,Otabek Karimov,otabek.karimov77@mail.com,+998949225877,  bUXORO,Noutbuk,Elektronika,8,682.49,Naqd
+ORD-10566,2025-11-26,Sherzod Rahimova,sherzod.rahimova27@mail.com,+998903909968,Farg'ona,qULOQCHIN,Aksessuar,2,23.1,Karta
+ORD-11358,2025-11-24,Aziz Aliyev,aziz.aliyev31@mail.com,+998944582959,Andijon,Quloqchin,Aksessuar,8,24.89,Karta
+ORD-10694,29.08.2025,Shahzoda Saidova,shahzoda.saidova26@mail,+998991789356,Toshkent,Monitor,Elektronika,6,193.71,Click
+ORD-11091,30/12/2025,  Ulugbek Qodirov,ulugbek.qodirov39@mail.com,+998996317906,Samarqand,Stol,Mebel,4,120.02,click
+ORD-10902,2026-12-14,Bekzod Qodirov,bekzod.qodirov54@mail.com,+998931907367,SAMARQAND,Noutbuk,Elektronika,2,646.99,Karta
+ORD-10645,2026-10-22,Otabek Ergashev,N/A,+998941334013,  Toshkent,Quloqchin,Aksessuar,2,24.07,Click
+ORD-10341,2026-01-20,Malika Nazarova,malika.nazarova81@mail.com,+998939971338,Toshkent,Noutbuk,Elektronika,1,671.06,-
+ORD-10779,2026-12-17,Rustam Qodirov,N/A,+998907602695,Toshkent,Quloqchin,  Aksessuar,4,26.93,Karta
+ORD-10347,2025-02-21,Gulnora Aliyev,gulnora.aliyev12@mail.com,998911661769,Namangan,Stol,Mebel,6,116.64,Click
+ORD-11415,2025-07-16,Jasur Karimov,N/A,+998949226877,Samarqand  ,Noutbuk,Elektronika,5,662.14,Naqd
+ORD-11302,14/01/2025,  Sardor Qodirov,sardor.qodirov39mail.com,+998916680438,Namangan,Stol,  Mebel,7,112.46,KARTA
+ORD-10305,2025-11-23,Dilnoza Aliyev,dilnoza.aliyev33@mail.com,+998902244876,Farg'ona,nOUTBUK,Elektronika,3,700.43,Karta
+ORD-10037,2025-02-09,Nilufar Ismoilova,nilufar.ismoilova13@mail.com,+998998290770,Farg'ona,Monitor,Elektronika,6,177.71,Naqd
+ORD-10812,2025-07-10,Rustam Ismoilova  ,rustam.ismoilova25@mail.com,+998904065690,Andijon,Klaviatura,Aksessuar,5,21.93,Payme
+ORD-10043,07-Oct-2026,Jasur Saidova,jasur.saidova73@mail.com,+998917442089,Qarshi,Stul,Mebel,7,56.93,Naqd
+ORD-11306,2026-01-29,Sherzod Ergashev,sherzod.ergashev96@mail.com,+998916396474,samarqand,Smartfon,Elektronika,8,297.76,Click
+ORD-10395,2025-04-16,Dilnoza Karimov,dilnoza.karimov90@mail.com,N/A,namangan,Printer,Ofis,3,146.3,Payme
+ORD-10879,2025-06-19,Zarina Ergashev,zarina.ergashev56@mail.com,+998997444974,Nukus,Smartfon, Elektronika ,7,306.43,karta
+ORD-10698,2026-03-29,Kamola Toshmatov,kamola.toshmatov97@mail.com,+998999361613,Samarqand,Monitor,Elektronika,3,185.3,Click
+ORD-11202,2025-12-16,Sherzod Toshmatov,sherzod.toshmatov62mail.com,+998998655712,samarqand,Monitor,Elektronika,6,189.48,click
+ORD-10734,15.10.2025,Aziz Yusupova  ,null,+998934213032,Samarqand,Noutbuk,Elektronika,5,690.09,Karta
+ORD-10460,2026-11-05,dilnoza ismoilova,dilnoza.ismoilova62@mail.com,+998995293936,Toshkent,Stul,Mebel,6,56.65,naqd
+ORD-10708,2026-08-19,Rustam Nazarova,rustam.nazarova72@mail.com,+998994923148,  Farg'ona,Klaviatura,Aksessuar,5,19.14,Karta
+ORD-10424,05.05.2026,Dilnoza Ergashev,dilnoza.ergashev69@mail.com,+998909430135,Farg'ona,Stul,Mebel,7,64.32,Karta
+ORD-11085,2025-12-05,Malika Ergashev,malika.ergashev12@mail.com,+998908863382,Buxoro,Stol,Mebel,2,106.71,Karta
+ORD-10908,16/01/2026,Ulugbek Toshmatov,ulugbek.toshmatov82@mail.com,+998944267037,Namangan,Noutbuk,Elektronika,2,598.57,Click
+ORD-10880,2026-08-09,Nilufar Karimov,nilufar.karimov27@mail.com,+998991148668,Qarshi,qULOQCHIN,Aksessuar,5,24.02,kARTA
+ORD-10295,30/06/2025,Ulugbek Nazarova,ulugbek.nazarova30@mail.com,+998996335227,FARG'ONA,Quloqchin,Aksessuar,1,26.02,Click
+ORD-10586,2025-09-02,Sardor Toshmatov,sardor.toshmatov69@mail.com,+998909027788,Andijon,Printer,Ofis,4,144.61,
+ORD-10027,2025-03-17,Aziz Saidova,aziz.saidova68@mail.com,+998919487336,Namangan,SMARTFON, Elektronika ,3,326.0,Naqd
+ORD-10681,2026-08-23,oTABEK nAZAROVA,otabek.nazarova10@mail.com,+998991272943,Samarkand,MONITOR,Elektronika,8,$168.46,karta
+ORD-11037,21/03/2025,Madina Nazarova,madina.nazarova64@mail.com,+998942898888,sAMARQAND,Smartfon,Elektronika,4,282.24,Click
+ORD-11032,2026-08-06, Aziz Rahimova ,aziz.rahimova84@mail.com,+998935437867,BUXORO,Monitor,Elektronika,8,178.66,Payme
+ORD-10136,05-Apr-2026,Rustam Ismoilova,rustam.ismoilova29@mail.com,+998995012581,  Namangan,Monitor,Elektronika,8,194.54,Karta
+ORD-10511,04.07.2026,Zarina Toshmatov,zarina.toshmatov42@mail.com,+998947944979,N/A,STOL,Mebel,,111.43,Click
+ORD-10211,2026-07-31,Sherzod Qodirov,sherzod.qodirov28@mail.com,+998911272124,Namangan,Noutbuk,Elektronika,7,623.37,Karta
+ORD-11314,2026-08-03,Dilnoza Aliyev,dilnoza.aliyev96@mail.com,+998991660711,Tosh.,Printer,Ofis,3,149.9,naqd
+ORD-10354,2025-03-18,Zarina Saidova,zarina.saidova96@mail.com,+998946379342,Andijon  ,qULOQCHIN,Aksessuar,6,null,Naqd
+ORD-10927,2025-06-18,Shahzoda Nazarova,shahzoda.nazarova25@mail.com,+998938031349,Qarshi,Monitor,Elektronika,8,181.28,
+ORD-11238,2025-12-30,Nilufar Rahimova,nilufar.rahimova22@mail.com,+998 94 522-8095,Qarshi,Monitor,Elektronika,2,168.64,Payme
+ORD-10853,09/11/2025,MADINA ALIYEV,madina.aliyev52@mail.com,+998932512308,Samarqand,Smartfon,Elektronika,2,313.8,NAQD
+ORD-10056,11.02.2026,Gulnora Ismoilova,gulnora.ismoilova91@mail.com,+998912275009,Andijon,Stul,Mebel,2,62.37,Click
+ORD-10464,2026-07-18,Malika Toshmatov,malika.toshmatov51@mail.com,+998996662526,  Buxoro,Quloqchin,Aksessuar,8,27.17,Click
+ORD-10433,2026-03-08,Bekzod Toshmatov,bekzod.toshmatov80@mail.com,+998997790959,Samarqand,Printer,Ofis,2,139.86,Karta
+ORD-10224,10-Sep-2025,JASUR ISMOILOVA,jasur.ismoilova91@mail.com,+998902376369,Namangan,Monitor,Elektronika,3,175.68,Karta
+ORD-10857,2026-05-23,Kamola Karimov,kamola.karimov48@mail.com,+998917262661,Samarqand,Stul,Mebel,6,64.97,null
+ORD-10217,2025-03-22,Kamola Aliyev,kamola.aliyev47@mail.com,+998948700704,Andijon,Stul,Mebel,4,57.6,Naqd
+ORD-11069,2026-01-18,mADINA aLIYEV,madina.aliyev42@mail.com,+998944617421,Andijan,Quloqchin,Aksessuar,1,22.68,Naqd
+ORD-10041,2026-03-29,Sherzod Saidova,sherzod.saidova86@mail.com,+998919576076,qarshi,sTOL,Mebel,3,113.49,Click
+ORD-10885,03.10.2025,Rustam Yusupova,rustam.yusupova26@mail.com,+998997634775,Buxoro,Printer,Ofis,8,141.95,Payme
+ORD-10397,2026-05-29,Zarina Saidova,zarina.saidova17@mail.com,+998943778404,Andijan,Noutbuk,Elektronika,2,651.89,Click
+ORD-10488,2026-09-13,aZIZ iSMOILOVA,aziz.ismoilova72@mail.com,+998994874049, Andijon ,Monitor,Elektronika,4,186.75,Click
+ORD-11045,2025-03-25,SHERZOD NAZAROVA,sherzod.nazarova52@mail.com,+998949472929,Buxoro,Smartfon,Elektronika,8,307.96,Karta
+ORD-11230,2025-03-20,Madina Nazarova,madina.nazarova88@mail.com,+998916396602,Andijon,Printer,Ofis,3,137.9,Payme
+ORD-11373,2025-01-11,Sardor Karimov,sardor.karimov14@mail.com,+998935650204,,nOUTBUK,Elektronika,7,616.29,karta
+ORD-11353,2026-12-17,Rustam Saidova,rustam.saidova55@mail.com,+998909810978,FARG'ONA,Printer,Ofis  ,2,$147.56,Naqd
+ORD-11385,2026-04-09,Otabek Rahimova,otabek.rahimova19@mail.com,+998933376224,Nukus,Monitor,Elektronika,5,193.36,Karta
+ORD-10179,2026-07-29,dILNOZA tOSHMATOV,dilnoza.toshmatov41@mail.com,+998 94 981-6043,Nukus,Klaviatura,  Aksessuar,6,21.83,Payme
+ORD-10177,2025-06-24,mADINA kARIMOV,madina.karimov67@mail.com,+998997378535,Bukhara,Stol,Mebel,4,99.69,Naqd
+ORD-10741,2025-01-25,Aziz Saidova,aziz.saidova75@mail.com,+998935201173,  Andijon,Stul,Mebel,ikki,59.68,Click
+ORD-10508,2026-02-28,Sardor Ismoilova,sardor.ismoilova5@mail.com,+998936866154,Andijon,Stul,Mebel,1,61.69,Click
+ORD-10571,2026-04-21,Kamola Ergashev,kamola.ergashev98@mail.com,915637668,Toshkent,Klaviatura,Aksessuar,4,18.45,karta
+ORD-10921,2026-02-02,Ulugbek Rahimova,ulugbek.rahimova59@mail.com,+998906854207, Qarshi ,klaviatura,Aksessuar,8,20.57,Payme
+ORD-11311,23/07/2026,Bekzod Saidova,null,+998998451,Farg'ona,Stul,Mebel,2,65.24,PAYME
+ORD-10301,2026-09-19,Dilnoza Toshmatov,dilnoza.toshmatov28@mail.com,+998992746679,Qarshi,Printer,Ofis,-3,144.94,Naqd
+ORD-11412,2025-12-11,Madina Ismoilova,madina.ismoilova20@mail.com,+998996488547,Nukus,Quloqchin,Aksessuar,2,23.0,Naqd
+ORD-10953,04.07.2025,Ulugbek Karimov,ulugbek.karimov41@mail.com,+998944119134,Farg'ona,Smartfon,Elektronika,4,274.36,Click
+ORD-10640,2025-09-15,Sardor Qodirov,sardor.qodirov79@mail.com,+998998603914,Bukhara,Stul,Mebel,1,61.53,KARTA
+ORD-10564,15.01.2025,Dilnoza Yusupova,dilnoza.yusupova22@mail.com,+998906156264,Samarqand,Quloqchin,Aksessuar,8,25.56,naqd
+ORD-11242,2026-08-11,Bekzod Ismoilova,bekzod.ismoilova22@mail.com,+998943977821,Buxoro,Printer,Ofis,8,135.91,Naqd
+ORD-10079,08.10.2026,Zarina Rahimova,zarina.rahimova77@mail.com,+998913657144,Namangan,Noutbuk,Elektronika,1,656.79,Naqd
+ORD-10519,2025-06-02,Rustam Rahimova  ,rustam.rahimova20@mail.com,+998932920326,Toshkent,Monitor,Elektronika,2,169.44 USD,Click
+ORD-11060,2025-03-10,Sardor Karimov,sardor.karimov62@mail.com,+998994498837,Buxoro,Stul,Mebel,1,59.02,Click
+ORD-10727,2025-09-09,Bekzod Nazarova,bekzod.nazarova68@mail.com,+998948578973,Toshkent,Quloqchin,Aksessuar,1,N/A,cLICK
+ORD-10229,11/05/2026,Otabek Qodirov,otabek.qodirov9@mail.com,998935222820,Andijon,Monitor,Elektronika,8,183.38,Karta
+ORD-10819,2025-11-30,Aziz Nazarova,aziz.nazarova86@mail.com,+998944918463,Qarshi,Noutbuk,Elektronika,7,681.1,Naqd
+ORD-11259,2026-03-25,mADINA qODIROV,madina.qodirov94@mail.com,+998918415929,Toshkent,Printer,Ofis  ,4,158.06,Click
+ORD-10051,2026-09-30,Nilufar Saidova,nilufar.saidova68@mail.com,998907610562,Toshkent,qULOQCHIN,Aksessuar,2,25.71 USD,Karta
+ORD-10030,2025-09-15,Sardor Aliyev,sardor.aliyev6@mail.com,+998908106422,Namangan,Stol,Mebel,1,99.08,Karta
+ORD-10634,2026-12-06,Madina Aliyev,N/A,+998932920,Fargona,Smartfon,Elektronika,3,271.18,Click
+ORD-10657,2025-07-06,jASUR qODIROV,jasur.qodirov50@mail.com,+998944766269, TOSHKENT ,Printer,Ofis,1000,162.69,Karta
+ORD-10562,2025-01-17,Zarina Ergashev,zarina.ergashev4@mail.com,+998931940437,Farg'ona  ,Stol,Mebel,1,107.92,Karta
+ORD-11324,08-Dec-2026,Sardor Ismoilova,sardor.ismoilova86@mail.com,+998916089714,  Farg'ona,Monitor,Elektronika,8,163.96,Karta
+ORD-10987,27/05/2025,Bekzod Rahimova,bekzod.rahimova93@mail.com,+998918248609,Samarkand,Monitor,Elektronika,5,169.88,Payme
+ORD-11002,2025-06-12,Rustam Aliyev,rustam.aliyev45@mail.com,+998999442389,aNDIJON,NOUTBUK,Elektronika,6,702.33 USD,Payme
+ORD-11124,08/01/2025,Ulugbek Rahimova,ulugbek.rahimova43@mail.com,+998995325779,Andijon,Quloqchin,Aksessuar,8,24.67,Payme
+ORD-10204,2025-10-09,Madina Qodirov,madina.qodirov7@mail.com,+998993938247,Nukus,Monitor,Elektronika,8,163.69,Click
+ORD-10445,2025-06-05,Sardor Nazarova,sardor.nazarova6@mail.com,+998991371294,Buxoro,Noutbuk,Elektronika,2,621.67,Karta
+ORD-10372,2026-05-18,Dilnoza Ismoilova,dilnoza.ismoilova73@mail.com,+998997007679,,Monitor,Elektronika,6,180.91,Karta
+ORD-10033,2026-07-28,madina rahimova,madina.rahimova52@mail.com,+998993592974,Andijon,Printer,Ofis,3,164.29,Karta
+ORD-11194,2025-02-17,Dilnoza Toshmatov,dilnoza.toshmatov69@mail.com,+998949811471,Buxoro,Stul,Mebel,3,55.2,Click
+ORD-11052,2026-08-12,Shahzoda Ergashev,shahzoda.ergashev78@mail.com,+998932668771,Farg'ona,Monitor,Elektronika,500,167.96,Click
+ORD-10894,2025-05-02,Kamola Rahimova,kamola.rahimova46@mail.com,+998901727239,Buxoro,Printer,Ofis,3,147.86,Click
+ORD-10669,2025-06-17,Dilnoza Saidova,dilnoza.saidova90@mail.com,+998948322078,Samarqand,Monitor,Elektronika,8,163.47,Click
+ORD-10112,2025-12-29,Sherzod Rahimova,sherzod.rahimova85@mail.com,-,NAMANGAN,Stul,Mebel,5,58.22,Karta
+ORD-11217,2026-09-14,Malika Saidova,malika.saidova66@mail.com,+998941706341,Samarkand,Stul,Mebel,2,60.91,Naqd
+ORD-11165,2026-10-16,Malika Saidova,malika.saidova87@mail.com,+998994064453,Andijon,Printer,Ofis,2,157.89,Karta
+ORD-10335,2026-10-09,Jasur Saidova,jasur.saidova22@mail.com,+998931973306,Toshkent,Printer,Ofis,8,-,karta
+ORD-10383,2025-05-07,Aziz Ergashev  ,aziz.ergashev5@mail,+998907611593,SAMARQAND,Quloqchin,  Aksessuar,5,23.55 USD,CLICK
+ORD-11085,2025-12-05,Malika Ergashev,malika.ergashev12@mail.com,+998908863382,Buxoro,Stol,Mebel,2,106.71,Karta
+ORD-11132,07.10.2025,Ulugbek Toshmatov,ulugbek.toshmatov0@mail.com,,Toshkent  ,Monitor,Elektronika,7,185.66,Click
+ORD-10373,2026-03-02,Jasur Ergashev,jasur.ergashev69@mail.com,+998997768215,Samarqand,QULOQCHIN,Aksessuar,6,null,
+ORD-10152,2025-06-20,Rustam Ismoilova,rustam.ismoilova88@mail.com,+998946897979,Qarshi,Stul,Mebel  ,1,62.72,click
+ORD-10960,2026-02-07,Zarina Ismoilova,zarina.ismoilova38@mail.com,+998949276815,-,Noutbuk,Elektronika,6,706.9,Naqd
+ORD-10779,2026-12-17,Rustam Qodirov,N/A,+998907602695,Toshkent,Quloqchin,  Aksessuar,4,26.93,Karta
+ORD-10986,2025-01-06,  dILNOZA sAIDOVA,dilnoza.saidova55@mail.com,+998931010766, Toshkent ,Monitor,Elektronika,5,166.96,Click
+ORD-10004,2025-02-14,Kamola Ismoilova,kamola.ismoilova93@mail.com,+998949996414,Samarqand,Monitor, Elektronika ,7,164.84,Click
+ORD-11330,03-May-2026,Sardor Rahimova,sardor.rahimova22@mail.com,+998902888,Samarqand,Noutbuk,Elektronika,4,644.18,Click
+ORD-10703,2026-03-06,Dilnoza Ergashev,dilnoza.ergashev51@@mail.com,+998996105693,Farg'ona,Monitor,Elektronika,N/A,162.28,Click
+ORD-10643,20.02.2026,Nilufar Aliyev,nilufar.aliyev30@mail.com,+998903515949,Andijan,Klaviatura,Aksessuar,1,18.98,Click
+ORD-10430,03.03.2025,Ulugbek Rahimova,ulugbek.rahimova27@mail.com,+998938995004,Samarqand,Quloqchin,Aksessuar,8,26.22,Click
+ORD-11174,17.03.2025,Malika Saidova,malika.saidova41@mail.com,+998943546321,Bukhara,Quloqchin,Aksessuar,5,25.37 USD,naqd
+ORD-11333,2025-10-01,Gulnora Saidova,gulnora.saidova3@mail.com,998934155287,Andijon,Klaviatura,Aksessuar,8,21.24,Naqd
+ORD-11282,2026-06-17,Sardor Ergashev,sardor.ergashev3@mail.com,+998946344676,Buxoro,Monitor,Elektronika,1,185.38,Click
+ORD-10446,2025-04-03,Rustam Karimov,rustam.karimov19@mail.com,+998 90 928-0890,Andijon  ,Klaviatura,Aksessuar,6,19.68,Payme
+ORD-10855,2026-02-20,Zarina Saidova,zarina.saidova1@mail.com,+998994190758,Toshkent,Smartfon,Elektronika,7,312.16,Click
+ORD-10864,2026-11-13,Nilufar Yusupova,nilufar.yusupova34@mail.com,+998908064807,Qarshi,Stol,Mebel,8,116.6 USD,kARTA
+ORD-10042,20.11.2026,Sherzod Rahimova,sherzod.rahimova39@mail.com,+998914340845,Buxoro,Klaviatura,Aksessuar,1,18.18,Payme
+ORD-10834,2026-11-27,Bekzod Qodirov,bekzod.qodirov21@mail.com,+998902611413,Farg'ona,Stul,Mebel,8,56.16,Naqd
+ORD-10223,2026-04-07,Sherzod Karimov,sherzod.karimov62@mail.com,+998916969521,Nukus,Monitor,Elektronika,7,168.69,Payme
+ORD-10841,2025-02-05,Nilufar Rahimova,nilufar.rahimova10@mail.com,+998909491759,Namangan,Monitor,Elektronika,6,196.79,N/A
+ORD-11380,2025-08-01,Ulugbek Toshmatov,ulugbek.toshmatov27@mail.com,+998936926811,nukus,Stul,Mebel,1000,56.99,Click
+ORD-10053,25-Mar-2025,oTABEK qODIROV,otabek.qodirov60@mail.com,+998901873851,Farg'ona,Monitor,Elektronika,4,185.41,naqd
+ORD-10502,2026-11-15,Dilnoza Toshmatov,dilnoza.toshmatov73@mail.com,+998996007018,Farg'ona,Noutbuk,Elektronika,2,591.37,Payme
+ORD-10114,2025-01-30,Aziz Ismoilova,aziz.ismoilova23@mail.com,+998936183902,fARG'ONA,Monitor,Elektronika,6,162.22,Karta
+ORD-10049,2026-08-13,Ulugbek Ismoilova,-,+998941098919,Fergana,Noutbuk,Elektronika,5,682.95,Payme
+ORD-10290,11.07.2025,Nilufar Nazarova,nilufar.nazarova35@mail.com,,Bukhara,Klaviatura,Aksessuar,1,20.46 USD,Karta
+ORD-10077,16/09/2025,Rustam Rahimova,rustam.rahimova41@mail.com,-,Toshkent,printer,Ofis,8,147.4,Karta
+ORD-10207,06.04.2026,Sardor Nazarova,sardor.nazarova47@mail.com,+998909986473,Andijon,Smartfon,Elektronika,1,286.11,Naqd
+ORD-10378,2026-07-05,Shahzoda Rahimova,shahzoda.rahimova89@mail.com,+998942209981,Buxoro,Klaviatura,Aksessuar,1,19.84,Click
+ORD-10124,2025-08-30,KAMOLA NAZAROVA,kamola.nazarova13@mail.com,+998915294434,Andijan,Quloqchin,Aksessuar,uch,25.51,Naqd
+ORD-10974,2026-02-06,Madina Ismoilova,madina.ismoilova50@mail.com,+998904689113,  Namangan,Stul,Mebel,8,56.47,karta
+ORD-11188,2026-06-05,Kamola Saidova,kamola.saidova14@mail.com,+998941270875,Toshkent,Monitor,Elektronika,7,190.92,PAYME
+ORD-10302,21.06.2025,Madina Nazarova  ,madina.nazarova81@mail.com,+998906632941, Qarshi ,Printer,Ofis,,142.96,Karta
+ORD-10387,2026-09-24,Zarina Saidova,zarina.saidova84@mail.com,+998933556763,Farg'ona,Printer,Ofis,-6,163.76,Karta
+ORD-10226,18.03.2026,Bekzod Rahimova,null,+998999597330,Nukus,Quloqchin,Aksessuar,2,22.63,Click
+ORD-11141,2025-06-10,Rustam Aliyev,rustam.aliyev22@mail.com,+998945838,Toshkent  ,Stol,Mebel,6,115.78,Karta
+ORD-10633,2026-03-15,Sherzod Qodirov,sherzod.qodirov44@mail.com,+998937911031,Farg'ona,Smartfon,Elektronika,1,309.67,Karta
+ORD-10776,11/09/2026,Shahzoda Saidova,shahzoda.saidova73@mail.com,+998934405319,Qarshi,Quloqchin,Aksessuar,5,23.51,Karta
+ORD-10890,2025-03-29,Malika Ergashev,malika.ergashev25@mail.com,+998919060201,Qarshi,PRINTER,Ofis,3,144.22,Payme
+ORD-10326,2025-08-18,Nilufar Ismoilova,nilufar.ismoilova32@mail.com,+998996124763,Namangan,Noutbuk,Elektronika,7,701.41,Click
+ORD-10900,2026-07-26,Sardor Karimov,sardor.karimov60@mail.com,998912848116,Toshkent,Printer,Ofis,6,145.83,Karta
+ORD-10833,2025-05-29,Rustam Saidova,null,+998 91 428-2547,Toshkent,Monitor,Elektronika,6,188.13,NAQD
+ORD-10222,24-Feb-2025, Jasur Ergashev ,jasur.ergashev12@mail.com,+998944894730,Samarqand,PRINTER,Ofis,6,153.16,payme
+ORD-11097,2026-09-20,Dilnoza Nazarova,dilnoza.nazarova91@mail.com,+998913968018,Buxoro,Noutbuk,Elektronika,2,639.54 USD,Naqd
+ORD-10684,2025-06-25,ULUGBEK RAHIMOVA,ulugbek.rahimova83@mail.com,+998948720254,Nukus,noutbuk,Elektronika,8,624.36,Click
+ORD-11356,2026-11-04,Otabek Saidova,otabek.saidova23@mail.com,+998997933281,Samarqand,Smartfon,Elektronika,1,283.93,Karta
+ORD-11343,02/05/2025,Jasur Aliyev,jasur.aliyev54@mail.com,+998937761231,Toshkent,Stol,Mebel,5,106.55,Click
+ORD-10618,11.01.2026,Sardor Ergashev,sardor.ergashev89@mail.com,N/A,Qarshi,Stol,Mebel,2,102.98,Click
+ORD-11126,2025-07-03,Aziz Ergashev,aziz.ergashev37@mail.com,+998937997109,  Toshkent,Monitor,Elektronika,8,173.69,Naqd
+ORD-10959,2026-03-02,Jasur Saidova,jasur.saidova92@mail.com,+998 93 560-8257,Farg'ona,Smartfon,Elektronika,6,294.02,Click
+ORD-11239,2026-10-25,Sardor Yusupova,sardor.yusupova81@mail.com,+998906699558,Qarshi,Printer,Ofis,ikki,150.72,null
+ORD-10686,2026-10-27,Aziz Yusupova,aziz.yusupova18@mail.com,+998918311317,Andijon,Stol,Mebel,2,105.62 USD,Payme
+ORD-10870,2026-12-18,Shahzoda Ergashev,shahzoda.ergashev81@mail.com,+998914720771,Farg'ona,Monitor,Elektronika,7,179.25,Payme
+ORD-11411,2026-05-14,Malika Aliyev,malika.aliyev62@mail.com,+998944590803,Nukus,Klaviatura,Aksessuar,7,21.4,Click
+ORD-10162,2025-05-08, Bekzod Qodirov ,,N/A,Buxoro,noutbuk,Elektronika  ,3,626.95,Karta
+ORD-10693,15.11.2026,Sardor Aliyev,sardor.aliyev61@mail.com,+998913907342,,Smartfon,Elektronika,3,306.34,NAQD
+ORD-10674,05.08.2025,Rustam Nazarova,rustam.nazarova6@mail.com,+998936421907,Toshkent,Quloqchin,Aksessuar,2,25.24,Payme
+ORD-10750,2025-07-25,SHAHZODA NAZAROVA,shahzoda.nazarova81mail.com,+998912147624,Farg'ona,Klaviatura,Aksessuar,4,$20.67,Payme
+ORD-11003,2025-12-27,jasur toshmatov,jasur.toshmatov83@mail.com,+998996692359,Qarshi,Quloqchin,Aksessuar,3,23.89,Click
+ORD-11328,2025-04-10,Rustam Qodirov,rustam.qodirov6@mail.com,998934612279,Andijon,Quloqchin,Aksessuar,7,26.21,Click
+ORD-10409,20/07/2026,Ulugbek Yusupova,ulugbek.yusupova71mail.com,+998943998417,Fargona,STUL,Mebel,8,57.05,Click
+ORD-10630,2025-05-18,nILUFAR sAIDOVA,nilufar.saidova39@mail.com,+998949178136,Samarqand,Stul,Mebel,8,61.92,Payme
+ORD-10647,2025-09-01,Otabek Saidova,otabek.saidova76@mail.com,+998906258152,Farg'ona,Smartfon,Elektronika,7,318.35,N/A
+ORD-10140,25.03.2025,Kamola Yusupova,kamola.yusupova47@mail.com,+998911472908,Farg'ona,stul,Mebel,2,64.07,click
+ORD-11291,2025-03-23,Rustam Toshmatov,rustam.toshmatov22@mail.com,,Buxoro,Noutbuk,Elektronika,4,676.0,naqd
+ORD-10914,2026-11-29, Jasur Yusupova ,jasur.yusupova83@mail.com,+998913701920,Farg'ona,Klaviatura,Aksessuar,8,21.14,Click
+ORD-10166,07.12.2026,Gulnora Saidova,gulnora.saidova7@mail.com,+998918375356,Nukus,Smartfon,Elektronika,8,297.87,Click
+ORD-11082,2026-11-24,Malika Qodirov,malika.qodirov34@mail.com,+998996408741,Farg'ona,MONITOR, Elektronika ,3,167.09,Karta
+ORD-10813,2026-10-14,Rustam Ismoilova,rustam.ismoilova21@mail.com,-,Samarqand,Smartfon,Elektronika,7,277.48,Naqd
+ORD-10215,07.11.2026,Kamola Karimov,kamola.karimov62@mail.com,+998901110936,nukus  ,Stol,Mebel,1,99.37,Click
+ORD-10132,2025-11-14,Bekzod Ismoilova,bekzod.ismoilova71@mail.com,-,Buxoro,sMARTFON,Elektronika,,308.76,Payme
+ORD-10315,2025-03-31,Otabek Nazarova,otabek.nazarova49@mail.com,+998997666510,Fergana,Smartfon,Elektronika,5,301.18,N/A
+ORD-10139,24.03.2026,Otabek Saidova,otabek.saidova11@mail.com,+998918568671,N/A,QULOQCHIN,Aksessuar,1,$24.57,Payme
+ORD-11179,2026-06-29,Jasur Ergashev,jasur.ergashev20@mail.com,+998 99 247-1869,Qarshi,Smartfon,Elektronika,4,315.11,Payme
+ORD-10417,15.12.2025,Jasur Ergashev,jasur.ergashev14@mail.com,+998995323377,nAMANGAN,Monitor,Elektronika,8,196.78,Payme
+ORD-11030,2025-06-16,Shahzoda Ismoilova,shahzoda.ismoilova48@@mail.com,+998944996784,Buxoro,Monitor,Elektronika,1,172.11,CLICK
+ORD-10039,2026-06-04,Sherzod Rahimova,sherzod.rahimova39@mail.com,+998946472441,Nukus,monitor,Elektronika,5,181.96,Karta
+ORD-10054,2025-01-21,Aziz Yusupova,aziz.yusupova79@mail.com,+998915002120,Buxoro,Klaviatura,Aksessuar,8,20.68,Karta
+ORD-10707,05.10.2026,Dilnoza Nazarova,dilnoza.nazarova64@mail.com,+998933077237,Toshkent,Monitor,Elektronika,2,178.15,Naqd
+ORD-10137,18-Apr-2026,Kamola Ismoilova,kamola.ismoilova98@mail.com,+998937406756,nukus,Stol,Mebel,3,116.97,Karta
+ORD-11361,2025-11-25,Dilnoza Qodirov,dilnoza.qodirov99@mail.com,+998941464145,Andijon,Noutbuk,Elektronika,6,635.8,Karta
+ORD-10794,2025-03-03,Madina Ismoilova,madina.ismoilova17@mail.com,+998939367241,Namangan,Smartfon,Elektronika,4,279.1,Karta
+ORD-10036,2025-10-13,Sherzod Aliyev,sherzod.aliyev44@mail.com,+998997705490,farg'ona,sMARTFON,Elektronika,1,276.92,N/A
+ORD-10026,02/09/2025,Otabek Yusupova,otabek.yusupova33@mail.com,+998943195773,Namangan,Printer,Ofis,8,144.49,Naqd
+ORD-10658,2025-09-26,Jasur Saidova,,+998911835219,Nukus,Klaviatura,Aksessuar,7,20.4,karta
+ORD-10450,17-Sep-2025,Dilnoza Ergashev,dilnoza.ergashev61@mail.com,+998934334029,N/A,Smartfon,Elektronika,1,321.82,Karta
+ORD-10579,19/04/2026,Sardor Ismoilova,sardor.ismoilova35@mail.com,+998908182500,Andijon,Stol,Mebel,4,106.2,Karta
+ORD-10303,21/04/2025,Jasur Nazarova,jasur.nazarova92@mail.com,+998 90 180-7780,Nukus,Monitor,Elektronika,8,188.37,Karta
+ORD-11399,2025-01-12,Sardor Aliyev,sardor.aliyev12@@mail.com,998915523281,Toshkent,Quloqchin,Aksessuar,1,25.05,Click
+ORD-10168,2025-05-25,Otabek Saidova,otabek.saidova12@mail.com,+998905868949,nUKUS,Klaviatura,Aksessuar,7,18.99,Karta
+ORD-11146,2025-06-13,Malika Ismoilova,malika.ismoilova31@mail.com,+998942171758,Toshkent,Printer,Ofis,1,155.46,Payme
+ORD-11053,2025-08-18, Otabek Saidova ,otabek.saidova21@mail.com,+998935352496,Samarqand,Stol,Mebel,4,113.66,Karta
+ORD-11172,2025-11-30,Jasur Yusupova,jasur.yusupova92@mail.com,+998948883139,Toshkent,Quloqchin,Aksessuar,7,25.94,Payme
+ORD-10778,22.12.2025,Jasur Aliyev,jasur.aliyev89@mail.com,+998937561407,Buxoro,Stol,Mebel,7,104.48,Payme
+ORD-11198,09-Jul-2025,Madina Yusupova,madina.yusupova93@mail.com,+998936513425,Qarshi,Monitor,Elektronika,,189.36,Karta
+ORD-10245,12-Dec-2026,Malika Toshmatov,malika.toshmatov18@mail.com,+998997517332,Nukus,Printer,Ofis,3,152.24,Payme
+ORD-10104,2025-10-11,Sherzod Toshmatov,sherzod.toshmatov18@mail.com,+998915205279,Buxoro,NOUTBUK,Elektronika,2,670.94,Naqd
+ORD-10277,2025-10-17, Ulugbek Rahimova ,ulugbek.rahimova99@mail.com,+998936491198,Samarkand,Stol,Mebel,8,99.18,Karta
+ORD-10394,2026-01-14,Madina Rahimova,madina.rahimova29@mail.com,+998904469093,Farg'ona,Monitor,Elektronika,7,178.91,Payme
+ORD-10111,2025-04-04,Bekzod Saidova,bekzod.saidova10@mail.com,+998908245685,Samarkand,SMARTFON,Elektronika,6,318.71,Naqd
+ORD-10589,2025-06-18,gulnora rahimova,gulnora.rahimova35@mail.com,+998903482,Qarshi,Smartfon,Elektronika,3,322.5,Naqd
+ORD-10160,19.09.2026,Rustam Ergashev,rustam.ergashev11@mail.com,+998906189037,Nukus,Quloqchin,Aksessuar,8,$25.13,Payme
+ORD-10971,07.10.2025,  Sherzod Karimov,sherzod.karimov47@mail.com,998901824338,Nukus,Stol,Mebel,7,103.27,Karta
+ORD-10748,22-Aug-2026,Dilnoza Toshmatov,dilnoza.toshmatov55@mail.com,+998997001942,N/A,Monitor,Elektronika,3,167.31,Click
+ORD-11159,07.03.2025,Otabek Rahimova,,+998996079484,Toshkent,Klaviatura, Aksessuar ,4,18.91 USD,Payme
+ORD-11093,2025-08-07,Rustam Nazarova  ,rustam.nazarova78@mail.com,+998994204180,Nukus,Stul,Mebel,6,56.15,Naqd
+ORD-10661,2026-03-05,Sardor Aliyev,sardor.aliyev23@mail.com,+998943448514,Toshkent,Klaviatura,Aksessuar,5,21.9,N/A
+ORD-11142,2026-03-05, MALIKA QODIROV ,malika.qodirov52@mail.com,+998911487227,Andijon,Stul,Mebel,uch,N/A,Naqd
+ORD-10340,2026-02-18,Kamola Yusupova,kamola.yusupova2@mail.com,+998914763487,Buxoro,Quloqchin,Aksessuar,4,26.17,KARTA
+ORD-10330,2026-02-02,Otabek Qodirov,otabek.qodirov94@mail.com,+998904186247,Fargona,Stul,Mebel,4,62.24,Payme
+ORD-10134,2025-04-14,Bekzod Rahimova,bekzod.rahimova64@mail.com,+998999833734,Toshkent,Monitor,Elektronika,6,193.55,karta
+ORD-10638,2025-08-20,Gulnora Ismoilova,gulnora.ismoilova79@mail.com,+998902589366,Farg'ona,Stul,Mebel,5,54.81,Payme
+ORD-10168,2025-05-25,Otabek Saidova,otabek.saidova12@mail.com,+998905868949,nUKUS,Klaviatura,Aksessuar,7,18.99,Karta
+ORD-11374,2025-08-31,Otabek Ergashev,otabek.ergashev19@mail.com,+998906313642,Andijon,Printer,Ofis,3,159.17,Payme
+ORD-10928,2025-01-11,Shahzoda Nazarova,shahzoda.nazarova71@mail.com,+998994331,Samarqand,sTUL,Mebel,3,57.88,CLICK
+ORD-10861,08.01.2025,Shahzoda Rahimova,shahzoda.rahimova19@mail.com,+998934793248,Qarshi,Stol,Mebel,7,107.23,Click
+ORD-11021,2025-03-20,Aziz Yusupova,aziz.yusupova7@mail.com,918357746,BUXORO,Noutbuk,Elektronika,5,590.68,Click
+ORD-10289,2025-02-21,Malika Karimov,malika.karimov21@mail.com,+998998267158,Nukus,Stol,Mebel  ,8,99.65,Payme
+ORD-10025,2026-08-07,Madina Qodirov,madina.qodirov31@mail.com,+998991666754,Samarqand,Smartfon,Elektronika,7,309.44,Click
+ORD-10807,29-Nov-2026,Otabek Ismoilova,otabek.ismoilova18@mail.com,+998935150931,Buxoro,STOL,Mebel,bir,101.57,Naqd
+ORD-11390,2025-09-05,Zarina Toshmatov,zarina.toshmatov77@mail.com,+998935685491,Qarshi,Quloqchin,Aksessuar,4,24.77 USD,Naqd
+ORD-10444,2025-07-06,sHAHZODA yUSUPOVA,shahzoda.yusupova17@mail.com,+998932851472,Qarshi,Smartfon,Elektronika,-8,286.33,Payme
+ORD-10151,13.07.2026,Jasur Qodirov,jasur.qodirov37@mail.com,+998932721307,Samarqand,Quloqchin,Aksessuar,6,25.8,Click
+ORD-11287,2026-01-18,madina rahimova,madina.rahimova8@mail.com,-,Samarqand,Quloqchin,Aksessuar,2,22.55,Naqd
+ORD-10095,2026-03-02,Jasur Aliyev,jasur.aliyev22@mail.com,+998913217273,Farg'ona,Printer,Ofis,5,159.91,Click
+ORD-11332,22-Apr-2026,Dilnoza Saidova,null,+998911222617,Toshkent,Stul,Mebel,2,65.51,CLICK
+ORD-10218,2026-01-24,dILNOZA rAHIMOVA,dilnoza.rahimova48@mail.com,+998998986040,Toshkent,sTUL,Mebel,1,$62.43,Naqd
+ORD-10382,2025-05-20,Zarina Toshmatov,N/A,945948917,Buxoro,Klaviatura,Aksessuar,null,$20.71,Click
+ORD-11048,2025-12-11,Madina Aliyev,madina.aliyev43@mail.com,992808110,toshkent,Smartfon,Elektronika,2,314.32,click
+ORD-10781,2026-02-24,Malika Ergashev,malika.ergashev57@mail.com,+998915240720,  Andijon,Printer,Ofis,1,148.87,Naqd
+ORD-10901,19.07.2026,Gulnora Saidova,gulnora.saidova53@mail.com,+998914535586,Andijon,quloqchin,Aksessuar,1,26.23,Naqd
+ORD-11413,2026-05-20,Aziz Toshmatov,aziz.toshmatov11mail.com,+998911861640,Toshkent,Stul,Mebel,8,56.13,Karta
+ORD-10865,2025-05-15,sherzod qodirov,sherzod.qodirov14@mail.com,+998901354875,Buxoro,Stul,  Mebel,3,58.13,Naqd
+ORD-10293,2025-01-27,Ulugbek Aliyev,ulugbek.aliyev40@mail.com,+998994674549,Toshkent,Quloqchin,Aksessuar,5,22.79,Payme
+ORD-10713,2025-04-23,Kamola Rahimova,kamola.rahimova15@mail.com,,Toshkent,sTUL,Mebel,3,55.41,Click
+ORD-10101,2026-12-08,Shahzoda Aliyev,shahzoda.aliyev47@mail.com,+998 91 843-8733,Qarshi,Noutbuk,Elektronika,4,696.21,Naqd
+ORD-11050,2025-11-25,kamola saidova,kamola.saidova56@mail.com,+998919534019, Namangan ,Stul,Mebel,2,56.79,Payme
+ORD-10784,2026-09-14,Nilufar Toshmatov,nilufar.toshmatov12@mail.com,+998915934928,Samarkand,Noutbuk,Elektronika,7,606.9,Naqd
+ORD-11185,2026-03-27,Kamola Karimov,kamola.karimov15@mail.com,+998941426542,Qarshi,Quloqchin,Aksessuar,4,24.4,payme
+ORD-10490,03.02.2025,Nilufar Yusupova,nilufar.yusupova52@mail.com,+998905527477,Nukus,Klaviatura,Aksessuar,4,20.97,Karta
+ORD-10701,13-Jun-2026,  Shahzoda Qodirov,shahzoda.qodirov87@mail.com,+998931499339,Qarshi,Stol,Mebel,3,115.94,Naqd
+ORD-11136,2025-03-27,Jasur Saidova,jasur.saidova26@mail.com,+998997194004,nAMANGAN,Printer,Ofis,5,157.53,Payme
+ORD-10751,23/09/2026,Sherzod Ismoilova,sherzod.ismoilova38@mail.com,+998946513312,Buxoro,pRINTER,Ofis,2,148.63,Naqd
+ORD-10963,04.10.2025,Otabek Nazarova,otabek.nazarova89@mail.com,+998913311285,qarshi,Stul,Mebel,2,55.52,karta
+ORD-11013,2025-03-11,  Otabek Qodirov,otabek.qodirov20@mail.com,932254551,Andijon,Printer,Ofis,5,146.98,nAQD
+ORD-10243,2026-04-14,Kamola Nazarova  ,kamola.nazarova14@mail.com,+998939212178,Farg'ona,klaviatura,Aksessuar  ,7 dona,20.45,Naqd
+ORD-10169,14-Jul-2025,Sherzod Ismoilova,sherzod.ismoilova97@mail.com,+998919359508,Qarshi,Printer,Ofis,8,161.37,Payme
+ORD-10074,27/01/2025,Shahzoda Nazarova,shahzoda.nazarova11@mail.com,+998911348050,Namangan,Monitor,Elektronika,1,189.47,Karta
+ORD-10560,2026-12-14,  Ulugbek Yusupova,ulugbek.yusupova49@mail.com,+998907027401,Qarshi,Monitor,Elektronika,2,193.87,Payme
+ORD-11297,21/04/2026,Sherzod Qodirov,sherzod.qodirov57@mail.com,+998913383755,NUKUS,Stol,Mebel,7,119.89,Karta
+ORD-10479,19.09.2025,Aziz Qodirov,aziz.qodirov21@mail.com,+998905764956,,Noutbuk,Elektronika,5 dona,591.9,Naqd
+ORD-11249,2026-07-02,Nilufar Nazarova,nilufar.nazarova3@mail.com,,,Noutbuk,Elektronika,4,630.73,nAQD
+ORD-10119,05-Aug-2025,Aziz Yusupova,aziz.yusupova98@mail.com,+998915286905,Namangan,Monitor,Elektronika,6,166.32,Payme
+ORD-10521,2025-01-30,Rustam Karimov,rustam.karimov60@mail.com,+998902777158, Nukus ,qULOQCHIN,Aksessuar,1,22.93,Payme
+ORD-10714,13/05/2026,kamola aliyev,kamola.aliyev3@mail.com,+998913384710,NUKUS,Monitor,Elektronika,1,195.73,Click
+ORD-10993,2026-02-17,Dilnoza Qodirov,dilnoza.qodirov85@mail.com,+998908764,Qarshi,Quloqchin,Aksessuar,1,22.92,Click
+ORD-10006,16.06.2025,Otabek Saidova,otabek.saidova47@mail.com,+998934514944,namangan,printer,Ofis,2,153.27,KARTA
+ORD-10255,13.12.2026,Ulugbek Ergashev,ulugbek.ergashev47@mail.com,+998949188027,Farg'ona,monitor,Elektronika,1,193.28 USD,Naqd
+ORD-11094,23/06/2026,Sardor Saidova,sardor.saidova24@mail.com,+998906207491,Farg'ona,Printer,Ofis,null,162.33,Click
+ORD-11039,14/06/2025,Zarina Aliyev,zarina.aliyev47@mail.com,+998905880,Buxoro,Noutbuk,Elektronika,-,598.81,Karta
+ORD-10384,2025-06-14,Sardor Qodirov,sardor.qodirov23@mail.com,+998915240,Andijon,Quloqchin,Aksessuar,2,23.41,Naqd
+ORD-11103,2026-11-29,Jasur Yusupova,jasur.yusupova82@mail.com,+998913226920,Namangan,Monitor,Elektronika,1,175.66,cLICK
+ORD-10517,2026-12-05,Aziz Aliyev,aziz.aliyev76@mail.com,+998906591674,Qarshi,noutbuk,Elektronika,1,598.4,Click
+ORD-10055,21.06.2025,Rustam Aliyev,rustam.aliyev77@mail.com,992921542,Buxoro,PRINTER,Ofis,5,138.24,Naqd
+ORD-10468,2026-01-11,Bekzod Toshmatov,bekzod.toshmatov74@mail.com,+998914908993,Namangan,Monitor,Elektronika,5,165.31,Payme
+ORD-10267,2026-01-10,Ulugbek Ismoilova,ulugbek.ismoilova69@mail.com,+998918902314,Samarqand,Stul,Mebel,null,61.05,Naqd
+ORD-11034,2025-03-07,oTABEK iSMOILOVA,otabek.ismoilova56@mail.com,+998915328638,Namangan,Printer,Ofis,5,161.07,Karta
+ORD-10584,2025-10-04,Dilnoza Aliyev,dilnoza.aliyev89@mail.com,+998994475340,Samarqand,sTUL,Mebel,6,62.83,Naqd
+ORD-10767,17-Aug-2026,Kamola Qodirov,kamola.qodirov96@mail.com,+998908918912,Buxoro,Stul,Mebel,7,56.73,-
+ORD-10538,2026-01-13,Dilnoza Karimov,dilnoza.karimov14@mail.com,+998999078781,Samarqand,STOL,Mebel,3,115.06,Click
+ORD-11418,2026-11-14,Shahzoda Yusupova,shahzoda.yusupova41@mail.com,915037961,null,Monitor,Elektronika,3,187.32,Naqd
+ORD-10060,2025-12-11,Rustam Ismoilova,rustam.ismoilova3@mail.com,+998946452832,Buxoro,Stul,Mebel,8,56.55,Click
+ORD-11157,12-Nov-2026,Madina Yusupova,madina.yusupova4@mail.com,+998942658260,Fergana,Printer, Ofis ,2,143.14,Naqd
+ORD-10167,2025-12-20,Bekzod Nazarova,bekzod.nazarova51@mail.com,+998917216632,Samarqand,Printer,Ofis,6 dona,142.25,Naqd
+ORD-11375,14.06.2025,Sardor Ergashev,sardor.ergashev11@mail.com,+998995525304,Qarshi,nOUTBUK,Elektronika,2,$597.44,Payme
+ORD-10816,2026-11-30,Shahzoda Nazarova,shahzoda.nazarova43@mail.com,+998 93 501-9771,Farg'ona,Printer,Ofis,7,146.35,nAQD
+ORD-10332,2025-08-16,Nilufar Nazarova,nilufar.nazarova45@mail.com,+998916152035,NUKUS,SMARTFON,Elektronika,6,$292.3,Click
+ORD-10248,2025-03-26,Rustam Saidova,,904699871,Namangan,Quloqchin,Aksessuar,1,23.87,Click
+ORD-10374,28/10/2025,Sherzod Nazarova,sherzod.nazarova27@mail.com,+998999900294,Qarshi,Printer,Ofis,1,138.44,Click
+ORD-11183,2025-01-27,Gulnora Toshmatov,gulnora.toshmatov68@mail.com,+998991661,bUXORO,Smartfon,Elektronika  ,6,327.28,Click
+ORD-10500,2025-09-01,Aziz Ismoilova,aziz.ismoilova27@mail.com,+998998981122,Qarshi,Stol,Mebel,7,108.72,Naqd
+ORD-11186,2025-07-30,Rustam Qodirov,rustam.qodirov98@mail.com,+998943091268, Samarqand ,Klaviatura,Aksessuar,3,20.03,Naqd
+ORD-11347,05/09/2025,Rustam Qodirov,rustam.qodirov77@mail.com,+998941576165,Farg'ona,Printer,Ofis,5,151.58,Payme
+ORD-10637,2026-01-08,  Nilufar Ismoilova,nilufar.ismoilova55@mail.com,+998919337466,Samarkand,mONITOR,Elektronika,4,172.34,Naqd
+ORD-10617,26.06.2026,Jasur Rahimova,jasur.rahimova27@mail.com,915728772,Buxoro,Noutbuk,Elektronika,1,711.57,Naqd
+ORD-11154,2026-05-04,Otabek Nazarova,N/A,+998916774944,Buxoro,Stul,Mebel,6,60.28,Payme
+ORD-10567,2026-07-21,Shahzoda Toshmatov,shahzoda.toshmatov21@mail.com,+998945087678,Tosh.,Printer,Ofis,3,138.0,Payme
+ORD-10235,2026-07-11,Ulugbek Ergashev,ulugbek.ergashev4@mail.com,+998932425760,Samarqand,Stul,Mebel,4,61.89 USD,Click
+ORD-10627,2026-09-29,Sherzod Toshmatov,sherzod.toshmatov79@mail.com,+998902283746, Qarshi ,Monitor,Elektronika,8,169.27,Payme
+ORD-10431,19.12.2025,KAMOLA NAZAROVA,kamola.nazarova2@mail.com,+998943034027,  fARG'ONA,Monitor,Elektronika,4,182.77,Karta
+ORD-11011,2025-03-10,Kamola Nazarova,kamola.nazarova56@mail.com,+998947310216,Samarkand,Quloqchin,Aksessuar,2,23.14,Click
+ORD-11342,2025-07-15,Gulnora Yusupova,gulnora.yusupova3@mail.com,+998901521728,Namangan,SMARTFON,Elektronika,2,282.43,Naqd
+ORD-10192,13/06/2025,Malika Saidova,malika.saidova51@mail.com,+998996217344,samarqand,Monitor,Elektronika,5,175.23,Karta
+ORD-11167,16/07/2025,Bekzod Nazarova,bekzod.nazarova98@mail.com,+998943881944,Bukhara,Quloqchin,  Aksessuar,3,24.13,Payme
+ORD-10436,2026-07-16,Malika Rahimova,malika.rahimova6@mail.com,+998907660764,Samarqand,Stol,Mebel,2,104.77,Karta
+ORD-10837,2025-04-30,  Kamola Karimov,kamola.karimov10@mail.com,+998909207723,,smartfon,Elektronika,1,305.21,Payme
+ORD-11234,2026-02-10,Zarina Qodirov,zarina.qodirov27@mail.com,+998946198005,Namangan,Quloqchin,Aksessuar,6,23.66,Payme
+ORD-11017,2026-06-04,Malika Karimov,N/A,+998938239629,Qarshi,sTOL,Mebel,5,116.19,Karta
+ORD-10185,21/02/2026,Bekzod Karimov,bekzod.karimov83@mail.com,+998949010256,Andijan,quloqchin,Aksessuar  ,5,24.11,Naqd
+ORD-10688,2026-08-07,Madina Yusupova,madina.yusupova50@mail,+998906601074,Tashkent,Monitor,Elektronika,2,184.69,Payme
+ORD-10639,2025-03-20,Shahzoda Yusupova,shahzoda.yusupova83@mail.com,+998939466446,Namangan,Printer,Ofis,7,$154.9,Click
+ORD-10570,05/10/2026,Nilufar Saidova,nilufar.saidova38@mail.com,,null,Smartfon,Elektronika,4,281.51,Naqd
+ORD-10934,2025-03-31,Gulnora Ismoilova,gulnora.ismoilova13@mail.com,+998901275590,Nukus,Smartfon,Elektronika,2,299.78,Naqd
+ORD-11170,2025-10-08,Kamola Toshmatov,kamola.toshmatov2mail.com,+998914499878,NAMANGAN,Stol,Mebel,5,117.32,Naqd
+ORD-10534,12/07/2025,Nilufar Saidova,nilufar.saidova71@mail,+998947044627,Nukus,Quloqchin,Aksessuar,3,23.94,Karta
+ORD-10615,2025-02-14,Zarina Rahimova,zarina.rahimova8@mail.com,+998931172342,Samarqand,MONITOR,Elektronika,2,195.12,karta
+ORD-11213,2025-12-16,Rustam Toshmatov,rustam.toshmatov34@mail.com,+998907400536,Namangan,Smartfon,Elektronika,2,307.61,Payme
+ORD-10743,2025-11-17,Dilnoza Karimov,dilnoza.karimov88@mail.com,+998903139,Tashkent,Stul,Mebel,8,54.66,Payme
+ORD-10197,2026-08-16,Otabek Karimov,otabek.karimov9@mail.com,+998908108462,Farg'ona,Klaviatura,Aksessuar,2,20.16,Naqd
+ORD-10205,2026-12-15,Ulugbek Ergashev  ,ulugbek.ergashev53@mail.com,+998943503456,Namangan,Printer,Ofis,null,140.52,Payme
+ORD-10496,11-Apr-2026,Nilufar Saidova,nilufar.saidova11@mail.com,+998936437072,Bukhara,Klaviatura,Aksessuar,2,18.36,Payme
+ORD-10592,2025-08-21,Gulnora Toshmatov,gulnora.toshmatov61@mail.com,+998935834292,Toshkent,Monitor,Elektronika,3,174.71,Payme
+ORD-10937,2026-03-01,Otabek Aliyev,otabek.aliyev86@mail.com,+998911069752,Nukus,Monitor,Elektronika,1,162.56,Karta
+ORD-11042,13/08/2026,Sherzod Aliyev,sherzod.aliyev37@mail.com,+998916514410,Andijon,klaviatura,Aksessuar,6,18.92,Click
+ORD-10980,2026-06-15, Kamola Aliyev ,kamola.aliyev99@mail.com,+998999126125,null,Printer,Ofis,5,155.57,Naqd
+ORD-10381,2025-10-24,Jasur Nazarova,jasur.nazarova87@mail.com,+998932451316,Namangan,Smartfon,Elektronika,8,292.88,Naqd
+ORD-10028,2025-06-11, Madina Nazarova ,madina.nazarova56@mail.com,+998996075395,Toshkent,Monitor,Elektronika,5,195.54,Naqd
+ORD-10396,14-Jun-2026,Kamola Ismoilova,kamola.ismoilova32@mail.com,+998944739628,Nukus,Smartfon,Elektronika,6,319.03,click
+ORD-10321,2025-02-27,Zarina Ergashev,zarina.ergashev65@mail.com,+998 91 210-0870,Namangan,pRINTER,Ofis,7,139.07,Naqd
+ORD-10148,2025-07-26,Rustam Karimov,rustam.karimov5@mail.com,+998911703065,Farg'ona,Monitor,Elektronika,5,180.55,Payme
+ORD-10798,27.06.2025,Sardor Toshmatov,sardor.toshmatov75@mail.com,+998994428815,Andijan,Smartfon,Elektronika,2,295.57,Payme
+ORD-10624,06.05.2025,sherzod yusupova,sherzod.yusupova29@mail.com,N/A,Namangan,Stul,Mebel,5,63.08,Payme
+ORD-10239,2025-04-10,Zarina Nazarova,zarina.nazarova56@mail.com,+998946350413,sAMARQAND,STOL,Mebel,5,$99.98,Naqd
+ORD-11010,2025-12-15,KAMOLA QODIROV,kamola.qodirov23@mail.com,+998999324443,ANDIJON,Smartfon,Elektronika,500,304.22,Payme
+ORD-10911,2025-04-06,Dilnoza Karimov,dilnoza.karimov39@mail.com,+998 90 698-3579,Namangan,Printer,Ofis,7,150.01,Click
+ORD-10896,2025-01-03,Kamola Aliyev,kamola.aliyev19@mail.com,+998916373004,Buxoro,sMARTFON,Elektronika,7,296.8,Payme
+ORD-11313,2025-11-19,Zarina Nazarova,zarina.nazarova92@mail.com,+998941427236,Nukus,Quloqchin,  Aksessuar,6,24.48,Click
+ORD-10107,04/03/2025,Gulnora Saidova,gulnora.saidova61@mail.com,+998948151684,Samarqand,Noutbuk,Elektronika,8,677.61,Payme
+ORD-10351,03-Jan-2026,Rustam Toshmatov,rustam.toshmatov78@mail.com,+998903192032,Qarshi,Stul,Mebel,8,$55.36,Payme
+ORD-10651,02/07/2026,Gulnora Nazarova,gulnora.nazarova30@mail.com,+998947517462,Toshkent,Smartfon,Elektronika,7,325.65,N/A
+ORD-10390,2025-09-27,Otabek Toshmatov,otabek.toshmatov93@mail.com,-,Toshkent,Klaviatura,Aksessuar,1,21.25,Payme
+ORD-11005,31.01.2025,Ulugbek Rahimova,ulugbek.rahimova93@mail.com,+998914887353,samarqand,Noutbuk,Elektronika,2,649.93,Payme
+ORD-11118,2025-08-29,Madina Ismoilova,madina.ismoilova47@mail.com,+998936701752,Тошкент,Quloqchin,Aksessuar,7,27.07,Karta
+ORD-10555,2025-04-22,Ulugbek Toshmatov,ulugbek.toshmatov18@mail,+998998235234,Andijon,Stol,Mebel,2,119.08,Click
+ORD-11416,2026-04-19,Gulnora Toshmatov,gulnora.toshmatov77@mail.com,,Samarqand,Smartfon,Elektronika,8,306.39,cLICK
+ORD-10171,2025-04-21,Zarina Aliyev,zarina.aliyev55@mail.com,+998915437118,Fergana,Noutbuk,Elektronika,7,632.57,Payme
+ORD-11346,2026-05-15,Aziz Qodirov,aziz.qodirov97@mail.com,+998908967026,Namangan,Noutbuk,Elektronika,2,595.79,Naqd
+ORD-10307,2025-04-14,shahzoda toshmatov,shahzoda.toshmatov42@mail.com,+998914187406,Nukus,Noutbuk,Elektronika,5,N/A,Click
+ORD-10416,2026-04-11,Madina Ismoilova,madina.ismoilova51@mail.com,+998991078038,Namangan,Klaviatura,Aksessuar,uch,19.63,Naqd
+ORD-11105,2025-09-28,Gulnora Aliyev,gulnora.aliyev11@mail.com,+998946958480,Farg'ona,Stol,Mebel,6,115.99,Payme
+ORD-11274,2026-05-14,Rustam Yusupova,rustam.yusupova40@mail.com,+998999901791,Toshkent,Quloqchin,Aksessuar  ,2,26.43,Naqd
+ORD-10429,2026-03-08,Zarina Karimov,zarina.karimov63@mail.com,+998919673,Farg'ona,Quloqchin,Aksessuar,8,24.0,null
+ORD-10187,24.10.2025,Ulugbek Saidova,ulugbek.saidova4@mail.com,+998906006190,Samarqand,Quloqchin,Aksessuar,6,$23.92,Payme
+ORD-11006,18.04.2025,Sherzod Yusupova,sherzod.yusupova22@mail.com,+998948047372,Samarqand,Klaviatura,Aksessuar,1,20.45,Naqd
+ORD-10909,2025-10-16,Sherzod Karimov,sherzod.karimov20@mail.com,+998992786178,Samarqand,Klaviatura,Aksessuar,4,20.39,Click
+ORD-10270,2025-03-01,gulnora qodirov,gulnora.qodirov31@mail.com,+998908289425,Samarkand,Klaviatura,Aksessuar,8,20.45,Naqd
+ORD-10868,2025-04-16,Shahzoda Yusupova,shahzoda.yusupova89@mail.com,+998994039834,Andijon,STOL,Mebel,3,$104.05,kARTA
+ORD-10631,03/06/2026,Zarina Ergashev,zarina.ergashev7@mail.com,+998945418967,qarshi,Quloqchin,Aksessuar,7,$25.58,Click
+ORD-10951,2026-03-10,Zarina Qodirov,-,+998936347715,Samarqand,Stol,Mebel,7,108.44,Click
+ORD-10163,2025-03-22,Kamola Ergashev  ,kamola.ergashev32@mail.com,915604524,Buxoro,Monitor,Elektronika,5,184.12,Naqd
+ORD-10414,2025-09-02,Nilufar Karimov,nilufar.karimov83@mail.com,+998903641484,samarqand,Printer,Ofis,5,158.39,Click
+ORD-11322,2025-12-09,Sardor Ismoilova,sardor.ismoilova25@mail.com,+998935367811,NUKUS,Monitor,Elektronika,2,185.42,Payme
+ORD-10096,28/04/2025,Zarina Aliyev,zarina.aliyev59@mail.com,998903361510,Andijon,Printer,Ofis,7,164.02 USD,Click
+ORD-10099,24.05.2025,Gulnora Qodirov  ,gulnora.qodirov5@mail.com,+998906106390,Qarshi,Smartfon,Elektronika,2,275.83,Karta
+ORD-11031,2025-12-12, Jasur Yusupova ,jasur.yusupova73@mail.com,+998941647704,Namangan,Monitor,Elektronika,6,$171.67,Click
+ORD-10877,2026-01-10,otabek ergashev  ,otabek.ergashev57@mail.com,+998908316976,-,Printer,Ofis,8,147.57,Naqd
+ORD-10818,2026-09-26,Madina Nazarova,madina.nazarova87@mail.com,+998949638823,Nukus,Stol,Mebel,4,99.07,N/A
+ORD-10823,21-Sep-2025,Ulugbek Aliyev,ulugbek.aliyev85@@mail.com,+998943065243,Buxoro,Klaviatura,Aksessuar,8,18.36,Click
+ORD-10208,2026-05-06,Jasur Yusupova,jasur.yusupova26@mail.com,+998936086650,Toshkent,Klaviatura,Aksessuar,999,21.75,Naqd
+ORD-10975,04.01.2025,KAMOLA ALIYEV,kamola.aliyev12@mail.com,+998919442968,Qarshi,Monitor,Elektronika,5,192.69,Karta
+ORD-10687,2025-01-23,Bekzod Saidova,bekzod.saidova14@mail.com,+998913557220,Qarshi,Stul,Mebel,8,59.66,Payme
+ORD-10873,2026-05-19,SHAHZODA TOSHMATOV,shahzoda.toshmatov46@mail.com,+998936106258,Samarqand,mONITOR,Elektronika,2,186.08,Karta
+ORD-10246,23.07.2026,nilufar saidova,nilufar.saidova21@mail.com,945845843,Buxoro,Quloqchin,Aksessuar,3,24.07,Payme
+ORD-10230,08-Nov-2025,Rustam Rahimova,rustam.rahimova0@mail.com,+998946573679,Nukus,Quloqchin,Aksessuar,6,24.7 USD,Payme
+ORD-10907,2025-07-08,Dilnoza Yusupova,dilnoza.yusupova95@mail.com,+998992295,Qarshi,stul,Mebel,8,57.76,Payme
+ORD-10009,2025-09-10,Bekzod Aliyev,bekzod.aliyev95@mail.com,+998995408072,Nukus,Quloqchin,Aksessuar,7,24.31 USD,Karta
+ORD-10897,13-Oct-2025,Jasur Rahimova,jasur.rahimova18@mail.com,+998906419936,-,Stul,Mebel,3,63.21,Click
+ORD-11395,2026-10-27,Rustam Ismoilova,rustam.ismoilova38@mail.com,+998945101891, Buxoro ,Quloqchin,Aksessuar,1,27.0,Payme
+ORD-11379,04-Jun-2026,Sherzod Karimov,sherzod.karimov78@mail.com,+998948418708,Andijon,Stol,Mebel,6,102.18,Naqd
+ORD-10913,04.05.2026,Aziz Ismoilova,aziz.ismoilova75@mail.com,+998905867395,Bukhara,Stul,Mebel,3,62.19,Naqd
+ORD-10866,2026-03-16,Madina Karimov,madina.karimov76@mail.com,+998908286823,Qarshi,Printer,Ofis,5,143.47,Naqd
+ORD-11280,12-Mar-2025,Sherzod Rahimova,sherzod.rahimova22@mail.com,+998916034918,Nukus,Printer,Ofis,3,138.33,Karta
+ORD-10792,2025-12-07,sHERZOD qODIROV,sherzod.qodirov22@mail,+998939088805,Samarqand,Quloqchin,Aksessuar,6,22.59,Payme
+ORD-11023,31.03.2026,Zarina Nazarova,zarina.nazarova91@@mail.com,+998937156124,Namangan,Klaviatura,Aksessuar,4,20.11,Click
+ORD-10190,2025-05-24, Ulugbek Rahimova ,ulugbek.rahimova61@mail.com,935161539,tOSHKENT,Quloqchin,Aksessuar,5,24.42,Payme
+ORD-10261,2025-05-04,Aziz Karimov,aziz.karimov54@mail.com,+998919014480,Samarqand,Printer,Ofis,4,146.49,Naqd
+ORD-10145,2025-03-11,Jasur Ergashev,jasur.ergashev67@mail.com,+998999511546,Tosh.,Printer,Ofis,7,161.2,Naqd
+ORD-10829,09.10.2026,Otabek Ismoilova,otabek.ismoilova27@mail.com,+998945890476,Nukus,Stol,Mebel,1,120.59,Click
+ORD-10699,2026-03-26,Bekzod Rahimova,bekzod.rahimova53@mail.com,+998905115720,Qarshi,Klaviatura,Aksessuar,6,19.15,Karta
+ORD-10920,08.09.2025,Otabek Karimov,otabek.karimov89@mail.com,+998991133260,Bukhara,Noutbuk,Elektronika,2,622.79,Karta
+ORD-11387,2026-03-10,Gulnora Ergashev,gulnora.ergashev21@mail.com,+998911288262,Andijon,sTOL,Mebel,2,$100.48,Naqd
+ORD-10938,2025-12-10,Kamola Ergashev,kamola.ergashev21@mail.com,+998998214533,Andijon,Printer,Ofis,7,140.78 USD,Payme
+ORD-11036,04.03.2025,Sherzod Karimov,sherzod.karimov91@mail.com,998935319211,Toshkent,Klaviatura,Aksessuar,,20.16,Naqd
+ORD-11354,2025-03-10,Otabek Qodirov,otabek.qodirov8@mail.com,+998905408642,  Farg'ona,Stul,Mebel,8,58.82,Karta
+ORD-10891,2026-07-11,Bekzod Yusupova,bekzod.yusupova88@mail.com,+998933064864,Toshkent,Noutbuk,Elektronika,1,598.37,Click
+ORD-10595,2026-07-07,Bekzod Nazarova,bekzod.nazarova20@mail.com,+998996059333,Samarqand,Stol,Mebel,1,107.9,Payme
+ORD-10532,2025-03-05,Ulugbek Toshmatov,ulugbek.toshmatov47@mail.com,null,Toshkent,Monitor,Elektronika,6,165.95,Click
+ORD-10895,15-Nov-2026,Nilufar Qodirov,nilufar.qodirov87@mail,+998935815154,Farg'ona,QULOQCHIN,Aksessuar,2,23.86 USD,Payme
+ORD-10894,2025-05-02,Kamola Rahimova,kamola.rahimova46@mail.com,+998901727239,Buxoro,Printer,Ofis,3,147.86,Click
+ORD-11152,2025-06-12,Kamola Aliyev,kamola.aliyev72@mail.com,+998938973956,Qarshi,Monitor,Elektronika,5,167.56,Karta
+ORD-10058,06-Jan-2026,Zarina Rahimova,zarina.rahimova81mail.com,+998943566765,NUKUS,Stul,Mebel,3,62.81,CLICK
+ORD-11058,2026-06-18,  Dilnoza Qodirov,dilnoza.qodirov40@mail.com,+998911597875,Toshkent,smartfon,Elektronika,4,278.21,Payme
+ORD-10283,06/10/2025,Sherzod Nazarova,sherzod.nazarova29@mail.com,+998904400953,Bukhara,Stol,Mebel,2,102.42,Karta
+ORD-10935,2026-11-15,Rustam Ergashev,null,+998944554607,-,Noutbuk,Elektronika,8,656.71 USD,Naqd
+ORD-10363,2025-10-08, Ulugbek Qodirov ,ulugbek.qodirov50@@mail.com,+998935935413,Qarshi,Klaviatura,Aksessuar,3,18.55,cLICK
+ORD-10244,2026-09-25,kAMOLA nAZAROVA,kamola.nazarova22@mail.com,+998932421902,Buxoro,Stol,Mebel,6,101.59,Click
+ORD-10093,13/09/2026,Otabek Karimov,otabek.karimov95@mail.com,+998945801541,Andijan,Noutbuk,Elektronika,6,613.47,kARTA
+ORD-11235,2025-01-07,Bekzod Ergashev,bekzod.ergashev78@mail.com,+998907012107, Samarqand ,Printer,Ofis,2,153.42,Payme
+ORD-10338,2025-05-13, madina nazarova ,madina.nazarova13@mail.com,+998949444584,Namangan,Monitor,Elektronika,3,164.35,Naqd
+ORD-11014,2025-09-27,Malika Ismoilova,malika.ismoilova83@mail.com,+998901541480,Farg'ona,Stol,Mebel,7,104.74,Click
+ORD-10948,11/08/2025,Sardor Nazarova,sardor.nazarova3@mail.com,933324735,Andijan,Smartfon,Elektronika,2,313.66,Karta
+ORD-11110,23/01/2025,Nilufar Saidova,nilufar.saidova56@mail.com,+998998657887,Nukus,Quloqchin,  Aksessuar,7,24.87,Karta
+ORD-10191,2026-08-20,Otabek Nazarova,otabek.nazarova92@mail.com,+998991191859,namangan,Monitor,Elektronika,6,186.94,Naqd
+ORD-10040,2026-09-23,Shahzoda Qodirov,shahzoda.qodirov72@mail.com,+998937812810,Тошкент,Quloqchin,Aksessuar,5,23.93,Payme
+ORD-10976,2025-06-20,Nilufar Nazarova,nilufar.nazarova23@mail.com,+998938637262,Buxoro,Smartfon,Elektronika,1,309.96,Payme
+ORD-10635,05-Aug-2026, Dilnoza Saidova ,dilnoza.saidova65@mail.com,+998945473122,Toshkent,Stul,Mebel,8,61.06,Click
+ORD-10765,11/04/2025,Jasur Aliyev,jasur.aliyev15@mail.com,+998907043,Тошкент,Klaviatura,Aksessuar,4,19.34,Click
+ORD-10724,2025-05-04,Sherzod Aliyev,sherzod.aliyev6@mail.com,+998915020206,Andijon,stul,Mebel,8,60.1,Payme
+ORD-11129,27-Jan-2026,Dilnoza Toshmatov,dilnoza.toshmatov65@mail.com,998906666886,Namangan,Smartfon,Elektronika,7,294.04,KARTA
+ORD-10064,2025-11-20,Madina Rahimova,madina.rahimova15@mail.com,+998994106298,Andijon,Klaviatura,Aksessuar,4,20.95,Click
+ORD-10234,05.09.2025,Zarina Toshmatov,zarina.toshmatov32@mail.com,+998918098909,Nukus,mONITOR,Elektronika,2,178.17,Payme
+ORD-10677,2026-02-02,Sardor Saidova,sardor.saidova60@mail.com,+998938097946,-,stol,Mebel,7,116.84,Karta
+ORD-10106,05.04.2026,Malika Rahimova,malika.rahimova99@mail.com,+998939610704,Samarqand,Stol,Mebel,8,110.08,Naqd
+ORD-10754,19.07.2025,Bekzod Aliyev,bekzod.aliyev80@mail.com,+998997038275,Toshkent,Stol,Mebel,1,103.38,Click
+ORD-10903,25/05/2025,Aziz Toshmatov,aziz.toshmatov10@mail.com,+998912292941,Tashkent,Printer,Ofis,7,139.49,Karta
+ORD-10254,15.08.2026,Ulugbek Saidova,ulugbek.saidova80@mail.com,+998937949543,Nukus,Quloqchin,Aksessuar,8,22.88,Naqd
+ORD-10423,2026-05-18,Zarina Ismoilova,zarina.ismoilova23@mail.com,+998995702093,Nukus,Monitor,Elektronika,4,189.01,Karta
+ORD-10775,2026-05-05,Bekzod Ergashev,,+998907526,Andijon,Stul,Mebel,3,64.45,Click
+ORD-11233,2025-03-07,Kamola Saidova,kamola.saidova87@mail.com,+998932097443,Namangan,Quloqchin,Aksessuar,5,27.24,naqd
+ORD-10859,2025-02-28,Dilnoza Saidova,dilnoza.saidova45@mail.com,+998908723456,Farg'ona,Stol,Mebel,5,$106.79,Naqd
+ORD-10925,2026-12-02,Dilnoza Yusupova,dilnoza.yusupova54@mail.com,+998935229054,Buxoro,Noutbuk,Elektronika,,603.43,Click
+ORD-10080,2025-05-01,Madina Rahimova,madina.rahimova82@mail.com,+998919361353,Namangan,stol,Mebel,5,108.14,Payme
+ORD-10990,2026-08-04,Gulnora Rahimova,gulnora.rahimova80@mail.com,+998944076474,Nukus,Monitor,Elektronika,7,165.46,Payme
+ORD-11107,2025-04-03,Sardor Nazarova,sardor.nazarova65@mail.com,+998915332109,Andijan,Monitor,Elektronika,8,171.39,Naqd
+ORD-10498,2025-07-03,Bekzod Toshmatov,bekzod.toshmatov98@mail.com,+998908039412,NAMANGAN,Quloqchin,Aksessuar,5,$26.15,payme
+ORD-10260,08/04/2025,Madina Qodirov,madina.qodirov0mail.com,+998918999489,Samarqand,Smartfon, Elektronika ,3,305.62,PAYME
+ORD-10088,2025-01-30,rustam toshmatov,rustam.toshmatov5@mail.com,N/A,Namangan,monitor,Elektronika,6,175.49,Karta
+ORD-10065,2025-10-31, Gulnora Rahimova ,gulnora.rahimova29@mail.com,+998934010529,Namangan,Klaviatura,Aksessuar,1,20.83,karta
+ORD-11295,2025-11-23,jasur ismoilova,jasur.ismoilova57@mail.com,+998939060593,Farg'ona,Monitor,Elektronika,8,172.81,Payme
+ORD-10606,2026-05-20,Aziz Rahimova,aziz.rahimova8@mail.com,+998997069317,Qarshi,Monitor,Elektronika,-7,193.26,Payme
+ORD-10275,2026-01-08,Madina Karimov,madina.karimov49mail.com,+998914002466,Toshkent,Stol,Mebel,7,103.94,-
+ORD-11372,2025-10-12,Dilnoza Karimov,dilnoza.karimov13@mail.com,+998999979545, Namangan ,Smartfon,Elektronika,3,317.03,Payme
+ORD-11340,2025-08-13,Ulugbek Ergashev,ulugbek.ergashev73@mail.com,+998937845078,Samarqand,Stul,Mebel,4,61.69,-
+ORD-10170,2026-06-02,AZIZ RAHIMOVA,aziz.rahimova58@mail.com,+998914609524,Fargona,Stul,Mebel,1,54.61,Payme
+ORD-10154,2025-08-30,Dilnoza Toshmatov,dilnoza.toshmatov99@mail.com,+998937075878,Nukus,Smartfon,Elektronika,1,306.31,Payme
+ORD-10614,21/03/2025,Jasur Qodirov,jasur.qodirov2@mail.com,+998948235132,Tashkent,Smartfon,Elektronika,4,276.47,Naqd
+ORD-10411,2025-06-14,Sherzod Ergashev,sherzod.ergashev49@mail.com,+998902528212,Buxoro,nOUTBUK,Elektronika,8,705.36,Payme
+ORD-10831,2025-12-12,Aziz Ergashev,aziz.ergashev54@@mail.com,+998946843624,Nukus,Stul,Mebel,7,54.86,Click
+ORD-10913,04.05.2026,Aziz Ismoilova,aziz.ismoilova75@mail.com,+998905867395,Bukhara,Stul,Mebel,3,62.19,Naqd
+ORD-10518,2026-10-17,Aziz Ismoilova,aziz.ismoilova26@mail.com,+998934364763,  Andijon,Monitor,Elektronika,5,171.96,Click
+ORD-10045,2026-11-15,Rustam Toshmatov,rustam.toshmatov67@mail.com,+998996323376,,Stol,Mebel,7,117.27,pAYME
+ORD-10391,11/07/2026,Sardor Karimov,sardor.karimov69@mail.com,+998943493647,Farg'ona,Monitor,Elektronika,7,170.04,Click
+ORD-10221,2025-11-03,BEKZOD QODIROV,bekzod.qodirov20@mail.com,+998995034453,,Smartfon,Elektronika,6,293.03,Karta
+ORD-10141,2025-10-21,Bekzod Toshmatov,bekzod.toshmatov60@mail.com,null,Qarshi,Noutbuk,Elektronika,1,702.76,Naqd
+ORD-10358,2026-11-04,Rustam Nazarova,rustam.nazarova46@mail.com,+998942912994,SAMARQAND,Stol,Mebel,4,99.05,Click
+ORD-10723,2025-07-05,Nilufar Karimov,-,+998906000018,Nukus,Printer,Ofis,2,$144.6,Payme
+ORD-11158,2025-09-08,Dilnoza Saidova,,+998915111878,Andijon,kLAVIATURA,Aksessuar,8,18.71,Click
+ORD-10262,03/11/2025, Malika Nazarova ,malika.nazarova17@mail.com,943233823,Buxoro,Printer,Ofis,2,150.92,Naqd
+ORD-11303,2026-12-07,Gulnora Nazarova,gulnora.nazarova16@mail.com,+998938944398,Samarqand,Printer,Ofis,1,148.41,Payme
+ORD-10899,2026-01-29,Zarina Ergashev,zarina.ergashev10@mail.com,+998998077313,ANDIJON,Klaviatura,Aksessuar,2,18.94,Naqd
+ORD-11104,2026-08-02,nilufar aliyev,nilufar.aliyev40@mail.com,+998944790986,  Andijon,Quloqchin,Aksessuar,5,26.92,Karta
+ORD-10196,2026-06-10,Dilnoza Saidova,dilnoza.saidova53@mail.com,+998941968662,Qarshi,Quloqchin,Aksessuar,5,$26.12,Payme
+ORD-10116,2025-11-29,Nilufar Nazarova,nilufar.nazarova99@mail.com,+998992425342,Toshkent,Monitor,Elektronika,3,167.67,Naqd
+ORD-11076,2025-05-28,Malika Aliyev,malika.aliyev80@mail.com,+998902600362,Buxoro,Printer,Ofis,4,160.94,Payme
+ORD-11074,2026-05-10,Madina Qodirov,madina.qodirov36@mail.com,+998999499228,Andijan,Monitor,Elektronika,7,162.62,Payme
+ORD-10719,2026-08-07,Sardor Ismoilova,sardor.ismoilova66@mail.com,998918983198,Toshkent,Noutbuk,Elektronika,2,670.57,Karta
+ORD-10482,27.06.2026,aziz karimov,aziz.karimov39@mail.com,+998939219709,Nukus,Klaviatura,Aksessuar,3,18.07,Click
+ORD-11209,2025-03-02,Sardor Ismoilova,sardor.ismoilova96@mail.com,+998943353898,Buxoro,smartfon,Elektronika,8,319.35,Karta
+ORD-10863,2025-07-14,Kamola Yusupova,kamola.yusupova36@mail.com,+998903242783,Nukus,Smartfon,Elektronika,7,314.64,Naqd
+ORD-10359,2026-12-20, Gulnora Ergashev ,gulnora.ergashev13@mail.com,+998903754070,  Qarshi,pRINTER,Ofis,3,159.66,Payme
+ORD-11061,16/10/2026,Ulugbek Ismoilova,ulugbek.ismoilova44@mail.com,+998949899661,Buxoro,Klaviatura,Aksessuar,5,21.36,Click
+ORD-11020,26-Aug-2025,Shahzoda Karimov,shahzoda.karimov11@mail.com,998991168605,ANDIJON,Klaviatura,Aksessuar,7,20.99,
+ORD-11001,2025-02-04,Aziz Ismoilova,aziz.ismoilova82@mail.com,+998998457126,Toshkent,Monitor,Elektronika,6,196.66,Payme
+ORD-10936,26.12.2025,sARDOR sAIDOVA,sardor.saidova59@mail.com,+998947640565,Toshkent,Smartfon,Elektronika,6,316.93,Click
+ORD-10755,2025-06-28,  Nilufar Yusupova,nilufar.yusupova43@mail.com,+998 99 512-6595,Buxoro,Monitor, Elektronika ,4 dona,162.77,Click
+ORD-10421,2025-07-24,Nilufar Yusupova,nilufar.yusupova30@mail.com,+998915452763,Andijon,Stol,Mebel,4,103.46,Karta
+ORD-10150,2025-12-14,Ulugbek Saidova,ulugbek.saidova23@mail.com,+998949347057,Farg'ona,Stul,Mebel,5,63.61,Payme
+ORD-10010,23-Apr-2025,Zarina Rahimova,zarina.rahimova19@mail.com,+998918082668,Samarkand,Noutbuk,Elektronika,7,634.61,Payme
+ORD-11070,2026-05-12,Malika Ergashev,malika.ergashev5@mail.com,+998915749,Namangan,Stul,  Mebel,1,$56.76,Karta
+ORD-11120,2025-11-15,Shahzoda Toshmatov,shahzoda.toshmatov49@mail.com,+998941584294,Namangan,Monitor,Elektronika,7,168.46,pAYME
+ORD-11087,2025-04-16,Jasur Ismoilova,jasur.ismoilova93@mail.com,+998915697377,Buxoro,QULOQCHIN,Aksessuar,5,25.32,Karta
+ORD-10535,2026-10-26,Bekzod Karimov,bekzod.karimov2@mail.com,N/A,NUKUS,Smartfon,Elektronika,3,275.08,Payme
+ORD-10549,20/11/2026,Ulugbek Saidova,ulugbek.saidova75@mail.com,+998919723352,Fargona,Klaviatura,Aksessuar,3,19.25,
+ORD-10299,2025-11-27,Malika Nazarova,malika.nazarova17@mail.com,+998918329435,Qarshi,Monitor,Elektronika,6,168.27,Click
+ORD-10977,2025-09-28,Sherzod Karimov,sherzod.karimov9@mail.com,+998911163307,Farg'ona,Quloqchin,Aksessuar,8,25.42,Payme
+ORD-11315,2026-06-20,Bekzod Toshmatov,bekzod.toshmatov20@mail.com,+998912541145,-,Smartfon,Elektronika,6,290.29,Payme
+ORD-11338,2026-08-11,Sherzod Ergashev,sherzod.ergashev17@mail.com,+998917649652,SAMARQAND,Quloqchin,Aksessuar,7,26.9,Naqd
+ORD-10123,2025-12-14,  Jasur Qodirov,jasur.qodirov28@mail.com,+998933820798,Samarqand,Monitor,Elektronika,2,181.1,Karta
+ORD-10020,14/07/2025,Malika Yusupova,malika.yusupova68@mail.com,+998943351868,,Klaviatura,Aksessuar,3,19.11,Karta
+ORD-11160,2025-11-23,Rustam Rahimova,rustam.rahimova81@mail.com,+998904295478,Qarshi,Noutbuk,Elektronika,2,642.45,Payme
+ORD-11383,2025-08-23,Shahzoda Aliyev,shahzoda.aliyev34@@mail.com,+998935359712,qARSHI,Printer,Ofis,3,140.06,Karta
+ORD-10710,05-Mar-2025,Shahzoda Rahimova,shahzoda.rahimova54@mail.com,+998918990200,Andijon,Smartfon,Elektronika,8,274.68,Payme
+ORD-11363,2026-07-30,Aziz Qodirov,N/A,+998911670225,Farg'ona,Smartfon,Elektronika,-5,293.6,Payme
+ORD-10770,2025-08-19,Zarina Nazarova,zarina.nazarova53@mail.com,+998947767404,Namangan,Printer,Ofis,6,-,Naqd
+ORD-10089,2026-08-03,Madina Ergashev,madina.ergashev87@mail.com,null,Buxoro,Stul,Mebel,2,61.31,PAYME
+ORD-11041,06-Jul-2026,Jasur Yusupova,jasur.yusupova93@mail.com,+998909854283,Toshkent,Stul,Mebel,8,61.91,Payme
+ORD-11033,03-Jan-2026,Aziz Saidova,aziz.saidova61@mail.com,+998994654790,Nukus,Noutbuk,Elektronika,1,660.34,Naqd
+ORD-10098,26.01.2025,Malika Yusupova,malika.yusupova79@mail.com,+998996503032,Andijan,stol,Mebel,2,112.98,Payme
+ORD-10004,2025-02-14,Kamola Ismoilova,kamola.ismoilova93@mail.com,+998949996414,Samarqand,Monitor, Elektronika ,7,164.84,Click
+ORD-10349,2025-07-07,Jasur Nazarova,jasur.nazarova14@mail.com,+998947715084,Qarshi,Printer,Ofis,5,160.07,Payme
+ORD-10510,29.06.2025,Ulugbek Ismoilova,ulugbek.ismoilova24@mail.com,+998936669639,Qarshi,Noutbuk,Elektronika,8,688.64,karta
+ORD-10212,07.08.2026,Sherzod Yusupova,sherzod.yusupova31@mail.com,+998946663388, Namangan ,Stul,Mebel,8,65.6,Payme
+ORD-10704,2026-10-22,Bekzod Qodirov,bekzod.qodirov26@mail.com,+998998417942,Farg'ona,Stol,Mebel,-7,116.06,Click
+ORD-10747,2025-12-30,Bekzod Ergashev,bekzod.ergashev53@mail,+998948459558,bUXORO,Monitor,Elektronika,4,166.96,Naqd
+ORD-11046,2025-06-20,Nilufar Saidova,nilufar.saidova15@mail.com,+998945418718,Qarshi,Noutbuk,Elektronika,2,$601.43,Naqd
+ORD-10940,2026-06-01,Madina Rahimova,madina.rahimova15@mail.com,+998997576872,Namangan,Quloqchin,Aksessuar,3,27.24,Karta
+ORD-11164,2026-06-06,Zarina Karimov,zarina.karimov60@mail.com,+998943736881,  Buxoro,Printer,Ofis,2,157.81,Click
+ORD-10109,2025-04-12,Rustam Ergashev,rustam.ergashev89@mail.com,+998904607488,Nukus,Stul,Mebel,8,64.66,Payme
+ORD-11381,2025-01-25,Madina Qodirov,madina.qodirov87@mail.com,+998995094863,Samarqand,Stol,Mebel,8,114.69,naqd
+ORD-10479,19.09.2025,Aziz Qodirov,aziz.qodirov21@mail.com,+998905764956,,Noutbuk,Elektronika,5 dona,591.9,Naqd
+ORD-10492,2026-09-19,Ulugbek Nazarova,ulugbek.nazarova95@mail,+998999995261,Toshkent,Stul,Mebel,2,59.42,Naqd
+ORD-10842,2025-11-04,Shahzoda Karimov,shahzoda.karimov5@mail.com,+998995922,Qarshi,Klaviatura,Aksessuar,-3,20.31,Click
+ORD-11071,22-Jan-2026,Dilnoza Aliyev,dilnoza.aliyev83@mail.com,+998943201056,Namangan,Smartfon, Elektronika ,2,274.59,Payme
+ORD-10365,2026-07-30,sHERZOD rAHIMOVA,sherzod.rahimova61@mail.com,998004117,Namangan,Printer,Ofis,7,N/A,Naqd
+ORD-10297,2025-01-01,Madina Karimov,,+998994380011,Buxoro,Stol,Mebel,6,114.77,CLICK
+ORD-10050,2025-10-07,Madina Saidova,madina.saidova55@mail.com,+998941486955,nUKUS,Klaviatura,Aksessuar,6,20.68,Payme
+ORD-10225,2025-04-20,Ulugbek Nazarova,ulugbek.nazarova11@mail.com,+998906171869,qarshi,Printer,Ofis,6,,Naqd
+ORD-11244,2026-04-04,Sherzod Saidova,sherzod.saidova14@mail.com,+998 99 209-8296,Farg'ona,sTUL,Mebel,4,58.39,Karta
+ORD-11069,2026-01-18,mADINA aLIYEV,madina.aliyev42@mail.com,+998944617421,Andijan,Quloqchin,Aksessuar,1,22.68,Naqd
+ORD-10851,05/11/2026,aZIZ eRGASHEV,aziz.ergashev16@mail.com,+998917355220,Namangan,Quloqchin,Aksessuar,1,27.09,Click
+ORD-10648,2025-04-20,  Shahzoda Yusupova,shahzoda.yusupova22@mail.com,+998915606139,Qarshi,Quloqchin,Aksessuar,7,23.77,Naqd
+ORD-11226,2025-04-17,Ulugbek Toshmatov,ulugbek.toshmatov94@mail.com,+998932379281,Farg'ona  ,Stul,Mebel,4,null,Naqd
+ORD-10563,17.08.2026,Rustam Ergashev,rustam.ergashev29@mail.com,+998901618704,Buxoro,Quloqchin,Aksessuar,8,25.77,Payme
+ORD-10623,2026-02-15,Malika Toshmatov,malika.toshmatov88@mail.com,+998992706614,Buxoro,Stul,Mebel,2,58.36,Karta
+ORD-11103,2026-11-29,Jasur Yusupova,jasur.yusupova82@mail.com,+998913226920,Namangan,Monitor,Elektronika,1,175.66,cLICK
+ORD-11088,23/09/2026,Ulugbek Nazarova,ulugbek.nazarova85@mail.com,944511583,Buxoro,Monitor,Elektronika,1,190.2,Karta
+ORD-10805,2025-07-18,Ulugbek Ismoilova,ulugbek.ismoilova97@@mail.com,+998945282525,Farg'ona,Quloqchin,  Aksessuar,8,$25.67,Click
+ORD-10605,2026-10-18,Bekzod Aliyev,bekzod.aliyev81@mail.com,+998943083343,Namangan,Monitor,Elektronika,7,168.46,Karta
+ORD-11270,09.09.2025,Ulugbek Toshmatov,ulugbek.toshmatov27@mail.com,+998914264878,Fargona,Klaviatura,Aksessuar,8,20.19,Payme
+ORD-10443,2025-03-23,Ulugbek Yusupova,ulugbek.yusupova54@mail.com,+998919667278,Namangan,Monitor,Elektronika,5,185.34,Click
+ORD-11408,23/07/2026,Otabek Rahimova,otabek.rahimova28@mail.com,+998915173131,Qarshi,Quloqchin,Aksessuar,3,27.13,Click
+ORD-11025,06-May-2025,Madina Aliyev,madina.aliyev47@mail.com,+998911601759,Andijon,Klaviatura,Aksessuar,8,20.6,Payme
+ORD-10540,2026-04-26,Dilnoza Nazarova,dilnoza.nazarova58mail.com,+998998872413,Farg'ona,Noutbuk,Elektronika,7,630.88,Click
+ORD-10768,2026-04-18,Zarina Yusupova,zarina.yusupova43@mail.com,+998906252524,Andijon,Stol,Mebel,7,115.94,Payme
+ORD-10763,2026-03-13, DILNOZA SAIDOVA ,dilnoza.saidova57@mail.com,+998948256240,NUKUS,Printer,Ofis,6,159.14,Click
+ORD-10869,2025-07-16,Ulugbek Karimov,ulugbek.karimov18@mail.com,+998941296308,Andijon,Monitor,Elektronika,2,193.12,Payme
+ORD-10690,2026-07-21,Shahzoda Ismoilova,shahzoda.ismoilova8@mail.com,,null,Printer,Ofis,2,149.84,Click
+ORD-10188,2025-10-07,Bekzod Ergashev,bekzod.ergashev24@mail.com,998906547958,Bukhara,Stol,Mebel,8,113.26,Karta
+ORD-10407,2025-01-08,Otabek Yusupova,otabek.yusupova73@mail.com,998992976835,Toshkent,Noutbuk,Elektronika,7,670.09,Click
+ORD-11012,25-Aug-2025,Malika Rahimova,malika.rahimova6@mail.com,+998996551912,Toshkent,Stol,Mebel,4,,Click
+ORD-11173,2025-03-02,Madina Aliyev,N/A,+998906749416,NAMANGAN,Stul,Mebel,6,59.26 USD,N/A
+ORD-10752,2026-10-17,Zarina Yusupova,zarina.yusupova28@mail.com,+998918827187,Andijon,Noutbuk,Elektronika,4 dona,647.5,Click
+ORD-11051,2025-10-20,Sherzod Karimov,sherzod.karimov41@mail.com,+998946344856,Buxoro,Stul,Mebel,3,54.5,Karta
+ORD-10462,2025-03-14,Otabek Ergashev,otabek.ergashev38@mail.com,+998904622,Samarqand,Noutbuk,Elektronika,2,679.27,Payme
+ORD-10671,2026-07-31,Nilufar Toshmatov,nilufar.toshmatov84@mail.com,N/A,Tosh.,Monitor,Elektronika,3,176.99,Naqd
+ORD-10656,05.05.2026,Shahzoda Nazarova,shahzoda.nazarova94@mail.com,+998915373482,bUXORO,Stol,Mebel,6,116.59,Karta
+ORD-10786,23-Feb-2025,Ulugbek Aliyev,ulugbek.aliyev76@mail.com,+998901816458,Nukus,Stol,Mebel,4,119.43,CLICK
+ORD-11084,03-Jul-2025,aziz nazarova,aziz.nazarova19@mail,942124878,Toshkent,Stul,Mebel  ,5,62.42,Karta
+ORD-10715,2026-05-16,Gulnora Yusupova,N/A,+998906849358,Samarqand,qULOQCHIN,Aksessuar,1,24.59,Click
+ORD-11351,2025-09-13,Sardor Saidova,sardor.saidova0@mail.com,943963386,Nukus  ,Stol,Mebel,1,105.65,Karta
+ORD-10425,20.11.2025,Rustam Rahimova,rustam.rahimova88@mail.com,+998901198306,andijon,STOL,Mebel,7,111.78,Click
+ORD-10044,2025-06-30,Malika Qodirov,malika.qodirov89@mail.com,+998998793853,Toshkent,Klaviatura,Aksessuar,4,null,Naqd
+ORD-10662,2026-08-20,Rustam Yusupova,rustam.yusupova87@mail.com,+998942438456,Toshkent,Printer,Ofis,8,139.0,Click
+ORD-10636,2025-11-27,Ulugbek Ismoilova,ulugbek.ismoilova73@mail.com,+998909193298,Samarqand,Stul,Mebel,4,58.03,Click
+ORD-10529,2026-09-05,Gulnora Qodirov,gulnora.qodirov13@mail.com,+998997357071,Fergana,Smartfon,Elektronika,8,308.7,Naqd
+ORD-10988,2026-03-09,Kamola Yusupova,kamola.yusupova51@mail.com,+998905383230,Namangan,Stul,Mebel,5,56.08,Payme
+ORD-10219,2026-08-03,Zarina Qodirov,zarina.qodirov12@mail.com,null,Andijon,Printer,Ofis,4,162.04,Payme
+ORD-10821,05.11.2025,Bekzod Saidova,bekzod.saidova86@mail.com,+998998831655,Buxoro,sMARTFON,Elektronika,8,327.3,payme
+ORD-10485,2026-04-05,SHAHZODA ALIYEV,shahzoda.aliyev69@mail.com,+998914468811,BUXORO,Printer,  Ofis,4,160.88,Click
+ORD-11228,13.01.2025,Rustam Yusupova,rustam.yusupova37@mail.com,+998911348529,Qarshi,Quloqchin,Aksessuar,8,24.57,Karta
+ORD-10856,2026-09-14,Madina Ergashev,madina.ergashev57@mail.com,+998919783147,ANDIJON,Noutbuk,Elektronika,uch,594.77,Karta
+ORD-10610,28.05.2025,Malika Ergashev,,+998919693462,Namangan,pRINTER,Ofis,6,158.36,Payme
+ORD-10486,2026-11-03,Bekzod Qodirov,bekzod.qodirov72@mail.com,+998916326702,Samarqand,Quloqchin,Aksessuar,2,23.42,Karta
+ORD-11150,2026-05-19,sherzod rahimova,-,+998915362068,Fergana,STOL,Mebel,5,114.16,Click
+ORD-11018,2025-07-20,Aziz Karimov,aziz.karimov68@mail.com,+998997365080,Toshkent,Noutbuk,Elektronika,8,591.78,
+ORD-11086,2025-10-09,Kamola Karimov,kamola.karimov36@mail.com,+998946129639,Fargona,Klaviatura,Aksessuar,7,21.74,Karta
+ORD-10082,2025-01-03,Sherzod Ergashev,sherzod.ergashev36@mail.com,+998939214801,Buxoro,Monitor,Elektronika,8,$181.39,Click
+ORD-10325,2026-11-25,Sardor Yusupova,null,+998 93 787-0390,Toshkent,Klaviatura,Aksessuar,1,19.9,Karta
+ORD-11410,2026-02-20,Sherzod Karimov,sherzod.karimov55@mail.com,+998917949507,  Qarshi,Stul,Mebel,,58.01,Click
+ORD-11081,2025-06-24,Dilnoza Qodirov,dilnoza.qodirov80@mail.com,+998999173748,  Buxoro,Stol,Mebel,7,107.79,Click
+ORD-10020,14/07/2025,Malika Yusupova,malika.yusupova68@mail.com,+998943351868,,Klaviatura,Aksessuar,3,19.11,Karta
+ORD-10455,2026-07-10,Rustam Ergashev,rustam.ergashev89@mail.com,998944183910,Bukhara,Monitor,Elektronika,6,173.65,pAYME
+ORD-11111,2026-05-10,Otabek Nazarova,otabek.nazarova86@mail.com,+998946036072,Tashkent,Printer,Ofis,4,157.9,Naqd
+ORD-10839,2026-07-24,Ulugbek Karimov,ulugbek.karimov68@mail.com,+998999196731,Samarqand,Stul,Mebel,2,63.04,Karta
+ORD-10759,03/08/2025,Otabek Toshmatov,otabek.toshmatov93@mail.com,,,Stol,Mebel,3,110.19,Click
+ORD-11341,2026-06-01,Bekzod Yusupova,bekzod.yusupova13@mail.com,+998943421884,Samarqand,Noutbuk,Elektronika,1000,616.44,Payme
+ORD-10035,2026-04-17,Zarina Yusupova,zarina.yusupova44@mail.com,+998934818418,Andijon,Klaviatura,Aksessuar,1,20.64,Payme
+ORD-10809,2025-04-22,Gulnora Qodirov,gulnora.qodirov81@mail.com,+998996777952,Buxoro,Smartfon,Elektronika,5,314.92,Payme
+ORD-11163,2026-06-29,Gulnora Aliyev,gulnora.aliyev31@mail.com,+998935618572,Namangan,Monitor,  Elektronika,8 dona,166.01,Karta
+ORD-10905,31-May-2026,Dilnoza Ismoilova,dilnoza.ismoilova20@mail.com,+998907650332,Nukus,Quloqchin,Aksessuar,8,25.27,Click
+ORD-10801,26.01.2026,Bekzod Saidova,bekzod.saidova54@mail.com,906037049,Buxoro,Noutbuk,Elektronika,3,618.45,Payme
+ORD-10097,28.09.2025,jASUR qODIROV  ,jasur.qodirov68@mail.com,+998908630043,Farg'ona,Noutbuk,Elektronika,5,660.99,Click
+ORD-11108,2026-04-24,Nilufar Saidova,nilufar.saidova75@mail.com,+998937245868,Nukus,Quloqchin,Aksessuar,1,$24.11,Naqd
+ORD-10447,2025-12-05,Kamola Saidova,kamola.saidova10@mail.com,+998911940167,Namangan,Noutbuk,Elektronika,7,594.28,Payme
+ORD-10475,2025-04-26,Sherzod Ismoilova,sherzod.ismoilova85@mail.com,+998948105832,Farg'ona,Smartfon,Elektronika,6,281.43,Click
+ORD-10367,2025-07-28,Bekzod Karimov,bekzod.karimov96@mail.com,+998991542011,Farg'ona,Monitor,Elektronika,8,$165.69,Karta
+ORD-10597,2025-12-13,Bekzod Ismoilova,bekzod.ismoilova88@mail.com,+998909035971,Toshkent,Stol,Mebel,3,113.92,Naqd
+ORD-10761,2025-07-27,Dilnoza Yusupova,dilnoza.yusupova57@mail.com,+998917642099,Andijon,Klaviatura,Aksessuar,5,19.7 USD,Payme
+ORD-10919,28-Mar-2026,Ulugbek Qodirov,ulugbek.qodirov46@mail.com,+998996262096,null,Quloqchin,Aksessuar,2,25.91,Payme
+ORD-10384,2025-06-14,Sardor Qodirov,sardor.qodirov23@mail.com,+998915240,Andijon,Quloqchin,Aksessuar,2,23.41,Naqd
+ORD-10760,03.07.2025,Zarina Ergashev,,+998939816018,Qarshi,sTOL,Mebel  ,8,109.42,Payme
+ORD-10393,2026-08-03,Rustam Toshmatov,rustam.toshmatov72@mail.com,+998919111841,Farg'ona,Quloqchin,Aksessuar,1,23.59,Payme
+ORD-11296,22/08/2025,Sherzod Ergashev,sherzod.ergashev75@mail.com,+998911716378,Farg'ona,Klaviatura,Aksessuar,7,19.86,Payme
+ORD-10507,2025-10-25,Zarina Toshmatov,zarina.toshmatov24@mail.com,+998902983186,toshkent,Klaviatura,Aksessuar,-,20.5,Naqd
+ORD-10435,2025-01-24,Shahzoda Toshmatov,shahzoda.toshmatov16@mail.com,+998915221936,Samarqand,Quloqchin,Aksessuar,4,23.33,Naqd
+ORD-10649,2026-12-18,Zarina Ergashev,zarina.ergashev14@mail.com,+998938109870,Qarshi,pRINTER,Ofis,null,163.9,N/A
+ORD-10943,2025-03-26,Otabek Karimov,otabek.karimov18@mail.com,+998902735086,SAMARQAND,Monitor,Elektronika,8,195.38,nAQD
+ORD-11232,2026-05-25,Rustam Ismoilova,rustam.ismoilova75@mail.com,+998942084777,Buxoro,Stol,Mebel,1,111.32,Naqd
+ORD-11344,2026-09-27,Sardor Aliyev,sardor.aliyev75@mail.com,+998941702543,Qarshi,Stul,Mebel,bir,60.0,Click
+ORD-11369,2026-07-05,Otabek Ismoilova,otabek.ismoilova43@mail.com,+998915273588,Samarqand,Stol,Mebel,5,101.74,Payme
+ORD-10133,2025-11-13,Kamola Karimov,kamola.karimov23@mail.com,+998916733317,Qarshi,pRINTER,Ofis,4,141.8,karta
+ORD-11075,2026-04-09,ULUGBEK NAZAROVA,ulugbek.nazarova28@mail.com,+998991417616,Nukus,SMARTFON,Elektronika,4,$296.83,Payme
+ORD-10973,2025-02-24,Malika Yusupova,malika.yusupova4@mail.com,+998995465729,Andijon,smartfon,Elektronika,2,301.93,Click
+ORD-11263,2026-02-24,Dilnoza Rahimova,null,+998991292960,Buxoro,Smartfon,Elektronika,6,$292.22,kARTA
+ORD-10451,2025-11-29,Malika Yusupova,malika.yusupova1@mail.com,+998915632190,Samarqand,Stul,Mebel,7,$63.47,Naqd
+ORD-10032,2026-03-17,Dilnoza Nazarova,dilnoza.nazarova16@mail.com,+998906171716,  Farg'ona,Quloqchin,  Aksessuar,1,26.99 USD,Karta
+ORD-10122,2026-09-25,Aziz Nazarova,aziz.nazarova58@mail.com,+998932478574,Nukus,qULOQCHIN,Aksessuar,2,23.72,Payme
+ORD-11236,08-Sep-2026,Nilufar Yusupova,nilufar.yusupova99@mail.com,998914040670,Toshkent,Klaviatura,Aksessuar,8,20.91,Click
+ORD-11376,2026-09-17,  Madina Yusupova,madina.yusupova21@mail.com,+998914696718,Namangan,Stol,Mebel,2,99.07,Click
+ORD-11327,2025-01-01,Jasur Ismoilova,jasur.ismoilova3@mail.com,+998991839331,Toshkent,Smartfon,Elektronika,5,325.81,Click
+ORD-11113,25.02.2025,Bekzod Toshmatov,bekzod.toshmatov11@mail.com,+998933373320,Farg'ona,Printer,Ofis,8,$146.88,Payme
+ORD-11350,2025-10-25,Gulnora Toshmatov,gulnora.toshmatov76@mail.com,+998938159368,Samarqand,Noutbuk,Elektronika,3,710.91,Naqd
+ORD-11348,08/04/2025,Sardor Ismoilova,sardor.ismoilova1@mail,998911473717,Qarshi,Stul,Mebel,2,60.02,
+ORD-10256,02/07/2026,Rustam Nazarova,N/A,+998918208215,Andijon,Smartfon,Elektronika,8,286.11,cLICK
+ORD-10893,05.12.2026,Gulnora Yusupova,gulnora.yusupova91@mail.com,+998909251380,Buxoro,Stul,Mebel,2,56.69,
+ORD-10360,2025-07-12,Malika Aliyev,malika.aliyev15@mail.com,+998944616991,Qarshi,Klaviatura,Aksessuar,4,,Naqd
+ORD-10052,2025-09-24,Rustam Toshmatov,rustam.toshmatov48@mail.com,+998 93 455-1070,Qarshi,nOUTBUK,Elektronika,6,628.88,Payme
+ORD-10876,2025-11-05,Malika Rahimova,malika.rahimova92@mail.com,+998944388982,Bukhara,Printer,Ofis,1,138.83,Payme
+ORD-10939,12/05/2025,Dilnoza Ismoilova,dilnoza.ismoilova81@mail.com,+998943914492,Nukus,Stul,Mebel,6,60.21,Payme
+ORD-10773,2025-01-28,Dilnoza Ismoilova,dilnoza.ismoilova23@mail.com,+998912165866,Nukus,Stol, Mebel ,5,103.53,CLICK
+ORD-11127,2026-06-29,Malika Nazarova,malika.nazarova94@mail.com,+998945171264,Buxoro,Noutbuk,Elektronika,2,654.55,Karta
+ORD-11220,03-Jan-2026,  Aziz Saidova,aziz.saidova87@mail.com,+998936911929,Andijon,Monitor,Elektronika,5,178.06,Naqd
+ORD-10680,2026-07-19,Gulnora Ismoilova,gulnora.ismoilova9@mail.com,+998909613666,Samarqand,Noutbuk,Elektronika,7,638.69,Payme
+ORD-10806,2025-09-10,Dilnoza Qodirov,dilnoza.qodirov31@mail.com,-,Fergana,Stul,Mebel,bir,62.37,Karta
+ORD-10125,2026-08-01,Nilufar Saidova,nilufar.saidova97@mail.com,+998998531380,  fARG'ONA,stol,Mebel,6,102.32,Naqd
+ORD-10405,15.01.2026,Shahzoda Ergashev,shahzoda.ergashev5@mail.com,+998998196691,,Stul,Mebel,8,63.47,Payme
+ORD-10731,2026-09-06,Sherzod Yusupova,sherzod.yusupova42@mail.com,+998903243545,Toshkent,Stol,Mebel,8,99.09,Naqd
+ORD-11312,2025-10-19,Otabek Yusupova,otabek.yusupova20@mail.com,+998993156470,Farg'ona,Stol,Mebel,1,101.73,Click
+ORD-10832,10/04/2025,Gulnora Yusupova,gulnora.yusupova16@mail.com,+998931908038,Namangan,Stul,Mebel,8 dona,61.86,Karta
+ORD-11072,08.04.2025,Aziz Karimov,aziz.karimov94@mail.com,+998997561970,Andijon,Quloqchin,Aksessuar,5,26.42,Payme
+ORD-10726,10.09.2025,Aziz Aliyev,aziz.aliyev97@mail.com,998993106737,Namangan,Smartfon,Elektronika,7,296.76,karta
+ORD-10588,2026-11-21,Rustam Ismoilova,rustam.ismoilova88@mail.com,,Qarshi,Printer,Ofis,ikki,137.41,Karta
+ORD-10608,07.10.2025,Kamola Toshmatov,kamola.toshmatov46@mail.com,+998946972425,Tosh.,Noutbuk,Elektronika,5,622.92,Naqd
+ORD-10434,2025-10-01,Sherzod Nazarova,sherzod.nazarova77@mail.com,+998945550787,Qarshi,Monitor,Elektronika,6,$188.92,Payme
+ORD-10675,2025-07-02,Jasur Qodirov,jasur.qodirov30@mail.com,+998942496331,Toshkent,Monitor,Elektronika,4,167.87,Payme
+ORD-11288,2025-06-09,Sherzod Ismoilova,sherzod.ismoilova74@mail.com,+998946551591,Samarqand,Smartfon,Elektronika,2,273.37,Karta
+ORD-10361,07-Apr-2026,Shahzoda Karimov,shahzoda.karimov58@mail.com,+998999459,Buxoro,Smartfon,Elektronika,8,,Naqd
+ORD-11100,2026-03-31,Otabek Rahimova  ,otabek.rahimova5@mail.com,934333354,Nukus  ,Quloqchin,Aksessuar,3,25.68,Naqd
+ORD-10467,2025-08-08,Aziz Aliyev  ,aziz.aliyev40@mail.com,+998905629792,Bukhara,Klaviatura,Aksessuar,2,18.15,CLICK
+ORD-10300,23/01/2026,Madina Ismoilova,madina.ismoilova39@mail.com,+998933136551,Buxoro,Quloqchin,Aksessuar,1,27.24,Payme
+ORD-10494,2025-06-20,Gulnora Aliyev,gulnora.aliyev54mail.com,+998931915141, Buxoro ,Stol,Mebel,8,117.26,Payme
+ORD-10528,28/04/2025,Nilufar Rahimova,nilufar.rahimova75@mail.com,+998998766314,Farg'ona,Stol,Mebel,2,117.08,null
+ORD-11193,2025-09-29,Gulnora Qodirov,gulnora.qodirov79@mail.com,N/A,TOSHKENT,Printer,Ofis,6,135.85,Payme
